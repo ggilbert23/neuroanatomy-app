@@ -124,6 +124,11 @@ function Details({
         </label>
       )}
 
+      {uncertain.length > 0 && (
+        <p className="unconfirmed">
+          Parts of this text are not confirmed by a source. See “Not confirmed” below.
+        </p>
+      )}
       <Section title="Function">{clinical?.function ? <p>{clinical.function}</p> : NOT_WRITTEN}</Section>
 
       <Section title="Clinical correlates">
@@ -167,7 +172,7 @@ function Details({
       )}
 
       {uncertain.length > 0 && (
-        <Section title="Needs checking">
+        <Section title="Not confirmed">
           <ul>
             {uncertain.map((note) => (
               <li key={note}>{note}</li>

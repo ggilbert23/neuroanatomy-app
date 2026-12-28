@@ -28,7 +28,7 @@ Next time, open Terminal, do the `cd` part of step 3, then step 4.
 
 ## For whoever works on the code
 
-- `public/data/` and `public/models/` hold the structure list, model index, clinical text and GLB files. They are copies: change the originals in the project files, then run `npm run sync`.
+- `public/data/` and `public/models/` hold the structure list, model index, clinical text and GLB files. They are copies: change the originals in the project files, then run `npm run sync` (for example, when new clinical text is ready).
 - `src/atlas.ts` joins the data files. `src/viewState.ts` decides what every mesh looks like. `src/viewer.ts` draws it.
 - `npm test` checks the data and the viewing tools. `npm run build` writes the app to `dist/`.
 - `npm run build:artifact` writes a copy to `dist-artifact/` for hosting as a Claude artifact.

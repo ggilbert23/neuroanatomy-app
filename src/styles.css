@@ -574,3 +574,10 @@ dialog dd a {
     transition: none;
   }
 }
+
+.unconfirmed {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: light-dark(#fff0c9, #4a3a10);
+  font-size: 15px;
+}
