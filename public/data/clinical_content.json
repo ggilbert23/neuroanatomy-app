@@ -1,8 +1,8 @@
 {
  "meta": {
-  "version": "1.1.0",
+  "version": "1.2.4",
   "date": "2026-12-28",
-  "structures_version": "1.1.0",
+  "structures_version": "1.1.1",
   "audience": "USMLE Step 1 and first-semester neuroanatomy",
   "note": "Study aid, not medical advice. \"unverified\" lists every point not confirmed in a source that was opened."
  },
@@ -454,8 +454,8 @@
   },
   "gp": {
    "title": "StatPearls: Neuroanatomy, Globus Pallidus",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557755/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/22276",
+   "opened": true
   },
   "kb": {
    "title": "StatPearls: Kluver-Bucy Syndrome",
@@ -464,13 +464,13 @@
   },
   "sn": {
    "title": "StatPearls: Neuroanatomy, Substantia Nigra",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536995/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/29644",
+   "opened": true
   },
   "cond": {
    "title": "StatPearls: Conduction Aphasia",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537006/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/19832",
+   "opened": true
   },
   "parin": {
    "title": "StatPearls: Parinaud Syndrome",
@@ -537,6 +537,11 @@
    "url": "https://www.statpearls.com/point-of-care/882",
    "opened": true
   },
+  "cblm": {
+   "title": "StatPearls: Neuroanatomy, Cerebellum",
+   "url": "https://www.statpearls.com/point-of-care/19172",
+   "opened": true
+  },
   "vent": {
    "title": "StatPearls: Neuroanatomy, Ventricular System",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532932/",
@@ -572,25 +577,20 @@
    "url": "https://www.statpearls.com/point-of-care/113551",
    "opened": true
   },
-  "cow": {
-   "title": "StatPearls: Neuroanatomy, Circle of Willis",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534861/",
-   "opened": false
-  },
   "arts": {
    "title": "StatPearls: Neuroanatomy, Brain Arteries",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549894/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/827",
+   "opened": true
   },
   "cn6": {
    "title": "StatPearls: Neuroanatomy, Cranial Nerve 6 (Abducens)",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430711/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/17030",
+   "opened": true
   },
   "cn4": {
    "title": "StatPearls: Neuroanatomy, Cranial Nerve 4 (Trochlear)",
-   "url": "https://ncbi.nlm.nih.gov/books/NBK537244/?report=printable",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/30628",
+   "opened": true
   },
   "bell": {
    "title": "StatPearls: Bell Palsy",
@@ -603,9 +603,9 @@
    "opened": true
   },
   "ctymp": {
-   "title": "StatPearls: Anatomy, Head and Neck, Chorda Tympani",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546586/",
-   "opened": false
+   "title": "Wikipedia: Chorda tympani",
+   "url": "https://en.wikipedia.org/wiki/Chorda_tympani",
+   "opened": true
   },
   "gpn": {
    "title": "Wikipedia: Greater petrosal nerve",
@@ -628,14 +628,14 @@
    "opened": true
   },
   "men2": {
-   "title": "Wikipedia: Meniere's disease",
-   "url": "https://en.wikipedia.org/wiki/M%C3%A9ni%C3%A8re%27s_disease",
-   "opened": false
+   "title": "Wikipedia: Endolymphatic hydrops",
+   "url": "https://en.wikipedia.org/wiki/Endolymphatic_hydrops",
+   "opened": true
   },
   "vneur": {
-   "title": "StatPearls: Vestibular Neuritis",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549866/",
-   "opened": false
+   "title": "StatPearls: Vestibular Neuronitis",
+   "url": "https://www.statpearls.com/point-of-care/31140",
+   "opened": true
   },
   "uves": {
    "title": "UTHealth Neuroscience Online: Vestibular System, Pathways",
@@ -664,8 +664,8 @@
   },
   "cg": {
    "title": "StatPearls: Neuroanatomy, Ciliary Ganglion",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553182/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/32953",
+   "opened": true
   },
   "ppg": {
    "title": "Wikipedia: Pterygopalatine ganglion",
@@ -709,8 +709,8 @@
   },
   "otos": {
    "title": "StatPearls: Otosclerosis",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560671/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/26432",
+   "opened": true
   },
   "scord": {
    "title": "StatPearls: Neuroanatomy, Spinal Cord",
@@ -738,9 +738,9 @@
    "opened": true
   },
   "als": {
-   "title": "StatPearls: Amyotrophic Lateral Sclerosis",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556151/",
-   "opened": false
+   "title": "Wikipedia: Amyotrophic lateral sclerosis",
+   "url": "https://en.wikipedia.org/wiki/Amyotrophic_lateral_sclerosis",
+   "opened": true
   },
   "ccs": {
    "title": "Wikipedia: Central cord syndrome",
@@ -768,9 +768,9 @@
    "opened": true
   },
   "cranio": {
-   "title": "Wikipedia: Craniopharyngioma",
-   "url": "https://en.wikipedia.org/?title=Craniopharyngioma",
-   "opened": false
+   "title": "StatPearls: Craniopharyngioma",
+   "url": "https://www.statpearls.com/point-of-care/28245",
+   "opened": true
   },
   "fus": {
    "title": "Wikipedia: Fusiform gyrus",
@@ -785,7 +785,7 @@
   "plant": {
    "title": "Wikipedia: Planum temporale",
    "url": "https://en.wikipedia.org/wiki/Planum_temporale",
-   "opened": false
+   "opened": true
   },
   "labbe": {
    "title": "Wikipedia: Inferior anastomotic vein",
@@ -799,8 +799,8 @@
   },
   "cbt": {
    "title": "StatPearls: Neuroanatomy, Corticobulbar Tract",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK555891/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/20039",
+   "opened": true
   },
   "stt": {
    "title": "StatPearls: Neuroanatomy, Spinothalamic Tract",
@@ -809,13 +809,13 @@
   },
   "lcst": {
    "title": "StatPearls: Neuroanatomy, Lateral Corticospinal Tract",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534818/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/36654",
+   "opened": true
   },
   "ml": {
    "title": "StatPearls: Neuroanatomy, Medial Lemniscus",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526040/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/24829",
+   "opened": true
   },
   "bnst": {
    "title": "Wikipedia: Stria terminalis",
@@ -835,12 +835,12 @@
   "dtr": {
    "title": "StatPearls: Physiology, Deep Tendon Reflexes",
    "url": "https://www.statpearls.com/point-of-care/20297",
-   "opened": false
+   "opened": true
   },
   "gag": {
    "title": "StatPearls: Physiology, Gag Reflex",
    "url": "https://www.statpearls.com/point-of-care/22016",
-   "opened": false
+   "opened": true
   },
   "cn1s": {
    "title": "StatPearls: Neuroanatomy, Cranial Nerve 1 (Olfactory)",
@@ -885,6 +885,236 @@
   "s3m": {
    "title": "UTHealth Neuroscience Online: Spinal Reflexes and Descending Motor Pathways",
    "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter02.html",
+   "opened": true
+  },
+  "adeno": {
+   "title": "StatPearls: Anatomy, Adenohypophysis",
+   "url": "https://www.statpearls.com/point-of-care/17193",
+   "opened": true
+  },
+  "crao": {
+   "title": "StatPearls: Central Retinal Artery Occlusion",
+   "url": "https://www.statpearls.com/point-of-care/19136",
+   "opened": true
+  },
+  "gca": {
+   "title": "Wikipedia: Giant cell arteritis",
+   "url": "https://en.wikipedia.org/wiki/Giant_cell_arteritis",
+   "opened": true
+  },
+  "hse": {
+   "title": "Wikipedia: Herpesviral encephalitis",
+   "url": "https://en.wikipedia.org/wiki/Herpesviral_encephalitis",
+   "opened": true
+  },
+  "physhyp": {
+   "title": "StatPearls: Physiology, Hypothalamus",
+   "url": "https://www.statpearls.com/point-of-care/768",
+   "opened": true
+  },
+  "tri5": {
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 5 (Trigeminal)",
+   "url": "https://www.statpearls.com/point-of-care/30602",
+   "opened": true
+  },
+  "facn": {
+   "title": "StatPearls: Facial Nerve Anatomy and Clinical Applications",
+   "url": "https://www.statpearls.com/point-of-care/49275",
+   "opened": true
+  },
+  "cbs": {
+   "title": "StatPearls: Neuroanatomy, Cerebral Blood Supply",
+   "url": "https://www.statpearls.com/point-of-care/915",
+   "opened": true
+  },
+  "ponsb": {
+   "title": "StatPearls: Neuroanatomy, Pons",
+   "url": "https://www.statpearls.com/point-of-care/27423",
+   "opened": true
+  },
+  "fornam": {
+   "title": "PMC10850356: Acute amnestic syndrome in fornix lesions",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10850356/",
+   "opened": true
+  },
+  "steal": {
+   "title": "Wikipedia: Subclavian steal syndrome",
+   "url": "https://en.wikipedia.org/wiki/Subclavian_steal_syndrome",
+   "opened": true
+  },
+  "moya": {
+   "title": "Wikipedia: Moyamoya disease",
+   "url": "https://en.wikipedia.org/wiki/Moyamoya_disease",
+   "opened": true
+  },
+  "mptp": {
+   "title": "Wikipedia: MPTP",
+   "url": "https://en.wikipedia.org/wiki/MPTP",
+   "opened": true
+  },
+  "tether": {
+   "title": "Wikipedia: Tethered spinal cord syndrome",
+   "url": "https://en.wikipedia.org/wiki/Tethered_spinal_cord_syndrome",
+   "opened": true
+  },
+  "pdph": {
+   "title": "Wikipedia: Post-dural-puncture headache",
+   "url": "https://en.wikipedia.org/wiki/Post-dural-puncture_headache",
+   "opened": true
+  },
+  "kall": {
+   "title": "Wikipedia: Kallmann syndrome",
+   "url": "https://en.wikipedia.org/wiki/Kallmann_syndrome",
+   "opened": true
+  },
+  "cnart": {
+   "title": "PMC7051597: Dangerous anastomoses and supply to the cranial nerves",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7051597/",
+   "opened": true
+  },
+  "cbart": {
+   "title": "Brain Sciences 2024: The Arterial Anatomy of the Cerebellum",
+   "url": "https://www.mdpi.com/2076-3425/14/8/763",
+   "opened": true
+  },
+  "ms": {
+   "title": "Wikipedia: Multiple sclerosis",
+   "url": "https://en.wikipedia.org/wiki/Multiple_sclerosis",
+   "opened": true
+  },
+  "post": {
+   "title": "Wikipedia: Abnormal posturing",
+   "url": "https://en.wikipedia.org/wiki/Abnormal_posturing",
+   "opened": true
+  },
+  "cvst": {
+   "title": "Wikipedia: Cerebral venous sinus thrombosis",
+   "url": "https://en.wikipedia.org/wiki/Cerebral_venous_sinus_thrombosis",
+   "opened": true
+  },
+  "sdh": {
+   "title": "Wikipedia: Subdural hematoma",
+   "url": "https://en.wikipedia.org/wiki/Subdural_hematoma",
+   "opened": true
+  },
+  "zos": {
+   "title": "Wikipedia: Shingles",
+   "url": "https://en.wikipedia.org/wiki/Shingles",
+   "opened": true
+  },
+  "psp": {
+   "title": "Wikipedia: Progressive supranuclear palsy",
+   "url": "https://en.wikipedia.org/wiki/Progressive_supranuclear_palsy",
+   "opened": true
+  },
+  "sci": {
+   "title": "Wikipedia: Spinal cord injury",
+   "url": "https://en.wikipedia.org/wiki/Spinal_cord_injury",
+   "opened": true
+  },
+  "adys": {
+   "title": "Wikipedia: Autonomic dysreflexia",
+   "url": "https://en.wikipedia.org/wiki/Autonomic_dysreflexia",
+   "opened": true
+  },
+  "jfs": {
+   "title": "Wikipedia: Jugular foramen syndrome",
+   "url": "https://en.wikipedia.org/wiki/Jugular_foramen_syndrome",
+   "opened": true
+  },
+  "fks": {
+   "title": "Wikipedia: Foster Kennedy syndrome",
+   "url": "https://en.wikipedia.org/wiki/Foster_Kennedy_syndrome",
+   "opened": true
+  },
+  "bh": {
+   "title": "Wikipedia: Brain herniation",
+   "url": "https://en.wikipedia.org/wiki/Brain_herniation",
+   "opened": true
+  },
+  "vag": {
+   "title": "Wikipedia: Vagus nerve",
+   "url": "https://en.wikipedia.org/wiki/Vagus_nerve",
+   "opened": true
+  },
+  "vad": {
+   "title": "Wikipedia: Vertebral artery dissection",
+   "url": "https://en.wikipedia.org/wiki/Vertebral_artery_dissection",
+   "opened": true
+  },
+  "wsh": {
+   "title": "Wikipedia: Watershed stroke",
+   "url": "https://en.wikipedia.org/wiki/Watershed_stroke",
+   "opened": true
+  },
+  "pol": {
+   "title": "Wikipedia: Polio",
+   "url": "https://en.wikipedia.org/wiki/Polio",
+   "opened": true
+  },
+  "gbs": {
+   "title": "Wikipedia: Guillain-Barre syndrome",
+   "url": "https://en.wikipedia.org/wiki/Guillain%E2%80%93Barr%C3%A9_syndrome",
+   "opened": true
+  },
+  "disc": {
+   "title": "Wikipedia: Spinal disc herniation",
+   "url": "https://en.wikipedia.org/wiki/Spinal_disc_herniation",
+   "opened": true
+  },
+  "fcol": {
+   "title": "Wikipedia: Facial colliculus",
+   "url": "https://en.wikipedia.org/wiki/Facial_colliculus",
+   "opened": true
+  },
+  "abul": {
+   "title": "Wikipedia: Abulia",
+   "url": "https://en.wikipedia.org/wiki/Abulia",
+   "opened": true
+  },
+  "calor": {
+   "title": "Wikipedia: Caloric reflex test",
+   "url": "https://en.wikipedia.org/wiki/Caloric_reflex_test",
+   "opened": true
+  },
+  "ccf": {
+   "title": "Wikipedia: Carotid-cavernous fistula",
+   "url": "https://en.wikipedia.org/wiki/Carotid-cavernous_fistula",
+   "opened": true
+  },
+  "sshk": {
+   "title": "Wikipedia: Spinal shock",
+   "url": "https://en.wikipedia.org/wiki/Spinal_shock",
+   "opened": true
+  },
+  "ambo": {
+   "title": "AMBOSS: Incomplete spinal cord syndromes",
+   "url": "https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes",
+   "opened": true
+  },
+  "hbal": {
+   "title": "PMC3570045: Hemiballismus after stroke",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570045",
+   "opened": true
+  },
+  "hod": {
+   "title": "PMC5490180: Hypertrophic olivary degeneration",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5490180",
+   "opened": true
+  },
+  "rule4": {
+   "title": "LITFL: The brainstem rules of four",
+   "url": "https://litfl.com/the-brainstem-rules-of-four",
+   "opened": true
+  },
+  "akart": {
+   "title": "PMC6620248: Artery of Adamkiewicz, meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620248",
+   "opened": true
+  },
+  "ur20": {
+   "title": "UTHealth Neuroanatomy Online: Lab 6, Reticulospinal Tracts",
+   "url": "https://nba.uth.tmc.edu/neuroanatomy/L6/Lab06p20_index.html",
    "opened": true
   }
  },
@@ -1123,7 +1353,7 @@
      "signs": "Fever, confusion, seizures and memory loss, with damage centered on the temporal lobes",
      "side": "One or both sides",
      "sources": [
-      "temp"
+      "hse"
      ]
     }
    ],
@@ -1132,9 +1362,7 @@
     "limbic",
     "wpca"
    ],
-   "unverified": [
-    "Herpes simplex encephalitis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "occipital_lobe": {
    "function": "Processes vision. The primary visual cortex lies along the calcarine sulcus, with association areas around it.",
@@ -1178,11 +1406,11 @@
     }
    ],
    "sources": [
-    "wm"
+    "wm",
+    "cbs"
    ],
    "unverified": [
     "Function: the cited reviews support the insula's position and connections; the taste and visceral roles were not checked in full.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Insular stroke: I could not open the cited source, so this is written from general knowledge."
    ]
   },
@@ -1473,11 +1701,10 @@
    ],
    "sources": [
     "hemi",
-    "gerst"
+    "gerst",
+    "cbs"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "supramarginal_gyrus": {
    "function": "Wraps the end of the lateral sulcus. On the dominant side it handles speech sounds and planning of skilled actions.",
@@ -1502,11 +1729,12 @@
    ],
    "sources": [
     "aph",
-    "wm"
+    "wm",
+    "cond",
+    "cbs"
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Ideomotor apraxia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -1525,11 +1753,10 @@
    ],
    "sources": [
     "gerst",
-    "aph"
+    "aph",
+    "cbs"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "precuneus": {
    "function": "Medial parietal cortex involved in self-awareness, mental imagery and recalling personal memories.",
@@ -2250,7 +2477,7 @@
      "signs": "Loss of smell with delayed puberty; the olfactory bulbs and this sulcus may be absent or shallow on MRI",
      "side": "Both sides",
      "sources": [
-      "cn1s"
+      "kall"
      ]
     }
    ],
@@ -2804,7 +3031,7 @@
      "signs": "The gyrus is pushed under the falx and can pinch the anterior cerebral artery, causing leg weakness",
      "side": "Leg weakness usually opposite the squeezed artery",
      "sources": [
-      "wherni"
+      "cing"
      ]
     },
     {
@@ -2812,7 +3039,7 @@
      "signs": "Awake but does not speak or move spontaneously, after damage to both front parts",
      "side": "Both sides",
      "sources": [
-      "cing"
+      "abul"
      ]
     }
    ],
@@ -2821,10 +3048,7 @@
     "uamy",
     "cing"
    ],
-   "unverified": [
-    "Subfalcine herniation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Akinetic mutism: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "subcallosal_area": {
    "function": "Small medial frontal area below the front of the corpus callosum. Connects with the septal region and helps regulate mood.",
@@ -2840,11 +3064,11 @@
     }
    ],
    "sources": [
-    "uhyp"
+    "uhyp",
+    "cbs"
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Depression: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -2909,11 +3133,12 @@
    ],
    "sources": [
     "wherni",
-    "uamy"
+    "uamy",
+    "cbs",
+    "temp"
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Uncinate seizure: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -3107,18 +3332,16 @@
      "signs": "Poor recall of new information, for example after removal of a colloid cyst or an anterior communicating artery stroke",
      "side": "Usually both sides",
      "sources": [
-      "limbic"
+      "fornam"
      ]
     }
    ],
    "sources": [
     "limbic",
-    "uhip"
+    "uhip",
+    "fornam"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Fornix damage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "fimbria": {
    "function": "Band of fibers along the hippocampus that gathers its output and continues as the crus of the fornix.",
@@ -3145,27 +3368,26 @@
     }
    ],
    "sources": [
-    "uhip"
+    "uhip",
+    "fornam"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Splenium region surgery or stroke: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "body_of_fornix": {
    "function": "The joined crura, running forward under the septum pellucidum and above the third ventricle.",
-   "blood_supply": "Posterior choroidal and anterior cerebral branches.",
+   "blood_supply": "Posterior choroidal arteries.",
    "correlates": [],
    "sources": [
-    "uhip"
+    "uhip",
+    "fornam"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "column_of_fornix": {
    "function": "Front end of the fornix. Fibers behind the anterior commissure go to the mammillary bodies and anterior thalamus; fibers in front go to the septal nuclei.",
-   "blood_supply": "Anterior cerebral and anterior communicating perforating branches.",
+   "blood_supply": "Subcallosal branch of the anterior communicating artery, with posterior choroidal branches.",
    "correlates": [
     {
      "title": "Colloid cyst surgery",
@@ -3177,10 +3399,10 @@
     }
    ],
    "sources": [
-    "uhip"
+    "uhip",
+    "fornam"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Colloid cyst surgery: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -3322,10 +3544,10 @@
     }
    ],
    "sources": [
-    "wbasal"
+    "wbasal",
+    "cbs"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Deep perforator stroke: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -3424,7 +3646,7 @@
      "signs": "Loss of drive (abulia), poor planning, sometimes chorea or mild weakness",
      "side": "Movement signs on the opposite side",
      "sources": [
-      "bg"
+      "abul"
      ]
     }
    ],
@@ -3434,7 +3656,8 @@
     "wacha"
    ],
    "unverified": [
-    "Caudate stroke: the cited page supports the nucleus's role, not this exact list of stroke signs."
+    "Caudate stroke: the cited page supports the nucleus's role, not this exact list of stroke signs.",
+    "Caudate stroke: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "caudate_head": {
@@ -3564,11 +3787,12 @@
    ],
    "sources": [
     "bg",
-    "wacha"
+    "wacha",
+    "gp"
    ],
    "unverified": [
-    "Carbon monoxide poisoning: I could not open the cited source, so this is written from general knowledge.",
-    "Kernicterus: I could not open the cited source, so this is written from general knowledge."
+    "Carbon monoxide poisoning: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
+    "Kernicterus: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "globus_pallidus_external": {
@@ -3652,7 +3876,7 @@
      "signs": "Demyelinating plaques around the ventricles, with attacks separated in time and place",
      "side": "Varies",
      "sources": [
-      "mlf"
+      "ms"
      ]
     },
     {
@@ -3670,7 +3894,6 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Multiple sclerosis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Small vessel disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -3717,11 +3940,11 @@
    "blood_supply": "Anterior cerebral artery.",
    "correlates": [],
    "sources": [
-    "wcc"
+    "wcc",
+    "cbs"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "corpus_callosum_genu": {
@@ -3738,10 +3961,10 @@
     }
    ],
    "sources": [
-    "wcc"
+    "wcc",
+    "arts"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Anterior callosal lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -3767,10 +3990,10 @@
     }
    ],
    "sources": [
-    "wcc"
+    "wcc",
+    "arts"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Alien hand syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Multiple sclerosis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
@@ -3835,11 +4058,10 @@
    "sources": [
     "parin",
     "upup",
-    "rimlf"
+    "rimlf",
+    "arts"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "hippocampal_commissure": {
    "function": "Joins the two hippocampi where the crura of the fornix meet, under the back of the corpus callosum.",
@@ -4028,11 +4250,11 @@
     }
    ],
    "sources": [
-    "wm"
+    "wm",
+    "cbs"
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Hypertensive hemorrhage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "CADASIL: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
@@ -4064,11 +4286,12 @@
    ],
    "sources": [
     "wic",
-    "udis"
+    "udis",
+    "lcst",
+    "cbs"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "arcuate_fasciculus": {
@@ -4090,8 +4313,7 @@
     "wm"
    ],
    "unverified": [
-    "Recent work places the key damage for conduction aphasia in parietotemporal cortex (area Spt) as well as, or instead of, this bundle. Step 1 still teaches the arcuate fasciculus.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Recent work places the key damage for conduction aphasia in parietotemporal cortex (area Spt) as well as, or instead of, this bundle. Step 1 still teaches the arcuate fasciculus."
    ]
   },
   "superior_longitudinal_fasciculus": {
@@ -4165,7 +4387,7 @@
   },
   "uncinate_fasciculus": {
    "function": "Hooks around the lateral sulcus to join the front temporal lobe with the orbitofrontal cortex. Links memory, emotion and names.",
-   "blood_supply": "Middle cerebral artery.",
+   "blood_supply": "Middle cerebral artery, with the recurrent artery of Heubner at the front.",
    "correlates": [
     {
      "title": "Damage",
@@ -4177,11 +4399,10 @@
     }
    ],
    "sources": [
-    "wm"
+    "wm",
+    "cbs"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "cingulum": {
    "function": "Bundle inside the cingulate gyrus that joins frontal, parietal and hippocampal areas. Part of the Papez circuit.",
@@ -4800,7 +5021,7 @@
      "signs": "GnRH neurons fail to migrate here from the nose: delayed puberty with loss of smell",
      "side": null,
      "sources": [
-      "cn1s"
+      "kall"
      ]
     }
    ],
@@ -4809,8 +5030,7 @@
     "uaut"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Kallmann syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "hypothalamus_anterior": {
@@ -4822,7 +5042,7 @@
      "signs": "Overheating (hyperthermia), because heat cannot be lost",
      "side": "Usually both sides",
      "sources": [
-      "uaut"
+      "physhyp"
      ]
     }
    ],
@@ -4831,8 +5051,7 @@
     "uaut"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "hypothalamus_suprachiasmatic": {
@@ -4844,16 +5063,16 @@
      "signs": "Jet lag, shift-work problems, and drifting sleep times in people without light perception",
      "side": null,
      "sources": [
-      "uhyp"
+      "physhyp"
      ]
     }
    ],
    "sources": [
     "uhyp",
-    "uvis"
+    "uvis",
+    "cbs"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Circadian rhythm disorders: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -4866,6 +5085,7 @@
      "signs": "Passing large volumes of dilute urine with thirst and high sodium; responds to desmopressin",
      "side": null,
      "sources": [
+      "physhyp",
       "cdi"
      ]
     },
@@ -4874,7 +5094,7 @@
      "signs": "Too much ADH: low sodium, with confusion or seizures if severe",
      "side": null,
      "sources": [
-      "nhyp"
+      "physhyp"
      ]
     }
    ],
@@ -4882,9 +5102,7 @@
     "uhyp"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Central diabetes insipidus: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "SIADH: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "hypothalamus_paraventricular": {
@@ -5102,10 +5320,10 @@
    ],
    "sources": [
     "nhyp",
-    "uhyp"
+    "uhyp",
+    "adeno"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Stalk damage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -5124,11 +5342,10 @@
    ],
    "sources": [
     "uhyp",
-    "wtida"
+    "wtida",
+    "adeno"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "ovlt": {
    "function": "Sensor in the front wall of the third ventricle, outside the blood-brain barrier. Detects blood concentration for thirst and ADH, and fever signals.",
@@ -5187,17 +5404,16 @@
      "signs": "Central diabetes insipidus",
      "side": "Midline",
      "sources": [
-      "cdi"
+      "cdi",
+      "nhyp"
      ]
     }
    ],
    "sources": [
-    "nhyp"
+    "nhyp",
+    "adeno"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Stalk injury or surgery: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "pituitary_gland": {
    "function": "Hormone gland below the hypothalamus, in the sella turcica. The front makes six main hormones; the back stores ADH and oxytocin.",
@@ -5217,17 +5433,16 @@
      "signs": "Sudden bleeding into the gland: severe headache, double vision, visual loss and adrenal crisis",
      "side": "Midline",
      "sources": [
-      "pit"
+      "adeno"
      ]
     }
    ],
    "sources": [
-    "pit"
+    "pit",
+    "adeno",
+    "nhyp"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Pituitary apoplexy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "anterior_pituitary": {
    "function": "Makes FSH, LH, ACTH, TSH, prolactin and growth hormone under control of the hypothalamus. Develops from the roof of the mouth (Rathke pouch).",
@@ -5254,18 +5469,16 @@
      "signs": "Gland infarction after severe bleeding in childbirth: no milk, no periods, fatigue",
      "side": null,
      "sources": [
-      "pit"
+      "adeno"
      ]
     }
    ],
    "sources": [
     "pit",
-    "wtida"
+    "wtida",
+    "adeno"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Sheehan syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "posterior_pituitary": {
    "function": "Stores and releases vasopressin and oxytocin made in the hypothalamus. It is nervous tissue, not a true gland.",
@@ -5276,6 +5489,7 @@
      "signs": "Large volumes of dilute urine, corrected by desmopressin",
      "side": null,
      "sources": [
+      "nhyp",
       "cdi"
      ]
     },
@@ -5284,17 +5498,14 @@
      "signs": "Water retention with low sodium; causes include small cell lung cancer, head injury and drugs",
      "side": null,
      "sources": [
-      "nhyp"
+      "physhyp"
      ]
     }
    ],
    "sources": [
     "nhyp"
    ],
-   "unverified": [
-    "Central diabetes insipidus: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "SIADH: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "epithalamus": {
    "function": "Pineal gland, habenula and related fibers behind the third ventricle.",
@@ -5384,11 +5595,12 @@
    "correlates": [
     {
      "title": "Hemiballismus",
-     "signs": "Violent flinging of one arm and leg",
+     "signs": "Violent flinging of one arm and leg, usually from a small stroke. The subthalamic nucleus is the classic site, but many cases have damage elsewhere in the basal ganglia or cortex",
      "side": "Opposite side",
      "sources": [
       "stn",
-      "udis"
+      "udis",
+      "hbal"
      ]
     }
    ],
@@ -5404,11 +5616,12 @@
    "correlates": [
     {
      "title": "Hemiballismus",
-     "signs": "Sudden flinging movements of arm and leg, usually from a small stroke",
+     "signs": "Sudden flinging movements of arm and leg, usually from a small stroke. This is the classic site, but many cases have damage elsewhere in the basal ganglia or cortex",
      "side": "Opposite side",
      "sources": [
       "stn",
-      "udis"
+      "udis",
+      "hbal"
      ]
     },
     {
@@ -5738,18 +5951,17 @@
      "signs": "A contaminant of illicit opioids destroys the pars compacta and causes sudden parkinsonism",
      "side": "Both sides",
      "sources": [
-      "sn"
+      "mptp"
      ]
     }
    ],
    "sources": [
     "bg",
     "mid",
-    "wacha"
+    "wacha",
+    "sn"
    ],
-   "unverified": [
-    "MPTP toxicity: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "substantia_nigra_compacta": {
    "function": "Dopamine neurons that project to the striatum, exciting the direct pathway and inhibiting the indirect pathway. Dark from neuromelanin.",
@@ -5768,7 +5980,8 @@
    "sources": [
     "bg",
     "ubg",
-    "mid"
+    "mid",
+    "sn"
    ],
    "unverified": []
   },
@@ -5789,7 +6002,8 @@
     "bg",
     "ubg",
     "wacha",
-    "mid"
+    "mid",
+    "sn"
    ],
    "unverified": [
     "Parkinson disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
@@ -5843,7 +6057,7 @@
      "signs": "Arms bend if the damage is above this nucleus and straighten if it is below, from loss of the rubrospinal drive to flexors. Decerebrate is worse",
      "side": "Usually both sides",
      "sources": [
-      "mid"
+      "post"
      ]
     }
    ],
@@ -5852,9 +6066,7 @@
     "ucbl",
     "wacha"
    ],
-   "unverified": [
-    "Decorticate or decerebrate posture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "periaqueductal_gray": {
    "function": "Gray matter around the aqueduct. Main control center for blocking pain, rich in opioid receptors; also shapes defensive behavior.",
@@ -5960,11 +6172,10 @@
     }
    ],
    "sources": [
-    "u5"
+    "u5",
+    "ponsb"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "rimlf": {
    "function": "Center for quick vertical (and twisting) eye movements, in the upper midbrain.",
@@ -5983,7 +6194,7 @@
      "signs": "Loss of vertical gaze, downward first, with early falls and stiffness",
      "side": "Both eyes",
      "sources": [
-      "mid"
+      "psp"
      ]
     }
    ],
@@ -5992,9 +6203,7 @@
     "rimlf",
     "thstr"
    ],
-   "unverified": [
-    "Progressive supranuclear palsy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "interstitial_nucleus_of_cajal": {
    "function": "Holds the eyes steady after vertical and twisting movements and helps posture of the head.",
@@ -6391,7 +6600,7 @@
      "signs": "Limbs straighten when this nucleus acts without control from above (damage below the red nucleus)",
      "side": "Usually both sides",
      "sources": [
-      "mid"
+      "post"
      ]
     }
    ],
@@ -6501,11 +6710,10 @@
    "correlates": [],
    "sources": [
     "uamy",
-    "uaut"
+    "uaut",
+    "ponsb"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "facial_colliculus": {
    "function": "Bump on the floor of the fourth ventricle where facial nerve fibers loop over the abducens nucleus.",
@@ -6516,18 +6724,17 @@
      "signs": "Gaze palsy toward the lesion with weakness of the whole half of the face",
      "side": "Same side",
      "sources": [
-      "bstroke"
+      "fcol"
      ]
     }
    ],
    "sources": [
     "ueye",
-    "u7"
+    "u7",
+    "fcol"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Facial colliculus syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "cerebellopontine_angle": {
@@ -6642,10 +6849,11 @@
    "correlates": [
     {
      "title": "Hypertrophic olivary degeneration",
-     "signs": "The olive swells after damage to its cerebellar loop, causing palatal tremor",
-     "side": "Same side after a central tegmental tract lesion",
+     "signs": "The olive swells after damage to its cerebellar loop, causing rhythmic movement of the palate (palatal tremor)",
+     "side": "The swollen olive is on the same side as a central tegmental tract lesion, and opposite a cerebellar lesion",
      "sources": [
-      "wmyo"
+      "wmyo",
+      "hod"
      ]
     }
    ],
@@ -6662,10 +6870,11 @@
    "correlates": [
     {
      "title": "Palatal tremor (myoclonus)",
-     "signs": "Rhythmic movement of the soft palate after damage to the loop joining the olive, dentate and red nucleus",
-     "side": "Same side after a central tegmental tract lesion; opposite side after a superior peduncle lesion",
+     "signs": "Rhythmic movement of the soft palate after damage to the loop joining the olive, dentate and red nucleus; the olive on one side swells",
+     "side": "Swollen olive: same side as a central tegmental tract lesion, opposite a cerebellar or superior peduncle lesion",
      "sources": [
-      "wmyo"
+      "wmyo",
+      "hod"
      ]
     }
    ],
@@ -6691,7 +6900,8 @@
    ],
    "sources": [
     "usom",
-    "bs"
+    "bs",
+    "ml"
    ],
    "unverified": []
   },
@@ -6710,7 +6920,8 @@
    ],
    "sources": [
     "usom",
-    "bs"
+    "bs",
+    "ml"
    ],
    "unverified": []
   },
@@ -6740,11 +6951,11 @@
    "blood_supply": "Posterior spinal artery.",
    "correlates": [],
    "sources": [
-    "usom"
+    "usom",
+    "ml"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "cuneate_tubercle": {
@@ -6752,16 +6963,16 @@
    "blood_supply": "Posterior spinal artery.",
    "correlates": [],
    "sources": [
-    "usom"
+    "usom",
+    "ml"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "internal_arcuate_fibers": {
    "function": "Second-order touch and position fibers that sweep forward and cross in the caudal medulla to form the medial lemniscus.",
-   "blood_supply": "Anterior spinal and vertebral branches.",
+   "blood_supply": "Anterior spinal artery.",
    "correlates": [
     {
      "title": "Which side is affected?",
@@ -6773,11 +6984,10 @@
     }
    ],
    "sources": [
-    "usom"
+    "usom",
+    "ml"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "hypoglossal_nucleus": {
    "function": "Drives all tongue muscles except palatoglossus. Lies near the midline under the floor of the fourth ventricle.",
@@ -7290,24 +7500,24 @@
   },
   "pontine_reticular_nuclei": {
    "function": "Send the pontine reticulospinal tract to the cord, raising tone in antigravity muscles.",
-   "blood_supply": "Paramedian basilar branches.",
+   "blood_supply": "Superior cerebellar, anterior inferior cerebellar and long pontine arteries.",
    "correlates": [
     {
      "title": "Decerebrate posture",
      "signs": "These cells act unchecked when control from above is lost",
      "side": "Usually both sides",
      "sources": [
-      "mid"
+      "post"
      ]
     }
    ],
    "sources": [
     "rf",
-    "s3m"
+    "s3m",
+    "ur20",
+    "ponsb"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Decerebrate posture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -7321,7 +7531,7 @@
      "side": "Body signs opposite side; tongue deviates to the same side",
      "sources": [
       "bstroke",
-      "cn"
+      "rule4"
      ]
     },
     {
@@ -7373,7 +7583,7 @@
      "side": "Named by the eye that cannot turn inward: same side as the lesion",
      "sources": [
       "mlf",
-      "ueye"
+      "rule4"
      ]
     },
     {
@@ -7398,8 +7608,9 @@
     {
      "title": "Palatal tremor",
      "signs": "Lesion causes swelling of the inferior olive and rhythmic palate movement",
-     "side": "Olive on the same side",
+     "side": "Swollen olive on the same side as the lesion",
      "sources": [
+      "hod",
       "wmyo"
      ]
     }
@@ -7506,10 +7717,10 @@
    ],
    "sources": [
     "ucbl",
-    "udis"
+    "udis",
+    "cblm"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Cerebellar hemorrhage or swelling: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -7557,10 +7768,11 @@
    ],
    "sources": [
     "ucbl",
-    "udis"
+    "udis",
+    "cblm",
+    "cbart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Alcoholic cerebellar degeneration: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Medulloblastoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
@@ -7620,10 +7832,10 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cbart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Alcoholic cerebellar degeneration: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -7663,11 +7875,10 @@
    ],
    "sources": [
     "ucbl",
-    "udis"
+    "udis",
+    "cbart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "flocculus": {
    "function": "Adjusts the vestibulo-ocular reflex and smooth tracking eye movements.",
@@ -7683,10 +7894,11 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cblm",
+    "cbart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -7704,10 +7916,10 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cbart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -7742,11 +7954,10 @@
    ],
    "sources": [
     "wherni",
-    "wchiari"
+    "wchiari",
+    "cbart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "primary_fissure": {
    "function": "Separates the anterior and posterior lobes of the cerebellum.",
@@ -7771,11 +7982,11 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cblm"
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Purkinje cell loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -7793,10 +8004,11 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cbart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
+    "Blood supply differs between sources. The StatPearls cerebellum page credits the posterior inferior cerebellar artery with the deep nuclei; the usual teaching is mainly the superior cerebellar artery.",
     "Hypertensive cerebellar hemorrhage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -7816,18 +8028,18 @@
     {
      "title": "Palatal tremor",
      "signs": "Damage to its link with the red nucleus and olive",
-     "side": "Olive on the opposite side",
+     "side": "Swollen olive on the opposite side to the lesion",
      "sources": [
+      "hod",
       "wmyo"
      ]
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cbart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "emboliform_nucleus": {
    "function": "With the globose nucleus forms the interposed nuclei, which adjust limb movement through the opposite red nucleus.",
@@ -7843,15 +8055,14 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cbart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "globose_nucleus": {
    "function": "With the emboliform nucleus forms the interposed nuclei, which adjust limb movement through the opposite red nucleus.",
-   "blood_supply": "Superior cerebellar and posterior inferior cerebellar arteries.",
+   "blood_supply": "Superior cerebellar artery.",
    "correlates": [
     {
      "title": "Lesion",
@@ -7863,11 +8074,10 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cbart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "fastigial_nucleus": {
    "function": "Innermost deep nucleus. Controls posture and balance through the vestibular nuclei and reticular formation.",
@@ -7883,10 +8093,10 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cbart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -7905,7 +8115,8 @@
    ],
    "sources": [
     "ucbl",
-    "pons"
+    "pons",
+    "ponsb"
    ],
    "unverified": []
   },
@@ -8175,7 +8386,7 @@
     "uhyp"
    ],
    "unverified": [
-    "Compression or widening: I could not open the cited source, so this is written from general knowledge."
+    "Compression or widening: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cerebral_aqueduct": {
@@ -8298,7 +8509,7 @@
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Trochlear palsy after head injury: I could not open the cited source, so this is written from general knowledge."
+    "Trochlear palsy after head injury: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "central_canal": {
@@ -8435,7 +8646,7 @@
      "signs": "The cingulate gyrus slides under it and can pinch the anterior cerebral artery",
      "side": "Leg weakness usually opposite the squeezed artery",
      "sources": [
-      "wherni"
+      "cing"
      ]
     },
     {
@@ -8493,7 +8704,7 @@
      "signs": "Small midbrain and pontine bleeds from downward pull on basilar branches; usually fatal",
      "side": "Midline",
      "sources": [
-      "tent"
+      "bh"
      ]
     }
    ],
@@ -8501,9 +8712,7 @@
     "wherni",
     "tent"
    ],
-   "unverified": [
-    "Duret hemorrhages: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "falx_cerebelli": {
    "function": "Small midline dural fold between the cerebellar hemispheres. The occipital sinus runs in its attached edge.",
@@ -8533,7 +8742,7 @@
      "signs": "Arachnoid and CSF push down through it and flatten the pituitary; often harmless",
      "side": "Midline",
      "sources": [
-      "pit"
+      "adeno"
      ]
     }
    ],
@@ -8542,8 +8751,7 @@
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Empty sella: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "arachnoid_mater": {
@@ -8735,9 +8943,7 @@
    "sources": [
     "wcist"
    ],
-   "unverified": [
-    "Abducens palsy: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "interpeduncular_cistern": {
    "function": "Between the cerebral peduncles. Contains the top of the basilar artery and cranial nerve III.",
@@ -8815,8 +9021,7 @@
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Craniopharyngioma: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "lumbar_cistern": {
@@ -8870,7 +9075,7 @@
      "signs": "A tight filum stretches the growing cord: leg weakness, foot deformity, back pain and bladder trouble; may have a tuft of hair or dimple over the spine",
      "side": "One or both sides",
      "sources": [
-      "smen"
+      "tether"
      ]
     }
    ],
@@ -8878,9 +9083,7 @@
     "wcist",
     "smen"
    ],
-   "unverified": [
-    "Tethered cord: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "spinal_dura": {
    "function": "Single-layered sac around the cord and roots, ending at about S2. Separated from bone by the epidural space.",
@@ -8891,7 +9094,7 @@
      "signs": "CSF leak after lumbar puncture: headache on sitting up that eases on lying down; a blood patch helps",
      "side": "Both sides",
      "sources": [
-      "smen"
+      "pdph"
      ]
     },
     {
@@ -8899,17 +9102,14 @@
      "signs": "Metastases in the epidural space press on the sac: back pain, then weakness and bladder trouble",
      "side": "Below the level, often both sides",
      "sources": [
-      "scord"
+      "smen"
      ]
     }
    ],
    "sources": [
     "smen"
    ],
-   "unverified": [
-    "Post-puncture headache: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Cord compression: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "cns_arteries": {
    "function": "Two internal carotid arteries supply the front of the brain and two vertebral arteries the back; the circle of Willis links them. The cord has one anterior and two posterior spinal arteries.",
@@ -8956,7 +9156,7 @@
      "signs": "Sixth nerve palsy first; a fistula causes a pulsating, red, bulging eye",
      "side": "Same side",
      "sources": [
-      "wcav"
+      "ccf"
      ]
     }
    ],
@@ -8978,7 +9178,7 @@
      "signs": "A curtain of darkness over one eye for minutes, from carotid emboli",
      "side": "Same eye",
      "sources": [
-      "ret"
+      "crao"
      ]
     },
     {
@@ -8986,7 +9186,7 @@
      "signs": "Sudden permanent loss of vision in an older adult with headache and jaw pain; start steroids at once",
      "side": "Same eye",
      "sources": [
-      "ret"
+      "gca"
      ]
     }
    ],
@@ -8995,9 +9195,7 @@
     "upup"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Amaurosis fugax: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Giant cell arteritis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "central_retinal_artery": {
@@ -9009,7 +9207,7 @@
      "signs": "Sudden painless loss of vision in one eye, pale retina with a cherry-red spot at the fovea",
      "side": "Same eye",
      "sources": [
-      "ret"
+      "crao"
      ]
     }
    ],
@@ -9017,8 +9215,7 @@
     "ret"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Central retinal artery occlusion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "middle_meningeal_artery": {
@@ -9075,7 +9272,7 @@
      "signs": "Progressive narrowing of the ring with fragile new vessels; strokes in children",
      "side": "Often both sides",
      "sources": [
-      "cow"
+      "moya"
      ]
     }
    ],
@@ -9083,9 +9280,7 @@
     "hemi",
     "waneu"
    ],
-   "unverified": [
-    "Moyamoya disease: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "anterior_cerebral_artery": {
    "function": "Supplies the medial surface of the frontal and parietal lobes, including the leg areas, and most of the corpus callosum.",
@@ -9387,7 +9582,7 @@
      "signs": "Neck pain after trauma or manipulation, then a brainstem or cerebellar stroke",
      "side": "Same side for ataxia and Horner",
      "sources": [
-      "bstroke"
+      "vad"
      ]
     },
     {
@@ -9395,7 +9590,7 @@
      "signs": "Arm exercise pulls blood backward down the artery: dizziness and a lower blood pressure in that arm",
      "side": "Same side as the subclavian narrowing, usually left",
      "sources": [
-      "arts"
+      "steal"
      ]
     }
    ],
@@ -9405,7 +9600,7 @@
    ],
    "unverified": [
     "Vertebral dissection: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Subclavian steal: I could not open the cited source, so this is written from general knowledge."
+    "Subclavian steal: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "pica": {
@@ -9570,7 +9765,8 @@
      "signs": "Paralysis and loss of pain and temperature below the level, bladder trouble; vibration and position sense are kept. A risk of aortic surgery",
      "side": "Both sides",
      "sources": [
-      "wacs"
+      "wacs",
+      "ambo"
      ]
     },
     {
@@ -9597,7 +9793,8 @@
      "signs": "Rare. Loss of vibration and position sense with strength and pain sense kept",
      "side": "Same side as the lesion, often both",
      "sources": [
-      "usom"
+      "scord",
+      "ambo"
      ]
     }
    ],
@@ -9605,9 +9802,7 @@
     "wacs",
     "usom"
    ],
-   "unverified": [
-    "Posterior cord syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "artery_of_adamkiewicz": {
    "function": "Largest feeder of the anterior spinal artery, for the lower cord. Usually arises on the left between T8 and L1.",
@@ -9624,12 +9819,11 @@
     }
    ],
    "sources": [
+    "akart",
     "wadam",
     "wacs"
    ],
-   "unverified": [
-    "Level of origin varies: this source says T8 to L1 on the left in about 75 percent; the structure list says T8 to L2."
-   ]
+   "unverified": []
   },
   "watershed_zone": {
    "function": "Border areas between two arterial territories, the last to receive blood.",
@@ -9640,7 +9834,7 @@
      "signs": "After severe low blood pressure: weakness of shoulders and hips with stronger hands and face (\"man in a barrel\")",
      "side": "Often both sides",
      "sources": [
-      "hemi"
+      "wsh"
      ]
     },
     {
@@ -9656,9 +9850,7 @@
     "hemi",
     "aph"
    ],
-   "unverified": [
-    "Watershed stroke: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "external_carotid_artery": {
    "function": "Supplies the face, scalp, jaw and dura. Gives the middle meningeal artery through its maxillary branch.",
@@ -9669,7 +9861,7 @@
      "signs": "Scalp tenderness, jaw pain on chewing and risk of blindness; biopsy the superficial temporal artery",
      "side": "One or both sides",
      "sources": [
-      "ret"
+      "gca"
      ]
     }
    ],
@@ -9677,8 +9869,7 @@
     "wedh"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Giant cell arteritis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "cns_veins": {
@@ -9708,7 +9899,7 @@
      "signs": "Headache, seizures and leg weakness, often on both sides; empty delta sign on contrast CT",
      "side": "Often both sides",
      "sources": [
-      "wcvst"
+      "cvst"
      ]
     }
    ],
@@ -9944,16 +10135,14 @@
      "signs": "Tear with minor injury in older adults, people with alcohol use disorder and shaken infants; crescent-shaped blood on CT",
      "side": "Weakness usually opposite side",
      "sources": [
-      "wsdh"
+      "sdh"
      ]
     }
    ],
    "sources": [
     "wsdh"
    ],
-   "unverified": [
-    "Subdural hematoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "superficial_middle_cerebral_vein": {
    "function": "Runs along the lateral sulcus and drains to the cavernous sinus.",
@@ -9964,7 +10153,7 @@
      "signs": "Seizure and weakness or aphasia",
      "side": "Opposite side",
      "sources": [
-      "wcvst"
+      "cvst"
      ]
     }
    ],
@@ -9984,7 +10173,7 @@
      "signs": "Seizures and weakness",
      "side": "Opposite side",
      "sources": [
-      "wcvst"
+      "cvst"
      ]
     }
    ],
@@ -10024,8 +10213,7 @@
      "signs": "Hoarseness, trouble swallowing, loss of gag and weak shoulder shrug, from a glomus tumor or clot pressing on cranial nerves IX, X and XI",
      "side": "Same side",
      "sources": [
-      "cn",
-      "u9"
+      "jfs"
      ]
     }
    ],
@@ -10033,9 +10221,7 @@
     "wsinus",
     "cn"
    ],
-   "unverified": [
-    "Jugular foramen syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "cranial_nerves": {
    "function": "Twelve pairs. I and II belong to the forebrain; III and IV leave the midbrain, V to VIII the pons, IX to XII mainly the medulla (XI starts in the upper neck cord).",
@@ -10078,7 +10264,7 @@
      "signs": "Loss of smell and optic atrophy on one side, papilledema on the other",
      "side": "Smell and optic atrophy same side; papilledema opposite side",
      "sources": [
-      "cn1s"
+      "fks"
      ]
     }
    ],
@@ -10088,8 +10274,7 @@
     "cn1s"
    ],
    "unverified": [
-    "Loss of smell (anosmia): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Olfactory groove meningioma (Foster Kennedy syndrome): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Loss of smell (anosmia): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "olfactory_bulb": {
@@ -10101,6 +10286,7 @@
      "signs": "Missing bulbs with loss of smell and delayed puberty",
      "side": "Both sides",
      "sources": [
+      "kall",
       "cn1s"
      ]
     }
@@ -10348,15 +10534,14 @@
    "sources": [
     "cn",
     "bs",
-    "cn3p"
+    "cn3p",
+    "cnart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "cn4_trochlear": {
    "function": "Moves the superior oblique, which turns the eye down when it looks inward and rotates it inward. The only nerve to leave the back of the brainstem, and it crosses. Enters the orbit through the superior orbital fissure.",
-   "blood_supply": "Superior cerebellar artery branches near the brainstem.",
+   "blood_supply": "Midbrain branches of the posterior cerebral and superior cerebellar arteries near the brainstem; internal carotid branches in the cavernous sinus.",
    "correlates": [
     {
      "title": "Trochlear palsy",
@@ -10371,11 +10556,10 @@
    "sources": [
     "cn",
     "u4",
-    "bs"
+    "bs",
+    "cnart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "cn5_trigeminal": {
    "function": "Feeling from the face, front of the scalp, eye, sinuses, mouth and front two-thirds of the tongue; moves the chewing muscles. Attaches to the side of the pons and divides into V1, V2 and V3.",
@@ -10401,11 +10585,11 @@
    "sources": [
     "u5",
     "cn",
-    "bs"
+    "bs",
+    "tri5",
+    "cnart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "trigeminal_ganglion": {
    "function": "Holds the cell bodies for facial touch, pain and temperature. Sits in a dural pocket (Meckel cave) on the petrous bone.",
@@ -10416,18 +10600,17 @@
      "signs": "Painful blisters in one division, usually V1. Blisters on the tip of the nose warn of eye involvement (Hutchinson sign)",
      "side": "Same side",
      "sources": [
-      "trig"
+      "zos"
      ]
     }
    ],
    "sources": [
     "cnrev",
-    "uamy"
+    "uamy",
+    "tri5",
+    "cnart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Herpes zoster (shingles): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "cn5_v1_ophthalmic": {
    "function": "Feeling from the forehead, upper lid, cornea and bridge of the nose. Incoming side of the corneal reflex. Passes through the cavernous sinus wall and superior orbital fissure.",
@@ -10460,7 +10643,7 @@
   },
   "cn5_v2_maxillary": {
    "function": "Feeling from the cheek, lower lid, side of the nose, upper lip, upper teeth and palate. Leaves the skull through the foramen rotundum.",
-   "blood_supply": "Branches of the maxillary artery.",
+   "blood_supply": "Internal carotid branches in the cavernous sinus and the maxillary artery at the foramen rotundum.",
    "correlates": [
     {
      "title": "Orbital floor (blowout) fracture",
@@ -10482,16 +10665,16 @@
    "sources": [
     "cn",
     "wcav",
-    "cnrev"
+    "cnrev",
+    "cnart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Orbital floor (blowout) fracture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cn5_v3_mandibular": {
    "function": "Feeling from the lower face, jaw, lower teeth and front two-thirds of the tongue (touch, not taste). The only division with motor fibers: chewing muscles, tensor tympani and tensor veli palatini. Leaves through the foramen ovale.",
-   "blood_supply": "Middle meningeal and accessory meningeal branches.",
+   "blood_supply": "Accessory meningeal artery and internal carotid branches in the cavernous sinus.",
    "correlates": [
     {
      "title": "Nerve lesion",
@@ -10512,10 +10695,10 @@
    ],
    "sources": [
     "cn",
-    "u5"
+    "u5",
+    "cnart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Dental anesthesia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -10551,11 +10734,10 @@
    "sources": [
     "ueye",
     "bs",
-    "cnrev"
+    "cnrev",
+    "cnart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Raised intracranial pressure: I could not open the cited source, so this is written from general knowledge.",
     "Cavernous sinus lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -10592,11 +10774,11 @@
    "sources": [
     "cn",
     "u7",
-    "bs"
+    "bs",
+    "facn",
+    "cnart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "nervus_intermedius": {
    "function": "Smaller root of the facial nerve. Carries taste from the front two-thirds of the tongue, ear canal sensation, and parasympathetic fibers for tears and saliva.",
@@ -10613,11 +10795,10 @@
    ],
    "sources": [
     "wnint",
-    "u7"
+    "u7",
+    "facn"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "geniculate_ganglion": {
    "function": "Holds the cell bodies for taste and ear sensation in the facial nerve. Parasympathetic fibers pass through without a relay.",
@@ -10636,19 +10817,16 @@
      "signs": "Facial palsy plus dry eye, loud sounds and loss of taste",
      "side": "Same side",
      "sources": [
-      "fpar",
-      "wnint"
+      "facn"
      ]
     }
    ],
    "sources": [
     "wnint",
-    "fpar"
+    "fpar",
+    "facn"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Lesion at or before the ganglion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "chorda_tympani": {
    "function": "Branch of the facial nerve that crosses the middle ear and joins the lingual nerve. Carries taste from the front two-thirds of the tongue and drives the submandibular and sublingual glands.",
@@ -10668,8 +10846,7 @@
     "ctymp"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Middle ear surgery or infection: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "greater_petrosal_nerve": {
@@ -10681,7 +10858,7 @@
      "signs": "Facial nerve damage at or before the geniculate ganglion",
      "side": "Same side",
      "sources": [
-      "wnint"
+      "facn"
      ]
     },
     {
@@ -10695,11 +10872,10 @@
    ],
    "sources": [
     "wnint",
-    "gpn"
+    "gpn",
+    "facn"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Dry eye: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Crocodile tears: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -10718,11 +10894,10 @@
    ],
    "sources": [
     "u7",
-    "fpar"
+    "fpar",
+    "facn"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "cn8_vestibulocochlear": {
    "function": "Hearing (cochlear part) and balance (vestibular part). Enters the brainstem at the cerebellopontine angle.",
@@ -10741,11 +10916,11 @@
    "sources": [
     "cn",
     "cnrev",
-    "bs"
+    "bs",
+    "cn8",
+    "cnart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "cn8_cochlear_nerve": {
    "function": "Carries hearing from the spiral ganglion to the cochlear nuclei.",
@@ -10763,11 +10938,10 @@
    ],
    "sources": [
     "cn",
-    "uaud"
+    "uaud",
+    "cn8"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "cn8_vestibular_nerve": {
    "function": "Carries head movement and gravity signals from the vestibular ganglion to the vestibular nuclei and cerebellum.",
@@ -10775,7 +10949,7 @@
    "correlates": [
     {
      "title": "Vestibular neuritis",
-     "signs": "Sudden constant vertigo for days with vomiting, after a viral illness; hearing is normal (if hearing is lost, it is labyrinthitis)",
+     "signs": "Sudden constant vertigo lasting a day or more with vomiting, often blamed on a virus; hearing is normal (if hearing is lost, it is labyrinthitis)",
      "side": "Falls toward the lesion; fast phase of nystagmus beats away",
      "sources": [
       "vneur"
@@ -10784,12 +10958,10 @@
    ],
    "sources": [
     "cn",
-    "uves"
+    "uves",
+    "cn8"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Vestibular neuritis: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "spiral_ganglion": {
    "function": "Cell bodies of the hearing nerve, inside the cochlea.",
@@ -10819,7 +10991,7 @@
    "correlates": [
     {
      "title": "Vestibular neuritis",
-     "signs": "Viral inflammation here is the likely cause",
+     "signs": "A virus reactivating here is one proposed cause; it is not proven",
      "side": "Same side",
      "sources": [
       "vneur"
@@ -10831,8 +11003,7 @@
     "cn8"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Vestibular neuritis: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "cn9_glossopharyngeal": {
@@ -10859,10 +11030,10 @@
    "sources": [
     "u9",
     "cn",
-    "bs"
+    "bs",
+    "cnart"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Glossopharyngeal neuralgia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -10875,7 +11046,7 @@
      "signs": "Loss of gag with hoarseness and weak shoulder",
      "side": "Same side",
      "sources": [
-      "cn"
+      "jfs"
      ]
     }
    ],
@@ -10884,8 +11055,7 @@
     "cnrev"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Jugular foramen tumor: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "cn10_vagus": {
@@ -10897,8 +11067,8 @@
      "signs": "Hoarse or nasal voice and trouble swallowing. The palate droops on the weak side and the uvula points away from it",
      "side": "Palate droops same side; uvula points to the opposite side",
      "sources": [
-      "uamb",
-      "cn"
+      "jfs",
+      "vag"
      ]
     },
     {
@@ -10906,20 +11076,17 @@
      "signs": "Strong vagal activity slows the heart and drops blood pressure",
      "side": null,
      "sources": [
-      "u10"
+      "vag"
      ]
     }
    ],
    "sources": [
     "cn",
     "uamb",
-    "u10"
+    "u10",
+    "cnart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Nerve lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Vasovagal fainting: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "vagal_ganglia": {
    "function": "Superior and inferior ganglia of the vagus with its sensory cell bodies.",
@@ -10930,7 +11097,7 @@
      "signs": "Hoarseness, trouble swallowing and pulsing tinnitus",
      "side": "Same side",
      "sources": [
-      "cn"
+      "jfs"
      ]
     }
    ],
@@ -11004,7 +11171,7 @@
   },
   "cn11_accessory": {
    "function": "Moves the sternocleidomastoid (turns the head to the opposite side) and trapezius (lifts the shoulder). Arises from the upper neck cord, enters the skull through the foramen magnum and leaves by the jugular foramen.",
-   "blood_supply": "Upper cervical cord vessels; occipital and transverse cervical branches in the neck.",
+   "blood_supply": "Upper cervical segmental arteries (spinal root); ascending pharyngeal branches at the jugular foramen.",
    "correlates": [
     {
      "title": "Nerve injury",
@@ -11018,16 +11185,16 @@
    ],
    "sources": [
     "u11",
-    "cn"
+    "cn",
+    "cnart"
    ],
    "unverified": [
-    "Upper motor neuron supply to these muscles is described differently between sources. UTHealth says input is from both hemispheres, so one-sided cortical lesions cause only mild signs.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Upper motor neuron supply to these muscles is described differently between sources. UTHealth says input is from both hemispheres, so one-sided cortical lesions cause only mild signs."
    ]
   },
   "cn12_hypoglossal": {
    "function": "Moves all tongue muscles except the palatoglossus (cranial nerve X). Leaves the medulla between the pyramid and olive and the skull through the hypoglossal canal.",
-   "blood_supply": "Anterior spinal and vertebral branches near the brainstem; ascending pharyngeal and lingual branches further on.",
+   "blood_supply": "Vertebral branches near the brainstem; ascending pharyngeal artery at the hypoglossal canal.",
    "correlates": [
     {
      "title": "Lower motor neuron lesion",
@@ -11050,11 +11217,10 @@
    "sources": [
     "whypo",
     "cn",
-    "bs"
+    "bs",
+    "cnart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "autonomic_ganglia": {
    "function": "Relay stations where preganglionic fibers meet the cells that reach the organs. In the head, four parasympathetic ganglia hang on branches of cranial nerve V; sympathetic ganglia lie in the trunk beside the spine.",
@@ -11071,7 +11237,7 @@
   },
   "ciliary_ganglion": {
    "function": "Parasympathetic relay behind the eye for cranial nerve III. Drives the pupil sphincter and ciliary muscle.",
-   "blood_supply": "Ophthalmic artery branches.",
+   "blood_supply": "Small branches of the ophthalmic artery (posterior ciliary, central retinal and muscular branches).",
    "correlates": [
     {
      "title": "Adie tonic pupil",
@@ -11084,11 +11250,10 @@
     }
    ],
    "sources": [
-    "upup"
+    "upup",
+    "cg"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "pterygopalatine_ganglion": {
    "function": "Parasympathetic relay for cranial nerve VII. Drives tears and nasal and palatal glands.",
@@ -11308,6 +11473,7 @@
      "signs": "Fovea stands out against a pale retina in central retinal artery occlusion and Tay-Sachs disease",
      "side": "One eye for occlusion; both for Tay-Sachs",
      "sources": [
+      "crao",
       "fov"
      ]
     }
@@ -11405,13 +11571,12 @@
    ],
    "sources": [
     "uaud",
-    "earp"
+    "earp",
+    "cn8"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Noise or age-related hearing loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Drug damage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Meniere disease: I could not open the cited source, so this is written from general knowledge."
+    "Drug damage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "organ_of_corti": {
@@ -11429,10 +11594,10 @@
    ],
    "sources": [
     "earp",
-    "uaud"
+    "uaud",
+    "cn8"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Hair cell loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -11451,11 +11616,10 @@
    ],
    "sources": [
     "bppv",
-    "uves"
+    "uves",
+    "cn8"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "utricle": {
    "function": "Senses tilt and straight-line movement in the horizontal plane, using calcium crystals (otoliths).",
@@ -11472,10 +11636,10 @@
    ],
    "sources": [
     "uves",
-    "inear"
+    "inear",
+    "cn8"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Benign paroxysmal positional vertigo: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -11494,11 +11658,11 @@
    ],
    "sources": [
     "uves",
-    "inear"
+    "inear",
+    "cn8"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Meniere disease: I could not open the cited source, so this is written from general knowledge."
+    "Meniere disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "malleus": {
@@ -11558,9 +11722,7 @@
     "midear",
     "otos"
    ],
-   "unverified": [
-    "Otosclerosis: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "spinal_cord": {
    "function": "Carries sensation up and movement down, and runs reflexes. Ends at about L1 to L2 in adults.",
@@ -11571,16 +11733,17 @@
      "signs": "Loss of all sensation and movement below the level. Limp and without reflexes at first (spinal shock), then spastic",
      "side": "Both sides below the level",
      "sources": [
-      "wbs",
-      "udis"
+      "sci",
+      "sshk"
      ]
     },
     {
      "title": "Brown-Sequard syndrome (half cut)",
-     "signs": "Spastic weakness and loss of vibration and position sense on one side; loss of pain and temperature on the other, from a few segments below",
-     "side": "Weakness and vibration same side; pain and temperature opposite side",
+     "signs": "Below the cut: spastic weakness and loss of vibration and position sense on one side; loss of pain and temperature on the other, from a few segments below. At the level of the cut: limp weakness and loss of all sensation",
+     "side": "Weakness, vibration loss and signs at the level same side; pain and temperature opposite side",
      "sources": [
-      "wbs"
+      "wbs",
+      "ambo"
      ]
     },
     {
@@ -11598,9 +11761,7 @@
     "wacs",
     "wadam"
    ],
-   "unverified": [
-    "Complete transection: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "spinal_cord_cervical": {
    "function": "C1 to C8. Serves the neck, diaphragm and arms, and carries all long tracts for the body.",
@@ -11611,7 +11772,8 @@
      "signs": "Neck hyperextension, often in an older adult with spondylosis: arms weaker than legs, with patchy sensory loss",
      "side": "Both sides",
      "sources": [
-      "ccs"
+      "ccs",
+      "ambo"
      ]
     },
     {
@@ -11619,8 +11781,7 @@
      "signs": "Quadriplegia and, above C3, inability to breathe",
      "side": "Both sides below the level",
      "sources": [
-      "udis",
-      "phren"
+      "sci"
      ]
     },
     {
@@ -11650,15 +11811,16 @@
      "signs": "Paralysis of the legs with a sensory level on the trunk (T4 nipple, T10 navel)",
      "side": "Both sides below the level",
      "sources": [
-      "udis"
+      "sci"
      ]
     },
     {
      "title": "Autonomic dysreflexia",
-     "signs": "Injury above T6: sudden severe high blood pressure with headache and slow pulse, set off by a full bladder or bowel",
+     "signs": "Injury at T6 or above: sudden severe high blood pressure with headache and slow pulse, set off by a full bladder or bowel",
      "side": null,
      "sources": [
-      "scord"
+      "adys",
+      "sci"
      ]
     }
    ],
@@ -11668,8 +11830,7 @@
     "wadam"
    ],
    "unverified": [
-    "Injury: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Autonomic dysreflexia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Injury: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "spinal_cord_lumbar": {
@@ -11681,7 +11842,7 @@
      "signs": "Destroys anterior horn cells: limp, wasted, uneven weakness, legs more than arms, with normal sensation",
      "side": "Uneven, often one side worse",
      "sources": [
-      "udis"
+      "pol"
      ]
     }
    ],
@@ -11711,7 +11872,7 @@
      "signs": "Kept feeling around the anus after cord injury means the injury is incomplete, with a better outlook",
      "side": null,
      "sources": [
-      "scord"
+      "sci"
      ]
     }
    ],
@@ -11896,7 +12057,6 @@
     "wliss"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Opioid pain relief: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -11970,17 +12130,16 @@
      "signs": "Cord injury above T6 cuts off control of these cells: low blood pressure with a slow pulse",
      "side": null,
      "sources": [
-      "scord"
+      "sci"
      ]
     }
    ],
    "sources": [
-    "wiml"
+    "wiml",
+    "wacs"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Multiple system atrophy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Neurogenic shock: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Multiple system atrophy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "ciliospinal_center": {
@@ -11998,11 +12157,10 @@
     }
    ],
    "sources": [
-    "upup"
+    "upup",
+    "wacs"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "sacral_parasympathetic_nucleus": {
    "function": "Neurons at S2 to S4 that empty the bladder and bowel and drive erection.",
@@ -12035,7 +12193,7 @@
      "signs": "Lower motor neuron signs only: limp weakness, wasting, fasciculations, lost reflexes, normal sensation",
      "side": "Uneven in polio; both sides in spinal muscular atrophy",
      "sources": [
-      "udis"
+      "pol"
      ]
     },
     {
@@ -12052,8 +12210,7 @@
     "wacs"
    ],
    "unverified": [
-    "Poliomyelitis and spinal muscular atrophy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Amyotrophic lateral sclerosis: I could not open the cited source, so this is written from general knowledge."
+    "Poliomyelitis and spinal muscular atrophy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "phrenic_nucleus": {
@@ -12065,17 +12222,15 @@
      "signs": "Loss of diaphragm movement; needs a ventilator",
      "side": "Both sides",
      "sources": [
-      "phren"
+      "sci"
      ]
     }
    ],
    "sources": [
-    "phren"
+    "phren",
+    "wacs"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "High cervical injury: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "spinal_accessory_nucleus": {
    "function": "Motor neurons from the lower medulla to about C5 for the sternocleidomastoid and trapezius.",
@@ -12119,22 +12274,20 @@
     }
    ],
    "sources": [
-    "wonuf"
+    "wonuf",
+    "wacs"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "spinal_border_cells": {
    "function": "Cells at the edge of the lumbar ventral horn that start the ventral spinocerebellar tract.",
    "blood_supply": "Anterior spinal artery.",
    "correlates": [],
    "sources": [
-    "wsc"
+    "wsc",
+    "wacs"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "spinal_white_matter": {
    "function": "Long tracts around the gray matter: dorsal, lateral and anterior columns.",
@@ -12145,7 +12298,7 @@
      "signs": "Patchy, uneven tract signs with a tingling shock down the spine on bending the neck (Lhermitte sign)",
      "side": "Uneven",
      "sources": [
-      "scord"
+      "ms"
      ]
     },
     {
@@ -12161,9 +12314,7 @@
     "scord",
     "wacs"
    ],
-   "unverified": [
-    "Multiple sclerosis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "dorsal_columns": {
    "function": "Fine touch, vibration and position sense from the same side of the body, on the way to the medulla.",
@@ -12268,7 +12419,8 @@
      "signs": "Paralysis and loss of pain and temperature with vibration sense kept",
      "side": "Both sides",
      "sources": [
-      "wacs"
+      "wacs",
+      "ambo"
      ]
     }
    ],
@@ -12369,7 +12521,7 @@
      "signs": "Varicella-zoster hides here and returns as a painful blistering rash in one dermatome",
      "side": "One side, does not cross the midline",
      "sources": [
-      "fpar"
+      "zos"
      ]
     },
     {
@@ -12387,7 +12539,6 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Shingles: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Sensory neuronopathy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -12408,7 +12559,7 @@
      "signs": "Weakness climbing from the legs with lost reflexes, days to weeks after infection. CSF shows high protein with few cells",
      "side": "Both sides, even",
      "sources": [
-      "fpar"
+      "gbs"
      ]
     }
    ],
@@ -12417,8 +12568,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Root compression: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Guillain-Barre syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Root compression: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "spinal_nerves": {
@@ -12430,7 +12580,7 @@
      "signs": "Usually presses the lower-numbered root: L4-L5 disc hits L5, L5-S1 disc hits S1, C6-C7 disc hits C7",
      "side": "Same side",
      "sources": [
-      "wces"
+      "disc"
      ]
     }
    ],
@@ -12453,7 +12603,8 @@
      "signs": "Loss of pain and temperature from a few segments below",
      "side": "Opposite side",
      "sources": [
-      "wbs"
+      "wbs",
+      "ambo"
      ]
     },
     {
@@ -12477,22 +12628,21 @@
    "blood_supply": "Anterior spinal artery.",
    "correlates": [],
    "sources": [
-    "uves"
+    "uves",
+    "wacs"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "spinal_intermediate_zone": {
    "function": "Gray matter between the dorsal and ventral horns, holding interneurons, Clarke nucleus and autonomic cells.",
    "blood_supply": "Anterior spinal artery.",
    "correlates": [],
    "sources": [
-    "scord"
+    "scord",
+    "wacs"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "spino_olivary_tract": {
@@ -12575,7 +12725,8 @@
      "signs": "Loss of pain and temperature from about 2 to 3 segments below",
      "side": "Opposite side",
      "sources": [
-      "wbs"
+      "wbs",
+      "ambo"
      ]
     },
     {
@@ -12629,12 +12780,12 @@
    "blood_supply": "Anterior spinal artery.",
    "correlates": [],
    "sources": [
-    "upain"
+    "upain",
+    "wacs"
    ],
    "unverified": [
     "Share of crossed and uncrossed fibers: not confirmed.",
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "spinomesencephalic_tract": {
@@ -12642,11 +12793,11 @@
    "blood_supply": "Anterior spinal artery.",
    "correlates": [],
    "sources": [
-    "upain"
+    "upain",
+    "wacs"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "dorsal_spinocerebellar_tract": {
@@ -12749,10 +12900,11 @@
     },
     {
      "title": "Brown-Sequard syndrome",
-     "signs": "Spastic weakness and loss of vibration and position sense on one side, loss of pain and temperature on the other",
-     "side": "Weakness and vibration loss same side; pain and temperature loss opposite side",
+     "signs": "Below the cut: spastic weakness and loss of vibration and position sense on one side, loss of pain and temperature on the other. At the level of the cut: limp weakness and loss of all sensation",
+     "side": "Weakness, vibration loss and signs at the level same side; pain and temperature loss opposite side",
      "sources": [
-      "wbs"
+      "wbs",
+      "ambo"
      ]
     },
     {
@@ -12774,12 +12926,11 @@
    ],
    "sources": [
     "lcst",
-    "udis"
+    "udis",
+    "wacs"
    ],
    "unverified": [
-    "The proportion of fibers that cross is given as anything from 75 to 90 percent depending on the source.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Amyotrophic lateral sclerosis: I could not open the cited source, so this is written from general knowledge."
+    "The proportion of fibers that cross is given as anything from 75 to 90 percent depending on the source."
    ]
   },
   "anterior_corticospinal_tract": {
@@ -12822,8 +12973,7 @@
      "signs": "Damage on both sides: slurred speech, trouble swallowing, brisk jaw jerk, and sudden crying or laughing",
      "side": "Both sides",
      "sources": [
-      "uamb",
-      "u5"
+      "cbt"
      ]
     }
    ],
@@ -12834,8 +12984,7 @@
     "pons"
    ],
    "unverified": [
-    "Sources disagree on how much input the hypoglossal and accessory nuclei get from each side. The common Step 1 teaching is used here.",
-    "Pseudobulbar palsy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Sources disagree on how much input the hypoglossal and accessory nuclei get from each side. The common Step 1 teaching is used here."
    ]
   },
   "rubrospinal_tract": {
@@ -12847,7 +12996,7 @@
      "signs": "Arms flex when damage is above the red nucleus and this tract still works",
      "side": "Usually both sides",
      "sources": [
-      "mid"
+      "post"
      ]
     }
    ],
@@ -12857,8 +13006,7 @@
    ],
    "unverified": [
     "How far down the human cord it runs is disputed.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Decorticate posture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "tectospinal_tract": {
@@ -12882,7 +13030,7 @@
      "signs": "Arms and legs straighten when this tract acts without control from above (damage below the red nucleus)",
      "side": "Usually both sides",
      "sources": [
-      "mid"
+      "post"
      ]
     },
     {
@@ -12895,10 +13043,10 @@
     }
    ],
    "sources": [
-    "uves"
+    "uves",
+    "wacs"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Decerebrate posture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Vestibular lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
@@ -12908,11 +13056,10 @@
    "blood_supply": "Anterior spinal artery (cord).",
    "correlates": [],
    "sources": [
-    "uves"
+    "uves",
+    "wacs"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "pontine_reticulospinal_tract": {
    "function": "Raises tone in antigravity muscles. From the pontine reticular formation down the same side.",
@@ -12928,16 +13075,16 @@
     }
    ],
    "sources": [
-    "s3m"
+    "s3m",
+    "ur20",
+    "wacs"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Spasticity: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "medullary_reticulospinal_tract": {
-   "function": "Lowers extensor tone. From the medullary reticular formation, mostly down the same side with some crossed fibers.",
+   "function": "Mainly inhibits voluntary movement and reflexes, which counters the pontine tract. From the medullary reticular formation, to both sides of the cord, mostly the same side.",
    "blood_supply": "Anterior spinal artery (cord).",
    "correlates": [
     {
@@ -12950,11 +13097,11 @@
     }
    ],
    "sources": [
-    "s3m"
+    "s3m",
+    "ur20",
+    "wacs"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Spasticity: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -13095,11 +13242,10 @@
     }
    ],
    "sources": [
-    "uaud"
+    "uaud",
+    "cn8"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "vestibular_pathway": {
    "function": "Balance signals from the inner ear to the vestibular nuclei, then to the eyes, cord, cerebellum and, through the thalamus, the parietal cortex.",
@@ -13254,11 +13400,10 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cbart"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "fastigial_projection": {
    "function": "Fastigial nucleus to the vestibular nuclei and reticular formation for balance and trunk posture.",
@@ -13274,11 +13419,11 @@
     }
    ],
    "sources": [
-    "ucbl"
+    "ucbl",
+    "cbart"
    ],
    "unverified": [
     "Which side it acts on, and its peduncle, were not stated in the source.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -13384,10 +13529,11 @@
    ],
    "sources": [
     "bg",
-    "wda"
+    "wda",
+    "sn",
+    "cbs"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Drug-induced movement disorders: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -13449,11 +13595,10 @@
     }
    ],
    "sources": [
-    "wtida"
+    "wtida",
+    "adeno"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "papez_circuit": {
    "function": "Memory loop: hippocampus, fornix, mammillary bodies, mammillothalamic tract, anterior thalamus, cingulate gyrus, cingulum, entorhinal cortex, back to the hippocampus.",
@@ -13561,7 +13706,7 @@
      "signs": "In an awake person, cold water in one ear makes nystagmus beat away from that ear, warm water toward it (COWS: cold opposite, warm same). In coma with an intact brainstem the eyes drift toward the cold ear",
      "side": "Depends on the ear tested",
      "sources": [
-      "mlf"
+      "calor"
      ]
     },
     {
@@ -13640,7 +13785,7 @@
      "signs": "Loss of vertical gaze, downward first, with early falls",
      "side": "Both eyes",
      "sources": [
-      "mid"
+      "psp"
      ]
     }
    ],
@@ -13650,9 +13795,7 @@
     "rimlf",
     "thstr"
    ],
-   "unverified": [
-    "Progressive supranuclear palsy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "corneal_reflex": {
    "function": "Touching one cornea blinks both eyes. In: V1. Out: facial nerve to orbicularis oculi on both sides.",
@@ -13693,16 +13836,17 @@
      "signs": "Upper motor neuron damage on both sides above the pons, as in pseudobulbar palsy or ALS. A normal jaw jerk with brisk arm reflexes points to the neck cord",
      "side": "Both sides",
      "sources": [
+      "jaw",
       "u5"
      ]
     }
    ],
    "sources": [
     "u5",
-    "jaw"
+    "jaw",
+    "ponsb"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Brisk jaw jerk: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -13723,7 +13867,7 @@
      "signs": "Palate rises only on the good side; uvula points to the good side",
      "side": "Palate droops same side",
      "sources": [
-      "uamb"
+      "jfs"
      ]
     },
     {
@@ -13740,10 +13884,7 @@
     "uamb",
     "lms"
    ],
-   "unverified": [
-    "Cranial nerve X lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Absent on both sides: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "muscle_stretch_reflex": {
    "function": "Tapping a tendon stretches the muscle and it contracts. One synapse: Ia sensory fiber to anterior horn motor neuron. Levels: ankle S1, knee L2 to L4, biceps C5 to C6, triceps C7 to C8.",
@@ -13754,6 +13895,7 @@
      "signs": "Lower motor neuron, root or sensory nerve damage at that level",
      "side": "Same side",
      "sources": [
+      "dtr",
       "udis"
      ]
     },

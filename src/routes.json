@@ -1,0 +1,494 @@
+{
+  "dcml_pathway": [
+    {
+      "at": "1",
+      "stops": [
+        "S dorsal_root_ganglion @lumbar",
+        "S dorsal_root path",
+        "S fasciculus_gracilis path",
+        "S fasciculus_cuneatus show"
+      ]
+    },
+    { "at": "2", "stops": ["S gracile_nucleus", "S cuneate_nucleus show"] },
+    { "at": "x", "stops": ["M internal_arcuate_fibers", "O medial_lemniscus path"] },
+    { "at": "3", "stops": ["O thalamus_vpl", "O internal_capsule_posterior_limb"] },
+    { "at": "end", "stops": ["O primary_somatosensory_cortex"] }
+  ],
+  "lateral_spinothalamic_tract": [
+    {
+      "at": "1",
+      "stops": ["S dorsal_root_ganglion @lumbar", "S dorsal_root path", "S lissauer_tract @lumbar"]
+    },
+    { "at": "2", "stops": ["S dorsal_horn @lumbar", "S substantia_gelatinosa show"] },
+    {
+      "at": "x",
+      "stops": [
+        "M anterior_white_commissure @lumbar",
+        "O spinothalamic_bundle_cord path",
+        "O spinothalamic_bundle_brainstem path"
+      ]
+    },
+    { "at": "3", "stops": ["O thalamus_vpl", "O internal_capsule_posterior_limb"] },
+    { "at": "end", "stops": ["O primary_somatosensory_cortex"] }
+  ],
+  "anterior_spinothalamic_tract": [
+    { "at": "1", "stops": ["S dorsal_root_ganglion @lumbar", "S dorsal_root path"] },
+    { "at": "2", "stops": ["S dorsal_horn @lumbar"] },
+    {
+      "at": "x",
+      "stops": [
+        "M anterior_white_commissure @lumbar",
+        "O spinothalamic_bundle_cord path",
+        "O spinothalamic_bundle_brainstem path"
+      ]
+    },
+    { "at": "3", "stops": ["O thalamus_vpl", "O internal_capsule_posterior_limb"] },
+    { "at": "end", "stops": ["O primary_somatosensory_cortex"] }
+  ],
+  "spinoreticular_tract": [
+    { "at": "1", "stops": ["S dorsal_root_ganglion @lumbar", "S dorsal_root path"] },
+    { "at": "2", "stops": ["S dorsal_horn @lumbar"] },
+    { "at": "x", "stops": ["M anterior_white_commissure @lumbar show", "B spinothalamic_bundle_cord path"] },
+    { "at": "3", "stops": ["B reticular_formation"] },
+    { "at": "end", "stops": ["B thalamus_intralaminar"] }
+  ],
+  "spinomesencephalic_tract": [
+    { "at": "1", "stops": ["S dorsal_root_ganglion @lumbar", "S dorsal_root path"] },
+    { "at": "2", "stops": ["S dorsal_horn @lumbar"] },
+    {
+      "at": "x",
+      "stops": [
+        "M anterior_white_commissure @lumbar",
+        "O spinothalamic_bundle_cord path",
+        "O spinothalamic_bundle_brainstem path"
+      ]
+    },
+    { "at": "end", "stops": ["O periaqueductal_gray", "O superior_colliculus"] }
+  ],
+  "dorsal_spinocerebellar_tract": [
+    {
+      "at": "1",
+      "stops": ["S dorsal_root_ganglion @lumbar", "S dorsal_root path", "S fasciculus_gracilis path"]
+    },
+    { "at": "2", "stops": ["S clarke_nucleus @thoracic", "S inferior_cerebellar_peduncle path"] },
+    { "at": "end", "stops": ["S cerebellar_intermediate_zone", "S cerebellar_vermis"] }
+  ],
+  "ventral_spinocerebellar_tract": [
+    { "at": "1", "stops": ["S dorsal_root_ganglion @lumbar", "S dorsal_root path"] },
+    { "at": "2", "stops": ["S spinal_border_cells @lumbar"] },
+    {
+      "at": "x",
+      "stops": [
+        "M anterior_white_commissure @lumbar",
+        "O ventral_spinocerebellar_tract path",
+        "O superior_cerebellar_peduncle path"
+      ],
+      "title": "First crossing"
+    },
+    { "at": "x", "stops": ["M cerebellar_vermis"], "title": "Second crossing" },
+    { "at": "end", "stops": ["S cerebellar_intermediate_zone", "S cerebellar_vermis show"] }
+  ],
+  "cuneocerebellar_tract": [
+    {
+      "at": "1",
+      "stops": ["S dorsal_root_ganglion @cervical", "S dorsal_root path", "S fasciculus_cuneatus path"]
+    },
+    { "at": "2", "stops": ["S accessory_cuneate_nucleus", "S inferior_cerebellar_peduncle path"] },
+    { "at": "end", "stops": ["S cerebellum"] }
+  ],
+  "rostral_spinocerebellar_tract": [
+    { "at": "1", "stops": ["S dorsal_root_ganglion @cervical", "S dorsal_root path"] },
+    {
+      "at": "2",
+      "stops": [
+        "S spinal_gray_matter @cervical",
+        "S inferior_cerebellar_peduncle path",
+        "S superior_cerebellar_peduncle show"
+      ]
+    },
+    { "at": "end", "stops": ["S cerebellar_anterior_lobe"] }
+  ],
+  "lateral_corticospinal_tract": [
+    {
+      "at": "upper",
+      "stops": [
+        "S primary_motor_cortex",
+        "S premotor_cortex show",
+        "S supplementary_motor_area show",
+        "S primary_somatosensory_cortex show",
+        "S corticospinal_tract_brain path",
+        "S corona_radiata show",
+        "S internal_capsule_posterior_limb show",
+        "S crus_cerebri show",
+        "S basilar_pons show",
+        "S pyramid"
+      ]
+    },
+    { "at": "x", "stops": ["M pyramidal_decussation", "O lateral_corticospinal_tract path"] },
+    { "at": "lower", "stops": ["O ventral_horn @lumbar", "O ventral_root path"] }
+  ],
+  "anterior_corticospinal_tract": [
+    {
+      "at": "upper",
+      "stops": [
+        "S primary_motor_cortex",
+        "S premotor_cortex show",
+        "S supplementary_motor_area show",
+        "S primary_somatosensory_cortex show",
+        "S corticospinal_tract_brain path",
+        "S corona_radiata show",
+        "S internal_capsule_posterior_limb show",
+        "S crus_cerebri show",
+        "S basilar_pons show",
+        "S pyramid",
+        "S anterior_corticospinal_tract path"
+      ]
+    },
+    { "at": "x", "stops": ["M anterior_white_commissure @cervical"] },
+    { "at": "lower", "stops": ["O ventral_horn @cervical", "O ventral_root path"] }
+  ],
+  "corticobulbar_tract": [
+    {
+      "at": "upper",
+      "stops": [
+        "S primary_motor_cortex",
+        "S corticobulbar_tract path",
+        "S corona_radiata show",
+        "S internal_capsule_genu show",
+        "S crus_cerebri show",
+        "S basilar_pons show"
+      ]
+    },
+    { "at": "x", "stops": ["B facial_motor_nucleus"] },
+    {
+      "at": "lower",
+      "stops": [
+        "B facial_motor_nucleus",
+        "B trigeminal_motor_nucleus show",
+        "B nucleus_ambiguus show",
+        "B hypoglossal_nucleus show",
+        "B spinal_accessory_nucleus show"
+      ]
+    }
+  ],
+  "rubrospinal_tract": [
+    { "at": "upper", "stops": ["S red_nucleus"] },
+    { "at": "x", "stops": ["M ventral_tegmental_decussation", "O rubrospinal_tract path"] },
+    { "at": "lower", "stops": ["O ventral_horn @cervical", "O ventral_root path"] }
+  ],
+  "tectospinal_tract": [
+    { "at": "upper", "stops": ["S superior_colliculus"] },
+    { "at": "x", "stops": ["M dorsal_tegmental_decussation", "O tectospinal_tract path"] },
+    { "at": "lower", "stops": ["O ventral_horn @cervical", "O ventral_root path"] }
+  ],
+  "lateral_vestibulospinal_tract": [
+    { "at": "upper", "stops": ["S lateral_vestibular_nucleus", "S lateral_vestibulospinal_tract path"] },
+    { "at": "lower", "stops": ["S ventral_horn @lumbar", "S ventral_root path"] }
+  ],
+  "medial_vestibulospinal_tract": [
+    { "at": "upper", "stops": ["S medial_vestibular_nucleus"] },
+    { "at": "x", "stops": ["B medial_longitudinal_fasciculus show", "B medial_vestibulospinal_tract path"] },
+    { "at": "lower", "stops": ["B ventral_horn @cervical", "B ventral_root path"] }
+  ],
+  "pontine_reticulospinal_tract": [
+    { "at": "upper", "stops": ["S pontine_reticular_nuclei", "S pontine_reticulospinal_tract path"] },
+    { "at": "lower", "stops": ["S ventral_horn @lumbar", "S ventral_root path"] }
+  ],
+  "medullary_reticulospinal_tract": [
+    { "at": "upper", "stops": ["S gigantocellular_nucleus"] },
+    { "at": "x", "stops": ["B medullary_reticulospinal_tract path"] },
+    { "at": "lower", "stops": ["B ventral_horn @cervical", "B ventral_root path"] }
+  ],
+  "descending_hypothalamic_tract": [
+    { "at": "1", "stops": ["S hypothalamus", "S midbrain =midbrain", "S pons =pons", "S medulla =medulla"] },
+    {
+      "at": "2",
+      "stops": [
+        "S ciliospinal_center @upper_thoracic",
+        "S intermediolateral_nucleus show",
+        "S sympathetic_trunk path"
+      ]
+    },
+    {
+      "at": "3",
+      "stops": [
+        "S superior_cervical_ganglion",
+        "S internal_carotid_artery path",
+        "S cavernous_sinus",
+        "S cn5_v1_ophthalmic path"
+      ]
+    },
+    { "at": "end", "stops": [] }
+  ],
+  "descending_pain_control": [
+    { "at": "1", "stops": ["S periaqueductal_gray"] },
+    { "at": "2", "stops": ["M nucleus_raphe_magnus"] },
+    { "at": "3", "stops": ["B dorsal_horn @cervical"] }
+  ],
+  "ventral_trigeminothalamic_tract": [
+    { "at": "1", "stops": ["S trigeminal_ganglion", "S cn5_trigeminal path", "S spinal_trigeminal_tract"] },
+    { "at": "2", "stops": ["S spinal_trigeminal_nucleus", "S trigeminal_principal_nucleus show"] },
+    { "at": "x", "stops": ["O medial_lemniscus path"] },
+    { "at": "3", "stops": ["O thalamus_vpm", "O internal_capsule_posterior_limb"] },
+    { "at": "end", "stops": ["O primary_somatosensory_cortex"] }
+  ],
+  "dorsal_trigeminothalamic_tract": [
+    { "at": "1", "stops": ["S trigeminal_ganglion", "S cn5_trigeminal path"] },
+    { "at": "2", "stops": ["S trigeminal_principal_nucleus"] },
+    { "at": "3", "stops": ["S thalamus_vpm", "S internal_capsule_posterior_limb"] },
+    { "at": "end", "stops": ["S primary_somatosensory_cortex"] }
+  ],
+  "visual_pathway": [
+    { "at": "1", "stops": ["S retina", "S cn2_optic path"] },
+    { "at": "x", "stops": ["M optic_chiasm show", "B optic_tract path"] },
+    {
+      "at": "2",
+      "stops": [
+        "B lateral_geniculate_nucleus",
+        "B optic_radiation path",
+        "B meyer_loop show",
+        "B parietal_optic_radiation show"
+      ]
+    },
+    { "at": "end", "stops": ["B primary_visual_cortex", "B calcarine_sulcus show"] }
+  ],
+  "auditory_pathway": [
+    { "at": "1", "stops": ["S spiral_ganglion", "S cn8_cochlear_nerve path"] },
+    { "at": "2", "stops": ["S cochlear_nuclei"] },
+    { "at": "x", "stops": ["M trapezoid_body show", "B superior_olivary_nucleus"] },
+    { "at": "3", "stops": ["B superior_olivary_nucleus", "B lateral_lemniscus path"] },
+    { "at": "4", "stops": ["B inferior_colliculus", "B inferior_colliculus_brachium"] },
+    { "at": "5", "stops": ["B medial_geniculate_nucleus", "B internal_capsule_sublenticular"] },
+    { "at": "end", "stops": ["B transverse_temporal_gyri", "B primary_auditory_cortex show"] }
+  ],
+  "vestibular_pathway": [
+    {
+      "at": "1",
+      "stops": ["S semicircular_canals show", "S vestibular_ganglion", "S cn8_vestibular_nerve path"]
+    },
+    { "at": "2", "stops": ["S vestibular_nuclei", "S inferior_cerebellar_peduncle show"] },
+    { "at": "x", "stops": ["B medial_longitudinal_fasciculus path"] },
+    { "at": "3", "stops": [] },
+    { "at": "end", "stops": [] }
+  ],
+  "gustatory_pathway": [
+    {
+      "at": "1",
+      "stops": [
+        "S geniculate_ganglion",
+        "S cn7_facial path",
+        "S glossopharyngeal_ganglia show",
+        "S vagal_ganglia show",
+        "S cn9_glossopharyngeal show",
+        "S cn10_vagus show",
+        "S solitary_tract"
+      ]
+    },
+    { "at": "2", "stops": ["S solitary_nucleus", "S central_tegmental_tract path"] },
+    { "at": "3", "stops": ["S thalamus_vpm", "S internal_capsule_posterior_limb"] },
+    { "at": "end", "stops": ["S insula", "S gustatory_cortex show"] }
+  ],
+  "olfactory_pathway": [
+    { "at": "1", "stops": ["S olfactory_epithelium"] },
+    {
+      "at": "2",
+      "stops": [
+        "S olfactory_bulb",
+        "S olfactory_tract path",
+        "S cn1_olfactory show",
+        "S lateral_olfactory_stria show"
+      ]
+    },
+    { "at": "x", "stops": ["M anterior_commissure show"] },
+    { "at": "end", "stops": ["S piriform_cortex", "S amygdala", "S entorhinal_cortex show"] }
+  ],
+  "corticopontocerebellar_pathway": [
+    {
+      "at": "1",
+      "stops": [
+        "S cerebral_cortex =precentral_gyrus",
+        "S corticopontocerebellar_pathway path",
+        "S internal_capsule show",
+        "S crus_cerebri show"
+      ]
+    },
+    { "at": "2", "stops": ["S pontine_nuclei"] },
+    { "at": "x", "stops": ["M basilar_pons show", "O middle_cerebellar_peduncle path"] },
+    { "at": "end", "stops": ["O cerebellar_hemisphere"] }
+  ],
+  "olivocerebellar_tract": [
+    { "at": "1", "stops": ["S inferior_olivary_nucleus"] },
+    { "at": "x", "stops": ["O inferior_cerebellar_peduncle path"] },
+    { "at": "end", "stops": ["O cerebellar_cortex", "O deep_cerebellar_nuclei show"] }
+  ],
+  "dentatorubrothalamic_tract": [
+    { "at": "1", "stops": ["S dentate_nucleus", "S superior_cerebellar_peduncle path"] },
+    { "at": "x", "stops": ["M superior_cerebellar_decussation", "O red_nucleus"] },
+    { "at": "2", "stops": ["O thalamus_ventral_lateral"] },
+    {
+      "at": "end",
+      "stops": ["O primary_motor_cortex", "O thalamus_ventral_lateral show", "O red_nucleus show"]
+    }
+  ],
+  "interposed_rubral_pathway": [
+    {
+      "at": "1",
+      "stops": ["S emboliform_nucleus", "S globose_nucleus show", "S superior_cerebellar_peduncle path"]
+    },
+    { "at": "x", "stops": ["M superior_cerebellar_decussation"] },
+    { "at": "end", "stops": ["O red_nucleus"] }
+  ],
+  "fastigial_projection": [
+    { "at": "1", "stops": ["S fastigial_nucleus", "S inferior_cerebellar_peduncle path"] },
+    { "at": "end", "stops": ["B vestibular_nuclei", "B reticular_formation show"] }
+  ],
+  "vestibulocerebellar_tract": [
+    {
+      "at": "1",
+      "stops": ["S vestibular_ganglion", "S vestibular_nuclei", "S inferior_cerebellar_peduncle path"]
+    },
+    { "at": "end", "stops": ["S flocculonodular_lobe"] }
+  ],
+  "direct_pathway": [
+    { "at": "1", "stops": ["S cerebral_cortex =precentral_gyrus"] },
+    { "at": "2", "stops": ["S striatum"] },
+    {
+      "at": "3",
+      "stops": [
+        "S globus_pallidus_internal",
+        "S substantia_nigra_reticulata show",
+        "S lenticular_fasciculus path",
+        "S ansa_lenticularis show",
+        "S thalamic_fasciculus show"
+      ]
+    },
+    { "at": "4", "stops": ["S thalamus_ventral_lateral", "S thalamus_ventral_anterior show"] },
+    { "at": "end", "stops": ["S primary_motor_cortex"] }
+  ],
+  "indirect_pathway": [
+    { "at": "1", "stops": ["S cerebral_cortex =precentral_gyrus"] },
+    { "at": "2", "stops": ["S striatum"] },
+    { "at": "3", "stops": ["S globus_pallidus_external"] },
+    { "at": "4", "stops": ["S subthalamic_nucleus"] },
+    {
+      "at": "5",
+      "stops": [
+        "S globus_pallidus_internal",
+        "S substantia_nigra_reticulata show",
+        "S lenticular_fasciculus path",
+        "S ansa_lenticularis show",
+        "S thalamic_fasciculus show"
+      ]
+    },
+    { "at": "6", "stops": ["S thalamus_ventral_lateral", "S thalamus_ventral_anterior show"] },
+    { "at": "end", "stops": ["S primary_motor_cortex"] }
+  ],
+  "nigrostriatal_pathway": [
+    { "at": "1", "stops": ["S substantia_nigra_compacta"] },
+    { "at": "end", "stops": ["S putamen", "S caudate_nucleus show"] }
+  ],
+  "mesolimbic_pathway": [
+    { "at": "1", "stops": ["S ventral_tegmental_area", "S medial_forebrain_bundle path"] },
+    { "at": "end", "stops": ["S nucleus_accumbens", "S amygdala show"] }
+  ],
+  "mesocortical_pathway": [
+    { "at": "1", "stops": ["S ventral_tegmental_area", "S medial_forebrain_bundle path"] },
+    { "at": "end", "stops": ["S prefrontal_cortex"] }
+  ],
+  "tuberoinfundibular_pathway": [
+    { "at": "1", "stops": ["S hypothalamus_arcuate", "M infundibulum"] },
+    { "at": "end", "stops": ["M median_eminence show", "M anterior_pituitary"] }
+  ],
+  "papez_circuit": [
+    { "at": "1", "stops": ["S hippocampal_formation", "S fornix path"] },
+    { "at": "2", "stops": ["S mammillary_body", "S mammillothalamic_tract path"] },
+    { "at": "3", "stops": ["S thalamus_anterior_nuclei", "S internal_capsule_anterior_limb"] },
+    { "at": "4", "stops": ["S cingulate_gyrus", "S cingulum path"] },
+    { "at": "5", "stops": ["S entorhinal_cortex"] },
+    { "at": "end", "stops": ["S hippocampal_formation"] }
+  ],
+  "pupillary_light_reflex": [
+    { "at": "1", "stops": ["S retina", "S cn2_optic path"] },
+    { "at": "x", "stops": ["M optic_chiasm show", "M posterior_commissure show", "B optic_tract path"] },
+    { "at": "2", "stops": ["B pretectal_nucleus"] },
+    { "at": "3", "stops": ["B edinger_westphal_nucleus", "B cn3_oculomotor path"] },
+    { "at": "4", "stops": ["B ciliary_ganglion"] },
+    { "at": "end", "stops": [] }
+  ],
+  "accommodation_reflex": [
+    { "at": "1", "stops": ["B visual_association_cortex"] },
+    {
+      "at": "2",
+      "stops": ["B oculomotor_nucleus", "B edinger_westphal_nucleus show", "B cn3_oculomotor path"]
+    },
+    { "at": "3", "stops": ["B ciliary_ganglion"] },
+    { "at": "end", "stops": [] }
+  ],
+  "vestibulo_ocular_reflex": [
+    {
+      "at": "1",
+      "stops": ["S semicircular_canals show", "S vestibular_ganglion", "S cn8_vestibular_nerve path"]
+    },
+    { "at": "2", "stops": ["S medial_vestibular_nucleus", "S superior_vestibular_nucleus show"] },
+    { "at": "x", "stops": ["O abducens_nucleus"] },
+    {
+      "at": "3",
+      "stops": [
+        "O abducens_nucleus",
+        "B oculomotor_nucleus show",
+        "B trochlear_nucleus show",
+        "B medial_longitudinal_fasciculus show",
+        "O cn6_abducens show",
+        "B cn3_oculomotor show"
+      ]
+    },
+    { "at": "end", "stops": [] }
+  ],
+  "horizontal_gaze_pathway": [
+    { "at": "1", "stops": ["S frontal_eye_field", "S superior_colliculus show"] },
+    { "at": "x", "stops": ["O pprf"], "title": "First crossing" },
+    { "at": "2", "stops": ["O pprf"] },
+    { "at": "3", "stops": ["O abducens_nucleus", "O cn6_abducens branch"] },
+    { "at": "x", "stops": ["S medial_longitudinal_fasciculus path"], "title": "Second crossing" },
+    { "at": "4", "stops": ["S oculomotor_nucleus", "S cn3_oculomotor path"] },
+    { "at": "end", "stops": [] }
+  ],
+  "vertical_gaze_pathway": [
+    { "at": "1", "stops": ["B superior_colliculus", "B frontal_eye_field show"] },
+    { "at": "2", "stops": ["B rimlf", "M posterior_commissure show"] },
+    {
+      "at": "3",
+      "stops": [
+        "B oculomotor_nucleus",
+        "B trochlear_nucleus show",
+        "B cn3_oculomotor branch",
+        "B cn4_trochlear show"
+      ]
+    },
+    { "at": "end", "stops": [] }
+  ],
+  "corneal_reflex": [
+    { "at": "1", "stops": ["S cn5_v1_ophthalmic path", "S trigeminal_ganglion"] },
+    { "at": "2", "stops": ["S spinal_trigeminal_nucleus"] },
+    { "at": "x", "stops": ["B facial_motor_nucleus"] },
+    { "at": "3", "stops": ["B facial_motor_nucleus", "B cn7_facial path"] },
+    { "at": "end", "stops": [] }
+  ],
+  "jaw_jerk_reflex": [
+    { "at": "1", "stops": ["S cn5_v3_mandibular path", "S mesencephalic_trigeminal_nucleus"] },
+    { "at": "2", "stops": ["S trigeminal_motor_nucleus", "S cn5_v3_mandibular path"] },
+    { "at": "end", "stops": [] }
+  ],
+  "gag_reflex": [
+    { "at": "1", "stops": ["S glossopharyngeal_ganglia", "S cn9_glossopharyngeal path"] },
+    { "at": "2", "stops": ["S solitary_nucleus", "S spinal_trigeminal_nucleus show"] },
+    { "at": "x", "stops": ["B nucleus_ambiguus"] },
+    { "at": "3", "stops": ["B nucleus_ambiguus", "B cn10_vagus touch"] },
+    { "at": "end", "stops": [] }
+  ],
+  "muscle_stretch_reflex": [
+    { "at": "1", "stops": ["S dorsal_root_ganglion @lumbar", "S dorsal_root path"] },
+    { "at": "2", "stops": ["S ventral_horn @lumbar", "S ventral_root path"] },
+    { "at": "end", "stops": [] }
+  ]
+}

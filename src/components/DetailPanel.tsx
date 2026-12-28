@@ -2,6 +2,7 @@ import { type ReactNode, useState } from 'react';
 import type { AnkiFile } from '../anki';
 import { type Atlas, ancestors, hasTwoSides, highlightMeshes, modelEntry, relatedMeshes } from '../atlas';
 import { lectureName } from '../lectures';
+import { selectionOnSide, switchesSides, traceableIds } from '../trace';
 import type { CranialNerveDetail, Structure, TractDetail } from '../types';
 import type { Selection, SideChoice } from '../viewState';
 import { AnkiCards } from './AnkiCards';
@@ -13,6 +14,8 @@ interface Props {
   onPick(id: string): void;
   onSide(side: SideChoice): void;
   onToggleRelated(): void;
+  /** null until the models have loaded. */
+  onTrace: ((id: string) => void) | null;
   onClose(): void;
 }
 
@@ -63,6 +66,7 @@ function Details({
   onPick,
   onSide,
   onToggleRelated,
+  onTrace,
   onClose,
   cardsTarget,
   onWiderCards,
@@ -79,6 +83,9 @@ function Details({
   const meshes = highlightMeshes(atlas, id);
   const clickedSide = selection.mesh && atlas.meshes[selection.mesh].side;
   const side = clickedSide && clickedSide !== 'midline' ? clickedSide : selection.side;
+  const switches = switchesSides(atlas, id);
+  const lit = (choice: SideChoice) => selectionOnSide(atlas, id, meshes, choice).join();
+  const sameEitherWay = lit('left') === lit('right');
   const inside = atlas.insideOf.get(id) ?? [];
   const parts = atlas.children.get(id) ?? [];
   const trail = ancestors(atlas, id);
@@ -125,16 +132,24 @@ function Details({
         </button>
       </header>
 
-      {hasTwoSides(atlas, meshes) && (
+      {hasTwoSides(atlas, meshes) && !sameEitherWay && (
         <div className="segmented" role="group" aria-label="Side to highlight">
           {(['left', 'both', 'right'] as const).map((choice) => (
             <button key={choice} aria-pressed={side === choice} onClick={() => onSide(choice)}>
-              {choice === 'both' ? 'Both' : choice === 'left' ? 'Left' : 'Right'}
+              {choice === 'both' ? 'Both' : `${switches ? 'Starts ' : ''}${choice}`}
             </button>
           ))}
         </div>
       )}
 
+      {tract && tract.decussation.crosses !== 'no' && meshes.length > 0 && (
+        <p className="model-note">{sideNote(atlas, tract)}</p>
+      )}
+      {onTrace && traceableIds.includes(id) && (
+        <button className="primary" onClick={() => onTrace(id)}>
+          Trace this pathway
+        </button>
+      )}
       <ModelNotice atlas={atlas} structure={structure} onPick={onPick} />
       {relatedMeshes(atlas, id).length > 0 && (
         <label className="related">
@@ -258,6 +273,17 @@ function Details({
   );
 }
 
+/** What "left" and "right" mean for a pathway that does not stay on one side. */
+function sideNote(atlas: Atlas, tract: TractDetail): string {
+  if (switchesSides(atlas, tract.id)) {
+    return 'This pathway does not stay on one side. Left and right name the side where it starts, and the pieces past the crossing light up where it goes.';
+  }
+  if (tract.id === 'dentatorubrothalamic_tract') {
+    return 'Left and right name the end at the thalamus. This tract starts in the dentate nucleus of the opposite side.';
+  }
+  return 'Left and right name where this piece lies. The whole pathway does not stay on one side. Trace it to see where it goes.';
+}
+
 function ModelNotice({
   atlas,
   structure,
@@ -279,7 +305,7 @@ function ModelNotice({
     const bigger = atlas.byId.get(entry.show as string);
     return (
       <p className="model-note strong">
-        Not modeled on its own. The highlight shows{' '}
+        {structure.name} is not modeled on its own. The highlight shows all of{' '}
         {bigger ? (
           <button className="link" onClick={() => onPick(bigger.id)}>
             {bigger.name}
@@ -287,7 +313,7 @@ function ModelNotice({
         ) : (
           'the larger structure'
         )}
-        , which contains or borders it.
+        . {structure.name} is only a part of it or lies next to it.
       </p>
     );
   }

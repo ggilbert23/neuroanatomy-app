@@ -16,6 +16,7 @@ import { QuizPanel } from './components/QuizPanel';
 import { Sidebar } from './components/Sidebar';
 import { BRAIN_CUT, CORD_WIDTH, type Level, SliceBar } from './components/SliceBar';
 import { Toolbar } from './components/Toolbar';
+import { type Trace, TracePanel, stepMark } from './components/TracePanel';
 import {
   type Quiz,
   type QuizMode,
@@ -27,6 +28,8 @@ import {
   nextQuestion,
   quizPool,
 } from './quiz';
+import { type Route, RouteBuilder } from './routeGeometry';
+import { type Hemisphere, traceLook, traceSteps } from './trace';
 import type { Structure } from './types';
 import { type EdgeLabels, type ViewName, Viewer } from './viewer';
 import {
@@ -36,6 +39,7 @@ import {
   createReducer,
   initialState,
   selectedMeshes,
+  traceAppearance,
 } from './viewState';
 
 const VIEWS: { name: ViewName; label: string }[] = [
@@ -78,6 +82,13 @@ export function App({ atlas }: { atlas: Atlas }) {
   // undefined: no quiz. null: choosing what to be quizzed on.
   const [quiz, setQuiz] = useState<Quiz | null | undefined>(undefined);
   const quizzing = quiz !== undefined;
+  // undefined: not tracing. null: choosing a pathway.
+  const [trace, setTrace] = useState<Trace | null | undefined>(undefined);
+  const tracing = trace !== undefined;
+  const isTracing = useRef(false);
+  isTracing.current = tracing;
+  const routes = useRef<RouteBuilder | null>(null);
+  const route = useRef<Route | null>(null);
   const onQuizClick = useRef<((mesh: string | null) => void) | null>(null);
 
   useEffect(() => {
@@ -85,6 +96,7 @@ export function App({ atlas }: { atlas: Atlas }) {
     try {
       created = new Viewer(stage.current!, atlas, {
         onClick(mesh) {
+          if (isTracing.current) return;
           if (dissecting.current) {
             if (mesh) dispatch({ type: 'remove-mesh', mesh });
             return;
@@ -107,6 +119,7 @@ export function App({ atlas }: { atlas: Atlas }) {
       return;
     }
     viewer.current = created;
+    routes.current = new RouteBuilder(atlas, (mesh) => created.surfaceOf(mesh));
     window.neuroViewer = created;
     let current = true;
     void created.load('./models/', __MODEL_BYTES__).then(() => current && setLoaded(true));
@@ -117,7 +130,16 @@ export function App({ atlas }: { atlas: Atlas }) {
     };
   }, [atlas]);
 
-  useEffect(() => viewer.current?.setAppearance(appearance(atlas, state)), [atlas, state]);
+  useEffect(() => {
+    if (!trace) {
+      viewer.current?.setAppearance(appearance(atlas, state));
+      return;
+    }
+    const stops =
+      trace.steps[trace.step]?.stops ??
+      trace.steps.flatMap((step) => step.stops.filter((stop) => stop.mode !== 'show'));
+    viewer.current?.setAppearance(traceAppearance(atlas, traceLook(atlas, stops, trace.start)));
+  }, [atlas, state, trace]);
   useEffect(() => viewer.current?.setSlice(state.slice), [state.slice]);
 
   const picked = selectedMeshes(atlas, state.selection);
@@ -204,6 +226,67 @@ export function App({ atlas }: { atlas: Atlas }) {
       }
     : null;
 
+  function chooseTrace() {
+    if (state.dissecting) dispatch({ type: 'toggle-dissect' });
+    dispatch({ type: 'clear' });
+    dispatch({ type: 'slice', slice: null });
+    viewer.current?.setRoute(null);
+    setListOpen(false);
+    setTrace(null);
+  }
+
+  function showRoute(next: Trace) {
+    route.current = routes.current!.build(next.steps, next.start);
+    viewer.current?.setRoute(
+      route.current,
+      next.steps.map((_, index) => stepMark(next.steps, index)),
+    );
+    viewer.current?.setRouteStep(next.step);
+    setTrace(next);
+  }
+
+  /** Frames one step of the pathway, or all of it for -1. */
+  function frameStep(step: number, turn = false) {
+    const wanted = (index: number) => step === -1 || index === step;
+    const { lines = [], markers = [] } = route.current ?? {};
+    viewer.current?.framePoints(
+      [
+        ...lines.filter((line) => wanted(line.step)).flatMap((line) => line.points),
+        ...markers.filter((marker) => marker.steps.some(wanted)).map((marker) => marker.point),
+      ],
+      turn ? 'front' : undefined,
+    );
+  }
+
+  function openTrace(id: string) {
+    const tract = atlas.tracts.get(id);
+    if (!tract) return;
+    chooseTrace();
+    showRoute({ tract, steps: traceSteps(tract), start: 'left', step: -1 });
+    frameStep(-1, true);
+  }
+
+  function goToStep(step: number) {
+    if (!trace || step < -1 || step >= trace.steps.length) return;
+    setTrace({ ...trace, step });
+    viewer.current?.setRouteStep(step);
+    frameStep(step);
+  }
+
+  function startOn(start: Hemisphere) {
+    if (!trace) return;
+    showRoute({ ...trace, start });
+    frameStep(trace.step);
+  }
+
+  function leaveTrace() {
+    viewer.current?.setRoute(null);
+    route.current = null;
+    dispatch({ type: 'slice', slice: null });
+    setTrace(undefined);
+    viewer.current?.resetCamera();
+  }
+
   function goToLevel(level: Level) {
     const center = level.mesh ? viewer.current?.centerOf(level.mesh) : new Vector3(0, BRAIN_CUT, 0.018);
     if (!center) return;
@@ -215,6 +298,12 @@ export function App({ atlas }: { atlas: Atlas }) {
     function onKey(event: KeyboardEvent) {
       if (event.metaKey || event.ctrlKey || event.altKey || creditsOpen) return;
       if ((event.target as HTMLElement).matches('input[type="search"], select')) return;
+      if (tracing) {
+        if (event.key === 'Escape') leaveTrace();
+        else if (event.key === 'ArrowRight' && trace) goToStep(trace.step + 1);
+        else if (event.key === 'ArrowLeft' && trace) goToStep(trace.step - 1);
+        return;
+      }
       if (quizzing && event.key !== 'd' && event.key !== 'u') return;
       if (event.key === '/') {
         event.preventDefault();
@@ -229,17 +318,19 @@ export function App({ atlas }: { atlas: Atlas }) {
     }
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [creditsOpen, quizzing]);
+  });
 
   const hovered = hover && !quizzing && structureForMesh(atlas, hover.mesh);
   const hoverSide = hover && atlas.meshes[hover.mesh].side;
 
   return (
-    <div className={`app${state.selection || quizzing ? ' has-selection' : ''}`}>
+    <div className={`app${state.selection || quizzing || tracing ? ' has-selection' : ''}`}>
       <Sidebar
         atlas={atlas}
         open={listOpen}
         quizzing={quizzing}
+        tracing={tracing}
+        onTrace={chooseTrace}
         onQuiz={() => {
           dispatch({ type: 'clear' });
           setListOpen(false);
@@ -247,7 +338,10 @@ export function App({ atlas }: { atlas: Atlas }) {
         }}
         layers={state.layers}
         selectedId={state.selection?.id ?? null}
-        onPick={pick}
+        onPick={(id) => {
+          if (tracing) leaveTrace();
+          pick(id);
+        }}
         onToggleLayer={(layer) => dispatch({ type: 'toggle-layer', layer })}
         onClose={() => setListOpen(false)}
         onCredits={() => setCreditsOpen(true)}
@@ -306,7 +400,7 @@ export function App({ atlas }: { atlas: Atlas }) {
         )}
 
         <div className="stage-bottom">
-          {(state.dissecting || state.hidden.size > 0) && (
+          {!tracing && (state.dissecting || state.hidden.size > 0) && (
             <div className="dissect-bar" role="status">
               <span>
                 {state.dissecting && 'Click a structure to remove it. '}
@@ -324,6 +418,7 @@ export function App({ atlas }: { atlas: Atlas }) {
             hasPicked={picked.length > 0}
             allFaded={picked.length > 0 && picked.every((mesh) => state.faded.has(mesh))}
             quizzing={quizzing}
+            tracing={tracing}
             dispatch={dispatch}
             onZoom={() => viewer.current?.frameMeshes(picked)}
             onSlice={changeSlice}
@@ -352,6 +447,24 @@ export function App({ atlas }: { atlas: Atlas }) {
           }}
           onExit={leaveQuiz}
         />
+      ) : tracing ? (
+        <TracePanel
+          atlas={atlas}
+          trace={trace}
+          ready={loaded}
+          onOpen={openTrace}
+          onStep={goToStep}
+          onStart={startOn}
+          onChoose={() => {
+            chooseTrace();
+            viewer.current?.resetCamera();
+          }}
+          onDetails={(id) => {
+            leaveTrace();
+            pick(id);
+          }}
+          onExit={leaveTrace}
+        />
       ) : (
         <DetailPanel
           atlas={atlas}
@@ -359,6 +472,7 @@ export function App({ atlas }: { atlas: Atlas }) {
           selection={state.selection}
           onPick={pick}
           onSide={(side) => dispatch({ type: 'side', side })}
+          onTrace={loaded ? openTrace : null}
           onToggleRelated={() => dispatch({ type: 'toggle-related' })}
           onClose={() => dispatch({ type: 'clear' })}
         />

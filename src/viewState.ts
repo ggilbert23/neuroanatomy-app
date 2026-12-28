@@ -1,12 +1,5 @@
-import {
-  type Atlas,
-  type LayerId,
-  highlightMeshes,
-  isOverlapping,
-  layerOf,
-  onSide,
-  relatedMeshes,
-} from './atlas';
+import { type Atlas, type LayerId, highlightMeshes, isOverlapping, layerOf, relatedMeshes } from './atlas';
+import { selectionOnSide } from './trace';
 
 export type SideChoice = 'both' | 'left' | 'right';
 export type Axis = 'axial' | 'coronal' | 'sagittal';
@@ -92,7 +85,7 @@ export function selectedMeshes(atlas: Atlas, selection: Selection | null): strin
   if (!selection) return [];
   const main = selection.mesh ? [selection.mesh] : highlightMeshes(atlas, selection.id);
   const related = selection.showRelated ? relatedMeshes(atlas, selection.id) : [];
-  return onSide(atlas, [...new Set([...main, ...related])], selection.side);
+  return selectionOnSide(atlas, selection.id, [...new Set([...main, ...related])], selection.side);
 }
 
 const snapshot = ({ layers, hidden, faded, isolated }: ViewState): Visibility => ({
@@ -213,6 +206,20 @@ export type MeshLook = 'solid' | 'ghost' | 'none';
 export interface MeshAppearance {
   look: MeshLook;
   selected: boolean;
+}
+
+/** The scene while a pathway is traced: its pieces stand out and the rest is a faint outline. */
+export function traceAppearance(
+  atlas: Atlas,
+  { solid, tint }: { solid: ReadonlySet<string>; tint: ReadonlySet<string> },
+): Map<string, MeshAppearance> {
+  const result = new Map<string, MeshAppearance>();
+  for (const name of Object.keys(atlas.meshes)) {
+    const selected = solid.has(name) || tint.has(name);
+    const context = DEFAULT_LAYERS[layerOf(atlas, name)] && !isOverlapping(atlas, name);
+    result.set(name, { look: solid.has(name) ? 'solid' : selected || context ? 'ghost' : 'none', selected });
+  }
+  return result;
 }
 
 /** What every mesh should look like right now. The 3D scene only follows this. */
