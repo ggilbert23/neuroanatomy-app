@@ -242,6 +242,9 @@ export class Viewer {
       const color = structureColor(this.atlas.meshes[mesh.name].id, layerOf(this.atlas, mesh.name));
       this.baseColors.set(mesh.name, color);
       mesh.material = this.createMaterial(color);
+      // Twins of equal shape can share one index in the file. The click search reorders
+      // it, so each mesh needs its own copy or the first twin can no longer be clicked.
+      mesh.geometry.setIndex(mesh.geometry.index!.clone());
       mesh.geometry.boundsTree = new MeshBVH(mesh.geometry);
       mesh.raycast = acceleratedRaycast;
       this.meshes.set(mesh.name, mesh);
