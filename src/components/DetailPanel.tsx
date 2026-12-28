@@ -1,12 +1,6 @@
 import type { ReactNode } from 'react';
-import {
-  type Atlas,
-  ancestors,
-  hasTwoSides,
-  highlightMeshes,
-  modelEntry,
-  relatedMeshes,
-} from '../atlas';
+import { type Atlas, ancestors, hasTwoSides, highlightMeshes, modelEntry, relatedMeshes } from '../atlas';
+import { lectureName } from '../lectures';
 import type { CranialNerveDetail, Structure, TractDetail } from '../types';
 import type { Selection, SideChoice } from '../viewState';
 
@@ -78,6 +72,11 @@ function Details({
       ...(tract?.sources ?? []),
     ]),
   ].filter((key) => atlas.sources[key]);
+  const taughtIn = atlas.lectures.filter((lecture) => structure.lectures?.includes(lecture.id));
+  const fromLecture = (lectureId?: string) => {
+    const lecture = atlas.lectures.find((l) => l.id === lectureId);
+    return lecture && <span className="cite">From {lectureName(lecture)}</span>;
+  };
   const citation = (keys: string[] = []) =>
     keys
       .map((key) => sourceKeys.indexOf(`clinical:${key}`) + 1)
@@ -93,9 +92,8 @@ function Details({
         {structure.synonyms.length > 0 && (
           <p className="synonyms">Also called {structure.synonyms.join(', ')}</p>
         )}
-        <p className="priority">
-          {structure.priority === 'step1_core' ? 'Step 1 core' : 'Course detail'}
-        </p>
+        <p className="priority">{structure.priority === 'step1_core' ? 'Step 1 core' : 'Course detail'}</p>
+        {taughtIn.length > 0 && <p className="taught">Taught in {taughtIn.map(lectureName).join('; ')}</p>}
         <button className="close" onClick={onClose} aria-label="Close details">
           Close
         </button>
@@ -129,31 +127,49 @@ function Details({
           Parts of this text are not confirmed by a source. See “Not confirmed” below.
         </p>
       )}
-      <Section title="Function">{clinical?.function ? <p>{clinical.function}</p> : NOT_WRITTEN}</Section>
+      <Section title="Function">
+        {clinical?.function ? <p>{clinical.function}</p> : NOT_WRITTEN}
+        {fromLecture(clinical?.changed_by?.function)}
+      </Section>
+
+      {clinical?.lecture_notes && clinical.lecture_notes.length > 0 && (
+        <Section title="From your lectures">
+          <ul>
+            {clinical.lecture_notes.map((note) => (
+              <li key={note.text}>
+                {note.text} {fromLecture(note.lecture)}
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
 
       <Section title="Clinical correlates">
-        {correlates.length
-          ? correlates.map((correlate) => (
-              <div className="correlate" key={correlate.title}>
-                <h4>{correlate.title}</h4>
-                <p>
-                  {correlate.signs} <span className="cite">{citation(correlate.sources)}</span>
+        {correlates.length ? (
+          correlates.map((correlate) => (
+            <div className="correlate" key={correlate.title}>
+              <h4>{correlate.title}</h4>
+              <p>
+                {correlate.signs} <span className="cite">{citation(correlate.sources)}</span>
+              </p>
+              {correlate.side && (
+                <p className="side">
+                  <b>Side:</b> {correlate.side}
                 </p>
-                {correlate.side && (
-                  <p className="side">
-                    <b>Side:</b> {correlate.side}
-                  </p>
-                )}
-              </div>
-            ))
-          : clinical?.correlates
-            ? <p>No classic correlate listed for this structure.</p>
-            : NOT_WRITTEN}
+              )}
+            </div>
+          ))
+        ) : clinical?.correlates ? (
+          <p>No classic correlate listed for this structure.</p>
+        ) : (
+          NOT_WRITTEN
+        )}
       </Section>
 
       {clinical?.blood_supply && (
         <Section title="Blood supply">
           <p>{clinical.blood_supply}</p>
+          {fromLecture(clinical.changed_by?.blood_supply)}
         </Section>
       )}
 
@@ -186,9 +202,13 @@ function Details({
           <ol className="sources">
             {sourceKeys.map((key) => (
               <li key={key}>
-                <a href={atlas.sources[key].url} target="_blank" rel="noreferrer">
-                  {atlas.sources[key].title}
-                </a>
+                {atlas.sources[key].url ? (
+                  <a href={atlas.sources[key].url} target="_blank" rel="noreferrer">
+                    {atlas.sources[key].title}
+                  </a>
+                ) : (
+                  atlas.sources[key].title
+                )}
                 {atlas.sources[key].opened === false && ' (page not checked)'}
               </li>
             ))}
@@ -297,9 +317,7 @@ function NerveSection({
     <Section title={`Cranial nerve ${nerve.number}`}>
       <dl>
         <Fact term="Fibers">{nerve.function_types}</Fact>
-        <Fact term="Motor and parasympathetic nuclei">
-          {nuclei(nerve.motor_or_parasympathetic_nuclei)}
-        </Fact>
+        <Fact term="Motor and parasympathetic nuclei">{nuclei(nerve.motor_or_parasympathetic_nuclei)}</Fact>
         <Fact term="Sensory nuclei">{nuclei(nerve.sensory_nuclei)}</Fact>
         <Fact term="Attaches at">{nerve.brainstem_attachment}</Fact>
         <Fact term="Leaves the skull through">{nerve.skull_exit}</Fact>

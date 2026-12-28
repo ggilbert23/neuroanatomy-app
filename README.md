@@ -23,6 +23,7 @@ Next time, open Terminal, do the `cd` part of step 3, then step 4.
 - **Hide** (H), **Transparent** (T), **Isolate** (I) and **Undo** (U) act on the selected structure.
 - **Fade the rest** makes everything else see-through. It turns on by itself when you pick from the list.
 - **Slice** cuts the model in the axial, coronal or sagittal plane. Axial slices have shortcuts to spinal cord levels.
+- **Quiz yourself** gives you ten questions: find a named structure, or name a highlighted one. It uses structure names only.
 - **Layers** turns whole systems on or off. Arteries, veins, white matter tracts and dura start off.
 
 "No model" in the list means there is no 3D shape for that entry. "Part of larger" means the highlight shows the bigger structure it belongs to.
@@ -30,8 +31,9 @@ Next time, open Terminal, do the `cd` part of step 3, then step 4.
 ## For whoever works on the code
 
 - `public/data/` and `public/models/` hold the structure list, model index, clinical text and GLB files. They are copies: change the originals in the project files, then run `npm run sync` (for example, when new clinical text is ready).
-- `src/atlas.ts` joins the data files. `src/viewState.ts` decides what every mesh looks like. `src/viewer.ts` draws it.
-- `npm test` checks the data and the viewing tools. `npm run build` writes the app to `dist/`.
+- To add course material, follow [docs/LECTURE_UPDATES.md](docs/LECTURE_UPDATES.md). It needs no code changes.
+- `src/atlas.ts` joins the data files. `src/viewState.ts` decides what every mesh looks like. `src/viewer.ts` draws it. `src/quiz.ts` picks and scores quiz questions.
+- `npm test` checks the data and the viewing tools. `npm run build` runs those checks, then writes the app to `dist/`.
 - `npm run build:artifact` writes a copy to `dist-artifact/` for hosting as a Claude artifact.
 
 ## Credits

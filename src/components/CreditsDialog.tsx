@@ -15,9 +15,7 @@ const CREDITS = [
   {
     part: 'Inner ear (cochlea and semicircular canals)',
     credit: 'Z-Anatomy, crediting a University of Dundee model. Noncommercial use only.',
-    licenses: [
-      { name: 'CC BY-NC-SA 4.0', url: 'https://creativecommons.org/licenses/by-nc-sa/4.0/' },
-    ],
+    licenses: [{ name: 'CC BY-NC-SA 4.0', url: 'https://creativecommons.org/licenses/by-nc-sa/4.0/' }],
   },
   {
     part: 'White matter tracts',
@@ -82,9 +80,9 @@ export function CreditsDialog({ open, onClose }: { open: boolean; onClose(): voi
         </button>
       </header>
       <p>
-        For learning only, not for clinical use. Every model was changed from the original:
-        simplified, renamed, moved into one shared position, and in places merged or split. Colors
-        are chosen for this app.
+        For learning only, not for clinical use. Every model was changed from the original: simplified,
+        renamed, moved into one shared position, and in places merged or split. Colors are chosen for this
+        app.
       </p>
       <dl>
         {CREDITS.map(({ part, credit, licenses }) => (

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { type Atlas, buildAtlas } from './atlas';
+import { loadLectures } from './lectures';
 import type { ClinicalFile, ModelFile, StructureFile } from './types';
 
 async function getJson<T>(name: string): Promise<T> {
@@ -19,7 +20,9 @@ export function useAtlas(): { atlas: Atlas | null; failed: boolean } {
       // The app still works as a 3D atlas if the clinical text is missing.
       getJson<ClinicalFile>('clinical_content').catch((): ClinicalFile => ({ sources: {}, entries: {} })),
     ])
-      .then(([list, models, clinical]) => current && setAtlas(buildAtlas(list, models, clinical)))
+      .then(
+        ([list, models, clinical]) => current && setAtlas(buildAtlas(list, models, clinical, loadLectures())),
+      )
       .catch((error) => {
         console.error(error);
         if (current) setFailed(true);

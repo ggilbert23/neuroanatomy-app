@@ -5,12 +5,13 @@ interface Props {
   state: ViewState;
   hasPicked: boolean;
   allFaded: boolean;
+  quizzing: boolean;
   dispatch: Dispatch<Action>;
   onZoom(): void;
   onSlice(slice: Slice | null): void;
 }
 
-export function Toolbar({ state, hasPicked, allFaded, dispatch, onZoom, onSlice }: Props) {
+export function Toolbar({ state, hasPicked, allFaded, quizzing, dispatch, onZoom, onSlice }: Props) {
   return (
     <div className="toolbar" role="toolbar" aria-label="Dissection tools">
       <button
@@ -60,7 +61,7 @@ export function Toolbar({ state, hasPicked, allFaded, dispatch, onZoom, onSlice 
       <button disabled={!state.past.length} onClick={() => dispatch({ type: 'undo' })} title="Shortcut: U">
         Undo
       </button>
-      <button onClick={() => dispatch({ type: 'show-all' })}>Start over</button>
+      {!quizzing && <button onClick={() => dispatch({ type: 'show-all' })}>Start over</button>}
     </div>
   );
 }

@@ -10,6 +10,9 @@ export interface Structure {
   sides: 'left_and_right' | 'midline';
   priority: 'step1_core' | 'course_detail';
   mesh_names: string[];
+  /** Lectures that teach it, filled in from the lecture files. */
+  lectures?: string[];
+  added_by?: string;
 }
 
 export interface TractNeuron {
@@ -45,7 +48,8 @@ export interface CranialNerveDetail {
 
 export interface Source {
   title: string;
-  url: string;
+  /** Lectures have no web address. */
+  url?: string;
   /** False when the writer could not open the page to check it. */
   opened?: boolean;
 }
@@ -100,6 +104,40 @@ export interface ClinicalEntry {
   correlates?: Correlate[];
   sources?: string[];
   unverified?: string[];
+  /** Filled in from the lecture files. */
+  lecture_notes?: { text: string; lecture: string }[];
+  changed_by?: { function?: string; blood_supply?: string };
+}
+
+type LectureCorrelate = Pick<Correlate, 'title' | 'signs' | 'side'>;
+
+/** One file in the lectures folder. See docs/LECTURE_UPDATES.md. */
+export interface LectureFile {
+  id: string;
+  title: string;
+  week: number;
+  covers?: string[];
+  add_structures?: (Omit<Structure, 'synonyms' | 'mesh_names' | 'lectures' | 'added_by'> & {
+    synonyms?: string[];
+    /** The one modeled structure it sits in. */
+    show_in?: string;
+    /** Modeled structures that together show it. */
+    show?: string[];
+    function: string;
+    blood_supply?: string;
+    correlates?: LectureCorrelate[];
+  })[];
+  update?: Record<
+    string,
+    {
+      add_synonyms?: string[];
+      priority?: Structure['priority'];
+      function?: string;
+      blood_supply?: string;
+      add_correlates?: LectureCorrelate[];
+      notes?: string[];
+    }
+  >;
 }
 
 export interface ClinicalFile {

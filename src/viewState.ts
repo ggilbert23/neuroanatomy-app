@@ -58,9 +58,10 @@ export type Action =
   | { type: 'isolate' }
   | { type: 'undo' }
   | { type: 'show-all' }
-  | { type: 'slice'; slice: Slice | null };
+  | { type: 'slice'; slice: Slice | null }
+  | { type: 'set-scene'; layers: LayerId[]; faded: string[]; pickId?: string; slice?: Slice | null };
 
-const DEFAULT_LAYERS: Record<LayerId, boolean> = {
+export const DEFAULT_LAYERS: Record<LayerId, boolean> = {
   cortex: true,
   deep: true,
   ventricles: true,
@@ -181,7 +182,26 @@ export function createReducer(atlas: Atlas) {
         return previous ? { ...state, ...previous, past: state.past.slice(0, -1) } : state;
       }
       case 'show-all':
-        return { ...remember(state, snapshot(initialState)), ghostOthers: false, dissecting: false, slice: null };
+        return {
+          ...remember(state, snapshot(initialState)),
+          ghostOthers: false,
+          dissecting: false,
+          slice: null,
+        };
+      case 'set-scene':
+        return {
+          ...initialState,
+          layers: Object.fromEntries(
+            Object.keys(initialState.layers).map((layer) => [
+              layer,
+              action.layers.includes(layer as LayerId),
+            ]),
+          ) as Record<LayerId, boolean>,
+          faded: new Set(action.faded),
+          slice: action.slice ?? null,
+          selection: action.pickId ? { id: action.pickId, side: 'both', showRelated: false } : null,
+          ghostOthers: action.pickId !== undefined,
+        };
       case 'slice':
         return { ...state, slice: action.slice };
     }

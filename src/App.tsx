@@ -1,13 +1,41 @@
 import { useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { Vector3 } from 'three';
-import { type Atlas, structureForMesh } from './atlas';
+import {
+  type Atlas,
+  LAYERS,
+  type LayerId,
+  highlightMeshes,
+  isOverlapping,
+  layerOf,
+  structureForMesh,
+} from './atlas';
 import { CreditsDialog } from './components/CreditsDialog';
 import { DetailPanel } from './components/DetailPanel';
+import { QuizPanel } from './components/QuizPanel';
 import { Sidebar } from './components/Sidebar';
-import { BRAIN_CUT, type Level, SliceBar } from './components/SliceBar';
+import { BRAIN_CUT, CORD_WIDTH, type Level, SliceBar } from './components/SliceBar';
 import { Toolbar } from './components/Toolbar';
+import {
+  type Quiz,
+  type QuizMode,
+  answer,
+  createQuiz,
+  isAnswered,
+  isFinished,
+  missedIds,
+  nextQuestion,
+  quizPool,
+} from './quiz';
+import type { Structure } from './types';
 import { type EdgeLabels, type ViewName, Viewer } from './viewer';
-import { type Slice, appearance, createReducer, initialState, selectedMeshes } from './viewState';
+import {
+  DEFAULT_LAYERS,
+  type Slice,
+  appearance,
+  createReducer,
+  initialState,
+  selectedMeshes,
+} from './viewState';
 
 const VIEWS: { name: ViewName; label: string }[] = [
   { name: 'front', label: 'Front' },
@@ -17,6 +45,11 @@ const VIEWS: { name: ViewName; label: string }[] = [
   { name: 'top', label: 'Top' },
   { name: 'bottom', label: 'Bottom' },
 ];
+
+/** Layers small enough to fill the screen. The others include long nerves and vessels of the neck. */
+const COMPACT_LAYERS: LayerId[] = ['deep', 'ventricles', 'cerebellum', 'brainstem', 'cord', 'senses'];
+
+const cutAt = (center: Vector3): Slice => ({ axis: 'axial', position: center.y, flipped: false });
 
 declare global {
   interface Window {
@@ -40,6 +73,10 @@ export function App({ atlas }: { atlas: Atlas }) {
   const viewer = useRef<Viewer | null>(null);
   const dissecting = useRef(false);
   dissecting.current = state.dissecting;
+  // undefined: no quiz. null: choosing what to be quizzed on.
+  const [quiz, setQuiz] = useState<Quiz | null | undefined>(undefined);
+  const quizzing = quiz !== undefined;
+  const onQuizClick = useRef<((mesh: string | null) => void) | null>(null);
 
   useEffect(() => {
     let created: Viewer;
@@ -48,6 +85,10 @@ export function App({ atlas }: { atlas: Atlas }) {
         onClick(mesh) {
           if (dissecting.current) {
             if (mesh) dispatch({ type: 'remove-mesh', mesh });
+            return;
+          }
+          if (onQuizClick.current) {
+            onQuizClick.current(mesh);
             return;
           }
           const structure = mesh && structureForMesh(atlas, mesh);
@@ -82,9 +123,7 @@ export function App({ atlas }: { atlas: Atlas }) {
   function pick(id: string) {
     dispatch({ type: 'pick', id });
     setListOpen(false);
-    viewer.current?.frameMeshes(
-      selectedMeshes(atlas, { id, side: 'both', showRelated: false }),
-    );
+    viewer.current?.frameMeshes(selectedMeshes(atlas, { id, side: 'both', showRelated: false }));
   }
 
   function changeSlice(slice: Slice | null) {
@@ -93,17 +132,88 @@ export function App({ atlas }: { atlas: Atlas }) {
     if (slice && turned) viewer.current?.faceSlice(slice);
   }
 
+  /** Tracts and horns run the length of the cord and are told apart in cross-section. */
+  function cordCut(layer: LayerId, target: string[]): Vector3 | null {
+    const center = layer === 'cord' ? viewer.current?.centerOf('spinal_cord_cervical') : null;
+    const isSegment = target.some((mesh) => mesh.startsWith('spinal_cord_'));
+    return center && !isSegment && viewer.current?.reaches(target, center.y) ? center : null;
+  }
+
+  function showQuestion(next: Quiz, previous: Quiz | null) {
+    setQuiz(next);
+    if (isFinished(next)) {
+      dispatch({ type: 'show-all' });
+      dispatch({ type: 'clear' });
+      viewer.current?.resetCamera();
+      return;
+    }
+    const { id, layer } = next.questions[next.index];
+    const target = highlightMeshes(atlas, id);
+    if (next.mode === 'name') {
+      const context = LAYERS.map((l) => l.id).filter((l) => DEFAULT_LAYERS[l] || l === layer);
+      dispatch({ type: 'set-scene', layers: context, faded: [], pickId: id });
+      viewer.current?.frameMeshes(target);
+      return;
+    }
+    const inLayer = Object.keys(atlas.meshes).filter(
+      (mesh) => layerOf(atlas, mesh) === layer && !isOverlapping(atlas, mesh),
+    );
+    // Cortex folds around itself, so there it stays solid and can be dissected.
+    const faded = layer === 'cortex' ? [] : (viewer.current?.wrappersOf(target, inLayer) ?? []);
+    const cut = cordCut(layer, target);
+    dispatch({ type: 'set-scene', layers: [layer], faded, slice: cut && cutAt(cut) });
+    if (cut) viewer.current?.frameCut(cut, CORD_WIDTH);
+    else if (COMPACT_LAYERS.includes(layer)) viewer.current?.frameMeshes(inLayer);
+    else if (previous?.questions[previous.index]?.layer !== layer) viewer.current?.resetCamera();
+  }
+
+  function giveAnswer(id: string | null) {
+    if (!quiz || isFinished(quiz) || isAnswered(quiz)) return;
+    setQuiz(answer(quiz, id));
+    if (quiz.mode === 'find') {
+      const question = quiz.questions[quiz.index];
+      const target = highlightMeshes(atlas, question.id);
+      const cut = cordCut(question.layer, target);
+      dispatch({
+        type: 'set-scene',
+        layers: [question.layer],
+        faded: [],
+        pickId: question.id,
+        slice: cut && cutAt(cut),
+      });
+      if (!cut) viewer.current?.frameMeshes(target);
+    }
+  }
+
+  function startQuiz(mode: QuizMode, targets: Structure[]) {
+    showQuestion(createQuiz(atlas, mode, targets), null);
+  }
+
+  function leaveQuiz() {
+    setQuiz(undefined);
+    dispatch({ type: 'show-all' });
+    dispatch({ type: 'clear' });
+    viewer.current?.resetCamera();
+  }
+
+  onQuizClick.current = quizzing
+    ? (mesh) => {
+        if (mesh && quiz?.mode === 'find') giveAnswer(structureForMesh(atlas, mesh)?.id ?? null);
+      }
+    : null;
+
   function goToLevel(level: Level) {
     const center = level.mesh ? viewer.current?.centerOf(level.mesh) : new Vector3(0, BRAIN_CUT, 0.018);
     if (!center) return;
-    dispatch({ type: 'slice', slice: { axis: 'axial', position: center.y, flipped: false } });
+    dispatch({ type: 'slice', slice: cutAt(center) });
     viewer.current?.frameCut(center, level.width);
   }
 
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
       if (event.metaKey || event.ctrlKey || event.altKey || creditsOpen) return;
-      if ((event.target as HTMLElement).matches('input[type="search"]')) return;
+      if ((event.target as HTMLElement).matches('input[type="search"], select')) return;
+      if (quizzing && event.key !== 'd' && event.key !== 'u') return;
       if (event.key === '/') {
         event.preventDefault();
         setListOpen(true);
@@ -117,16 +227,22 @@ export function App({ atlas }: { atlas: Atlas }) {
     }
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [creditsOpen]);
+  }, [creditsOpen, quizzing]);
 
-  const hovered = hover && structureForMesh(atlas, hover.mesh);
+  const hovered = hover && !quizzing && structureForMesh(atlas, hover.mesh);
   const hoverSide = hover && atlas.meshes[hover.mesh].side;
 
   return (
-    <div className={`app${state.selection ? ' has-selection' : ''}`}>
+    <div className={`app${state.selection || quizzing ? ' has-selection' : ''}`}>
       <Sidebar
         atlas={atlas}
         open={listOpen}
+        quizzing={quizzing}
+        onQuiz={() => {
+          dispatch({ type: 'clear' });
+          setListOpen(false);
+          setQuiz(null);
+        }}
         layers={state.layers}
         selectedId={state.selection?.id ?? null}
         onPick={pick}
@@ -140,7 +256,7 @@ export function App({ atlas }: { atlas: Atlas }) {
 
         <div className="stage-top">
           <button className="list-button" onClick={() => setListOpen(true)}>
-            Find a structure
+            {quizzing ? 'Layers' : 'Find a structure'}
           </button>
           <div className="views" role="group" aria-label="Camera view">
             {VIEWS.map(({ name, label }) => (
@@ -182,8 +298,8 @@ export function App({ atlas }: { atlas: Atlas }) {
         )}
         {failedPacks.length > 0 && (
           <p className="notice" role="alert">
-            Some 3D models did not load ({failedPacks.join(', ').replaceAll('_', ' ')}). Reload the
-            page to try again.
+            Some 3D models did not load ({failedPacks.join(', ').replaceAll('_', ' ')}). Reload the page to
+            try again.
           </p>
         )}
 
@@ -197,9 +313,7 @@ export function App({ atlas }: { atlas: Atlas }) {
               {state.hidden.size > 0 && (
                 <button onClick={() => dispatch({ type: 'restore-hidden' })}>Put all back</button>
               )}
-              {state.dissecting && (
-                <button onClick={() => dispatch({ type: 'toggle-dissect' })}>Done</button>
-              )}
+              {state.dissecting && <button onClick={() => dispatch({ type: 'toggle-dissect' })}>Done</button>}
             </div>
           )}
           {state.slice && <SliceBar slice={state.slice} onChange={changeSlice} onLevel={goToLevel} />}
@@ -207,6 +321,7 @@ export function App({ atlas }: { atlas: Atlas }) {
             state={state}
             hasPicked={picked.length > 0}
             allFaded={picked.length > 0 && picked.every((mesh) => state.faded.has(mesh))}
+            quizzing={quizzing}
             dispatch={dispatch}
             onZoom={() => viewer.current?.frameMeshes(picked)}
             onSlice={changeSlice}
@@ -214,14 +329,37 @@ export function App({ atlas }: { atlas: Atlas }) {
         </div>
       </main>
 
-      <DetailPanel
-        atlas={atlas}
-        selection={state.selection}
-        onPick={pick}
-        onSide={(side) => dispatch({ type: 'side', side })}
-        onToggleRelated={() => dispatch({ type: 'toggle-related' })}
-        onClose={() => dispatch({ type: 'clear' })}
-      />
+      {quizzing ? (
+        <QuizPanel
+          atlas={atlas}
+          quiz={quiz}
+          onStart={(setup) => startQuiz(setup.mode, quizPool(atlas, setup))}
+          onAnswer={giveAnswer}
+          onNext={() => quiz && showQuestion(nextQuestion(quiz), quiz)}
+          onRetryMissed={() => {
+            if (quiz)
+              startQuiz(
+                quiz.mode,
+                missedIds(quiz).flatMap((id) => atlas.byId.get(id) ?? []),
+              );
+          }}
+          onSetup={() => setQuiz(null)}
+          onReview={(id) => {
+            leaveQuiz();
+            pick(id);
+          }}
+          onExit={leaveQuiz}
+        />
+      ) : (
+        <DetailPanel
+          atlas={atlas}
+          selection={state.selection}
+          onPick={pick}
+          onSide={(side) => dispatch({ type: 'side', side })}
+          onToggleRelated={() => dispatch({ type: 'toggle-related' })}
+          onClose={() => dispatch({ type: 'clear' })}
+        />
+      )}
 
       <CreditsDialog open={creditsOpen} onClose={() => setCreditsOpen(false)} />
     </div>

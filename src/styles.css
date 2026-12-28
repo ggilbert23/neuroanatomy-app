@@ -26,7 +26,10 @@ body {
   margin: 0;
   background: var(--stage);
   color: var(--ink);
-  font: 16px/1.5 'Instrument Sans Variable', system-ui, sans-serif;
+  font:
+    16px/1.5 'Instrument Sans Variable',
+    system-ui,
+    sans-serif;
 }
 .startup {
   margin: 0;
@@ -138,7 +141,8 @@ h1 {
   margin-inline: -16px;
   padding-inline: 16px;
 }
-input[type='search'] {
+input[type='search'],
+select {
   width: 100%;
   min-height: 44px;
   padding: 8px 12px;
@@ -428,6 +432,7 @@ h2 {
   text-wrap: balance;
 }
 .trail,
+.taught,
 .synonyms,
 .disclaimer {
   color: var(--soft);
@@ -533,7 +538,9 @@ dialog dd a {
     width: min(330px, 100%);
     visibility: hidden;
     translate: -100%;
-    transition: translate 0.2s, visibility 0.2s;
+    transition:
+      translate 0.2s,
+      visibility 0.2s;
   }
   .sidebar.open {
     visibility: visible;
@@ -594,4 +601,42 @@ dialog dd a {
   border-radius: 8px;
   background: light-dark(#fff0c9, #4a3a10);
   font-size: 15px;
+}
+
+button.primary {
+  min-height: 44px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.quiz .exit {
+  justify-self: end;
+}
+.field {
+  display: grid;
+  gap: 6px;
+}
+.choices {
+  display: grid;
+  gap: 8px;
+}
+.choices button {
+  min-height: 48px;
+  text-align: start;
+}
+.choices button:disabled {
+  opacity: 1;
+}
+.choices .right,
+.verdict.right {
+  background: light-dark(#d2f5de, #14532b);
+}
+.choices .wrong,
+.verdict.wrong {
+  background: light-dark(#fbe3ec, #4a1f33);
+}
+.verdict {
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
 }

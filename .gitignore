@@ -2,3 +2,13 @@ node_modules
 dist
 .DS_Store
 dist-artifact
+
+# Course material must never reach this public repository.
+*.pdf
+*.ppt
+*.pptx
+*.key
+*.doc
+*.docx
+*.mp3
+*.mp4

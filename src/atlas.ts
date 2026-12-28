@@ -1,7 +1,10 @@
+import { applyLectures } from './lectures';
+import { plain } from './text';
 import type {
   ClinicalEntry,
   ClinicalFile,
   CranialNerveDetail,
+  LectureFile,
   MeshInfo,
   ModelEntry,
   ModelFile,
@@ -66,6 +69,7 @@ const OVERLAPPING_IDS = new Set([
 ]);
 
 export interface Atlas {
+  lectures: LectureFile[];
   structures: Structure[];
   byId: Map<string, Structure>;
   children: Map<string | null, Structure[]>;
@@ -87,7 +91,16 @@ function push<K, V>(map: Map<K, V[]>, key: K, value: V) {
   else map.set(key, [value]);
 }
 
-export function buildAtlas(list: StructureFile, models: ModelFile, clinical: ClinicalFile): Atlas {
+export function buildAtlas(
+  baseList: StructureFile,
+  baseModels: ModelFile,
+  baseClinical: ClinicalFile,
+  lectures: LectureFile[] = [],
+): Atlas {
+  const { list, models, clinical } = applyLectures(
+    { list: baseList, models: baseModels, clinical: baseClinical },
+    lectures,
+  );
   const byId = new Map(list.structures.map((s) => [s.id, s]));
   const children = new Map<string | null, Structure[]>();
   const insideOf = new Map<string, Structure[]>();
@@ -106,6 +119,7 @@ export function buildAtlas(list: StructureFile, models: ModelFile, clinical: Cli
   for (const flag of list.review_flags) push(flags, flag.id, flag.issue);
 
   return {
+    lectures,
     structures: list.structures,
     byId,
     children,
@@ -202,14 +216,6 @@ export function ancestors(atlas: Atlas, id: string): Structure[] {
   }
   return trail;
 }
-
-const plain = (text: string) =>
-  text
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^a-z0-9]+/g, ' ')
-    .trim();
 
 /** Best matches first: exact name, name start, word start, synonym, then anywhere. */
 export function searchStructures(structures: Structure[], query: string): Structure[] {

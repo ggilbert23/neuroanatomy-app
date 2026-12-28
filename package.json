@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite --open",
-    "build": "tsc --noEmit && vite build",
-    "build:artifact": "tsc --noEmit && vite build --mode artifact",
+    "build": "tsc --noEmit && vitest run && vite build",
+    "build:artifact": "tsc --noEmit && vitest run && vite build --mode artifact",
     "preview": "vite preview --open",
+    "check": "vitest run tests/content.test.ts",
+    "record-ids": "node scripts/record-ids.mjs",
     "test": "vitest run",
     "sync": "node scripts/sync-project-files.mjs"
   },

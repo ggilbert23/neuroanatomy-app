@@ -110,7 +110,13 @@ export class Viewer {
   private readonly abort = new AbortController();
   private looks = new Map<string, MeshAppearance>();
   private plane: Plane | null = null;
-  private flight: { from: Vector3; to: Vector3; fromTarget: Vector3; toTarget: Vector3; start: number } | null = null;
+  private flight: {
+    from: Vector3;
+    to: Vector3;
+    fromTarget: Vector3;
+    toTarget: Vector3;
+    start: number;
+  } | null = null;
   private frame = 0;
   private pressed: { x: number; y: number } | null = null;
   private hoverAt: { x: number; y: number } | null = null;
@@ -141,12 +147,16 @@ export class Viewer {
       this.flight = null;
     });
     this.controls.target.set(0, 0, 0.018);
-    this.camera.position.copy(this.controls.target).addScaledVector(START_DIRECTION.clone().normalize(), 0.42);
+    this.camera.position
+      .copy(this.controls.target)
+      .addScaledVector(START_DIRECTION.clone().normalize(), 0.42);
     this.controls.update();
 
     const { signal } = this.abort;
     const canvas = this.renderer.domElement;
-    canvas.addEventListener('pointerdown', (e) => (this.pressed = { x: e.clientX, y: e.clientY }), { signal });
+    canvas.addEventListener('pointerdown', (e) => (this.pressed = { x: e.clientX, y: e.clientY }), {
+      signal,
+    });
     canvas.addEventListener('pointerup', (e) => this.handleRelease(e), { signal });
     canvas.addEventListener('pointermove', (e) => this.handleMove(e), { signal });
     canvas.addEventListener('pointerleave', () => this.setHover(null), { signal });
@@ -270,6 +280,16 @@ export class Viewer {
     this.flyTo(center, VIEW_DIRECTIONS.top, width * 2.6);
   }
 
+  /** True if any of these pieces reaches this height. */
+  reaches(names: string[], height: number): boolean {
+    return names.some((name) => {
+      const mesh = this.meshes.get(name);
+      if (!mesh) return false;
+      const { min, max } = new Box3().setFromObject(mesh);
+      return min.y < height && max.y > height;
+    });
+  }
+
   centerOf(name: string): Vector3 | null {
     const mesh = this.meshes.get(name);
     return mesh ? new Box3().setFromObject(mesh).getCenter(new Vector3()) : null;
@@ -300,6 +320,20 @@ export class Viewer {
     const distance = Math.min(Math.max(fit * 1.5, 0.14), 2.2);
     const direction = this.camera.position.clone().sub(this.controls.target);
     this.flyTo(sphere.center, direction, distance);
+  }
+
+  /** Pieces that wrap around the target and would block the view of it. */
+  wrappersOf(target: string[], among: string[]): string[] {
+    const boxes = target.flatMap((name) => {
+      const mesh = this.meshes.get(name);
+      return mesh ? [new Box3().setFromObject(mesh)] : [];
+    });
+    return among.filter((name) => {
+      const mesh = this.meshes.get(name);
+      if (!mesh || target.includes(name)) return false;
+      const outer = new Box3().setFromObject(mesh);
+      return boxes.some((box) => outer.containsBox(box));
+    });
   }
 
   private flyTo(target: Vector3, direction: Vector3, distance: number) {
@@ -404,7 +438,11 @@ export class Viewer {
     if (direct) return direct;
     for (let i = 0; i < 8; i++) {
       const angle = (i * Math.PI) / 4;
-      const near = this.cast(clientX + Math.cos(angle) * NEAR_MISS, clientY + Math.sin(angle) * NEAR_MISS, solid);
+      const near = this.cast(
+        clientX + Math.cos(angle) * NEAR_MISS,
+        clientY + Math.sin(angle) * NEAR_MISS,
+        solid,
+      );
       if (near) return near;
     }
     return this.cast(clientX, clientY, ghosts);
