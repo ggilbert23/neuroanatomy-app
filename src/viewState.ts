@@ -1,4 +1,12 @@
-import { type Atlas, type LayerId, highlightMeshes, isOverlapping, layerOf, relatedMeshes } from './atlas';
+import {
+  type Atlas,
+  type LayerId,
+  highlightMeshes,
+  isOverlapping,
+  isSeeThrough,
+  layerOf,
+  relatedMeshes,
+} from './atlas';
 import { selectionOnSide } from './trace';
 
 export type SideChoice = 'both' | 'left' | 'right';
@@ -244,7 +252,7 @@ export function appearance(atlas: Atlas, state: ViewState): Map<string, MeshAppe
       look = 'none';
     }
     if (look === 'solid') {
-      if (state.faded.has(name)) look = 'ghost';
+      if (state.faded.has(name) || isSeeThrough(atlas, name)) look = 'ghost';
       else if (state.ghostOthers && picked.size > 0 && !selected) look = 'ghost';
     }
     result.set(name, { look, selected });

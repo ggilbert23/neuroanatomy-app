@@ -59,6 +59,12 @@ const CREDITS = [
     licenses: [{ ...BY, url: 'https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html' }],
   },
   {
+    part: 'Schematic shapes, fluid spaces and watershed zones',
+    credit:
+      'Simple shapes made for this project from cited descriptions, listed with each structure. Fluid spaces, falx, tentorium and midline veins drawn on the ICBM 152 2009c template (Fonov et al. 2011), © 1993-2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. Watershed zones from the Arterial Atlas (Liu et al. 2023, Scientific Data). Olfactory epithelium cut from Z-Anatomy.',
+    licenses: [BY_SA, { name: 'MNI template license', url: './licenses/MNI_template.txt' }],
+  },
+  {
     part: 'Structure identifiers',
     credit: 'UBERON anatomy ontology.',
     licenses: [{ name: 'CC BY 3.0', url: 'https://creativecommons.org/licenses/by/3.0/' }],

@@ -56,6 +56,7 @@ describe('choosing a side of a crossing pathway', () => {
       'fasciculus_cuneatus__L',
       'fasciculus_gracilis__L',
       'medial_lemniscus__R',
+      'paracentral_lobule__R',
       'postcentral_gyrus__R',
       'thalamus_vpl__R',
     ]);

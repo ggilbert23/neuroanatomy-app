@@ -296,7 +296,7 @@
         "S olfactory_bulb",
         "S olfactory_tract path",
         "S cn1_olfactory show",
-        "S lateral_olfactory_stria show"
+        "S lateral_olfactory_stria path"
       ]
     },
     { "at": "x", "stops": ["M anterior_commissure show"] },

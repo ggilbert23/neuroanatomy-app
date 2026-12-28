@@ -1,8 +1,8 @@
 {
  "meta": {
-  "version": "1.2.4",
+  "version": "2.0.1",
   "date": "2026-12-28",
-  "structures_version": "1.1.1",
+  "structures_version": "1.1.2",
   "audience": "USMLE Step 1 and first-semester neuroanatomy",
   "note": "Study aid, not medical advice. \"unverified\" lists every point not confirmed in a source that was opened."
  },
@@ -647,11 +647,6 @@
    "url": "https://en.wikipedia.org/wiki/Trigeminal_neuralgia",
    "opened": true
   },
-  "trig": {
-   "title": "Wikipedia: Trigeminal nerve",
-   "url": "https://en.wikipedia.org/wiki/Trigeminal_nerve",
-   "opened": true
-  },
   "corn": {
    "title": "Wikipedia: Corneal reflex",
    "url": "https://en.wikipedia.org/wiki/Corneal_reflex",
@@ -1115,6 +1110,261 @@
   "ur20": {
    "title": "UTHealth Neuroanatomy Online: Lab 6, Reticulospinal Tracts",
    "url": "https://nba.uth.tmc.edu/neuroanatomy/L6/Lab06p20_index.html",
+   "opened": true
+  },
+  "wwils": {
+   "title": "Wikipedia: Wilson's disease",
+   "url": "https://en.wikipedia.org/wiki/Wilson%27s_disease",
+   "opened": true
+  },
+  "wco": {
+   "title": "Wikipedia: Carbon monoxide poisoning",
+   "url": "https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning",
+   "opened": true
+  },
+  "wkern": {
+   "title": "Wikipedia: Kernicterus",
+   "url": "https://en.wikipedia.org/wiki/Kernicterus",
+   "opened": true
+  },
+  "wsplit": {
+   "title": "Wikipedia: Split-brain",
+   "url": "https://en.wikipedia.org/wiki/Split-brain",
+   "opened": true
+  },
+  "walien": {
+   "title": "Wikipedia: Alien hand syndrome",
+   "url": "https://en.wikipedia.org/wiki/Alien_hand_syndrome",
+   "opened": true
+  },
+  "wgbm": {
+   "title": "Wikipedia: Glioblastoma",
+   "url": "https://en.wikipedia.org/wiki/Glioblastoma",
+   "opened": true
+  },
+  "wdbs": {
+   "title": "Wikipedia: Deep brain stimulation",
+   "url": "https://en.wikipedia.org/wiki/Deep_brain_stimulation",
+   "opened": true
+  },
+  "wnarc": {
+   "title": "Wikipedia: Narcolepsy",
+   "url": "https://en.wikipedia.org/wiki/Narcolepsy",
+   "opened": true
+  },
+  "whama": {
+   "title": "Wikipedia: Hypothalamic hamartoma",
+   "url": "https://en.wikipedia.org/wiki/Hypothalamic_hamartoma",
+   "opened": true
+  },
+  "wlept": {
+   "title": "Wikipedia: Leptin",
+   "url": "https://en.wikipedia.org/wiki/Leptin",
+   "opened": true
+  },
+  "wadip": {
+   "title": "Wikipedia: Adipsia",
+   "url": "https://en.wikipedia.org/wiki/Adipsia",
+   "opened": true
+  },
+  "waprax": {
+   "title": "Wikipedia: Apraxia",
+   "url": "https://en.wikipedia.org/wiki/Apraxia",
+   "opened": true
+  },
+  "wlimb": {
+   "title": "Wikipedia: Limbic encephalitis",
+   "url": "https://en.wikipedia.org/wiki/Limbic_encephalitis",
+   "opened": true
+  },
+  "wfocal": {
+   "title": "Wikipedia: Focal seizure",
+   "url": "https://en.wikipedia.org/wiki/Focal_seizure",
+   "opened": true
+  },
+  "wsod": {
+   "title": "Wikipedia: Septo-optic dysplasia",
+   "url": "https://en.wikipedia.org/wiki/Septo-optic_dysplasia",
+   "opened": true
+  },
+  "wbins": {
+   "title": "Wikipedia: Binswanger's disease",
+   "url": "https://en.wikipedia.org/wiki/Binswanger%27s_disease",
+   "opened": true
+  },
+  "wmenin": {
+   "title": "Wikipedia: Meningioma",
+   "url": "https://en.wikipedia.org/wiki/Meningioma",
+   "opened": true
+  },
+  "wmedul": {
+   "title": "Wikipedia: Medulloblastoma",
+   "url": "https://en.wikipedia.org/wiki/Medulloblastoma",
+   "opened": true
+  },
+  "wepend": {
+   "title": "Wikipedia: Ependymoma",
+   "url": "https://en.wikipedia.org/wiki/Ependymoma",
+   "opened": true
+  },
+  "wfxtas": {
+   "title": "Wikipedia: Fragile X-associated tremor/ataxia syndrome",
+   "url": "https://en.wikipedia.org/wiki/Fragile_X-associated_tremor/ataxia_syndrome",
+   "opened": true
+  },
+  "wlp": {
+   "title": "Wikipedia: Lumbar puncture",
+   "url": "https://en.wikipedia.org/wiki/Lumbar_puncture",
+   "opened": true
+  },
+  "wamau": {
+   "title": "Wikipedia: Amaurosis fugax",
+   "url": "https://en.wikipedia.org/wiki/Amaurosis_fugax",
+   "opened": true
+  },
+  "wvgam": {
+   "title": "Wikipedia: Vein of Galen aneurysmal malformations",
+   "url": "https://en.wikipedia.org/wiki/Vein_of_Galen_aneurysmal_malformations",
+   "opened": true
+  },
+  "wblow": {
+   "title": "Wikipedia: Orbital blowout fracture",
+   "url": "https://en.wikipedia.org/wiki/Orbital_blowout_fracture",
+   "opened": true
+  },
+  "wian": {
+   "title": "Wikipedia: Inferior alveolar nerve anaesthesia",
+   "url": "https://en.wikipedia.org/wiki/Inferior_alveolar_nerve_anaesthesia",
+   "opened": true
+  },
+  "wbogo": {
+   "title": "Wikipedia: Bogorad's syndrome",
+   "url": "https://en.wikipedia.org/wiki/Bogorad%27s_syndrome",
+   "opened": true
+  },
+  "wglau": {
+   "title": "Wikipedia: Glaucoma",
+   "url": "https://en.wikipedia.org/wiki/Glaucoma",
+   "opened": true
+  },
+  "wrd": {
+   "title": "Wikipedia: Retinal detachment",
+   "url": "https://en.wikipedia.org/wiki/Retinal_detachment",
+   "opened": true
+  },
+  "wcherry": {
+   "title": "Wikipedia: Cherry-red spot",
+   "url": "https://en.wikipedia.org/wiki/Cherry-red_spot",
+   "opened": true
+  },
+  "wamd": {
+   "title": "Wikipedia: Macular degeneration",
+   "url": "https://en.wikipedia.org/wiki/Macular_degeneration",
+   "opened": true
+  },
+  "wanos": {
+   "title": "Wikipedia: Anosmia",
+   "url": "https://en.wikipedia.org/wiki/Anosmia",
+   "opened": true
+  },
+  "wotox": {
+   "title": "Wikipedia: Ototoxicity",
+   "url": "https://en.wikipedia.org/wiki/Ototoxicity",
+   "opened": true
+  },
+  "wweber": {
+   "title": "Wikipedia: Weber test",
+   "url": "https://en.wikipedia.org/wiki/Weber_test",
+   "opened": true
+  },
+  "wradic": {
+   "title": "Wikipedia: Radiculopathy",
+   "url": "https://en.wikipedia.org/wiki/Radiculopathy",
+   "opened": true
+  },
+  "weps": {
+   "title": "Wikipedia: Extrapyramidal symptoms",
+   "url": "https://en.wikipedia.org/wiki/Extrapyramidal_symptoms",
+   "opened": true
+  },
+  "wdopa": {
+   "title": "Wikipedia: Dopamine hypothesis of schizophrenia",
+   "url": "https://en.wikipedia.org/wiki/Dopamine_hypothesis_of_schizophrenia",
+   "opened": true
+  },
+  "waddic": {
+   "title": "Wikipedia: Addiction",
+   "url": "https://en.wikipedia.org/wiki/Addiction",
+   "opened": true
+  },
+  "wpresb": {
+   "title": "Wikipedia: Presbyopia",
+   "url": "https://en.wikipedia.org/wiki/Presbyopia",
+   "opened": true
+  },
+  "wbd": {
+   "title": "Wikipedia: Brain death",
+   "url": "https://en.wikipedia.org/wiki/Brain_death",
+   "opened": true
+  },
+  "wakin": {
+   "title": "Wikipedia: Akinetopsia",
+   "url": "https://en.wikipedia.org/wiki/Akinetopsia",
+   "opened": true
+  },
+  "wauda": {
+   "title": "Wikipedia: Auditory agnosia",
+   "url": "https://en.wikipedia.org/wiki/Auditory_agnosia",
+   "opened": true
+  },
+  "wctz": {
+   "title": "Wikipedia: Chemoreceptor trigger zone",
+   "url": "https://en.wikipedia.org/wiki/Chemoreceptor_trigger_zone",
+   "opened": true
+  },
+  "wneom": {
+   "title": "Wikipedia: Neoplastic meningitis",
+   "url": "https://en.wikipedia.org/wiki/Neoplastic_meningitis",
+   "opened": true
+  },
+  "wcpp": {
+   "title": "Wikipedia: Choroid plexus papilloma",
+   "url": "https://en.wikipedia.org/wiki/Choroid_plexus_papilloma",
+   "opened": true
+  },
+  "wcrsd": {
+   "title": "Wikipedia: Circadian rhythm sleep disorder",
+   "url": "https://en.wikipedia.org/wiki/Circadian_rhythm_sleep_disorder",
+   "opened": true
+  },
+  "wetv": {
+   "title": "Wikipedia: Endoscopic third ventriculostomy",
+   "url": "https://en.wikipedia.org/wiki/Endoscopic_third_ventriculostomy",
+   "opened": true
+  },
+  "wclau": {
+   "title": "Wikipedia: Claustrum",
+   "url": "https://en.wikipedia.org/wiki/Claustrum",
+   "opened": true
+  },
+  "wita": {
+   "title": "Wikipedia: Interthalamic adhesion",
+   "url": "https://en.wikipedia.org/wiki/Interthalamic_adhesion",
+   "opened": true
+  },
+  "wopha": {
+   "title": "Wikipedia: Ophthalmic artery",
+   "url": "https://en.wikipedia.org/wiki/Ophthalmic_artery",
+   "opened": true
+  },
+  "wspn": {
+   "title": "Wikipedia: Spinal nerve",
+   "url": "https://en.wikipedia.org/wiki/Spinal_nerve",
+   "opened": true
+  },
+  "wfalx": {
+   "title": "Wikipedia: Falx cerebri",
+   "url": "https://en.wikipedia.org/wiki/Falx_cerebri",
    "opened": true
   }
  },
@@ -1721,9 +1971,9 @@
     {
      "title": "Ideomotor apraxia",
      "signs": "Cannot perform a learned gesture on command despite normal strength",
-     "side": "Lesion usually on the left; can affect both hands",
+     "side": "Lesion usually on the left",
      "sources": [
-      "umot"
+      "waprax"
      ]
     }
    ],
@@ -1734,8 +1984,7 @@
     "cbs"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Ideomotor apraxia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "angular_gyrus": {
@@ -1808,7 +2057,7 @@
      "signs": "Moving objects seem to jump from place to place (akinetopsia), a rare finding",
      "side": "Usually needs both sides",
      "sources": [
-      "uvis"
+      "wakin"
      ]
     }
    ],
@@ -1818,8 +2067,7 @@
     "hemi"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Damage to the motion area: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "inferior_temporal_gyrus": {
@@ -2572,6 +2820,7 @@
      "signs": "Jerking that spreads along the body map, for example from hand to face",
      "side": "Opposite side",
      "sources": [
+      "wfocal",
       "umot"
      ]
     }
@@ -2580,9 +2829,7 @@
     "umot",
     "front"
    ],
-   "unverified": [
-    "Focal motor seizure (Jacksonian march): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "premotor_cortex": {
    "function": "Selects and prepares movements, especially those guided by what you see or by the actions of others.",
@@ -2877,7 +3124,7 @@
      "signs": "Hears sounds but cannot recognize them",
      "side": "Often both sides",
      "sources": [
-      "uaud"
+      "wauda"
      ]
     }
    ],
@@ -2886,9 +3133,7 @@
     "wm",
     "aph"
    ],
-   "unverified": [
-    "Auditory agnosia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "primary_visual_cortex": {
    "function": "First cortical stop for vision (area 17), on the banks of the calcarine sulcus. Detects edges, orientation, color and motion.",
@@ -2997,10 +3242,10 @@
    "correlates": [
     {
      "title": "Limbic encephalitis",
-     "signs": "Days to weeks of memory loss, seizures and personality change, often autoimmune or linked to a tumor",
-     "side": "Often both sides",
+     "signs": "Days to weeks of memory loss, often with seizures, agitation or psychosis; often autoimmune or linked to a tumor",
+     "side": null,
      "sources": [
-      "limbic"
+      "wlimb"
      ]
     },
     {
@@ -3018,8 +3263,7 @@
     "uamy"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Limbic encephalitis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "cingulate_gyrus": {
@@ -3059,7 +3303,7 @@
      "signs": "The nearby subgenual cingulate area is an experimental target for deep brain stimulation in severe depression",
      "side": null,
      "sources": [
-      "cing"
+      "wdbs"
      ]
     }
    ],
@@ -3068,8 +3312,7 @@
     "cbs"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Depression: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "parahippocampal_gyrus": {
@@ -3415,7 +3658,7 @@
      "signs": "Absent septum with small optic nerves and pituitary hormone deficiency",
      "side": "Midline",
      "sources": [
-      "sept"
+      "wsod"
      ]
     },
     {
@@ -3433,7 +3676,6 @@
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Septo-optic dysplasia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Midline shift: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -3719,10 +3961,10 @@
     },
     {
      "title": "Wilson disease",
-     "signs": "Copper build-up causes tremor, dystonia, parkinsonism, liver disease and Kayser-Fleischer rings",
+     "signs": "Copper build-up causes tremor, rigidity, slurred speech, liver disease and Kayser-Fleischer rings",
      "side": "Both sides",
      "sources": [
-      "put"
+      "wwils"
      ]
     },
     {
@@ -3739,7 +3981,6 @@
     "bg"
    ],
    "unverified": [
-    "Wilson disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Parkinson disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -3752,7 +3993,7 @@
      "signs": "Addictive drugs raise dopamine here",
      "side": null,
      "sources": [
-      "bg"
+      "waddic"
      ]
     }
    ],
@@ -3760,9 +4001,7 @@
     "bg",
     "wheub"
    ],
-   "unverified": [
-    "Addiction: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "globus_pallidus": {
    "function": "Inner part of the lentiform nucleus. Its output keeps the thalamus under inhibition until a movement is released.",
@@ -3770,18 +4009,18 @@
    "correlates": [
     {
      "title": "Carbon monoxide poisoning",
-     "signs": "Damage to both pallidi on MRI, with later parkinsonism",
+     "signs": "Damage to both pallidi, sometimes with parkinsonism days to weeks later",
      "side": "Both sides",
      "sources": [
-      "gp"
+      "wco"
      ]
     },
     {
      "title": "Kernicterus",
-     "signs": "Bilirubin damages the pallidum and subthalamic nucleus in newborns, causing movement disorder and deafness",
+     "signs": "Bilirubin damages the basal ganglia and the hearing nuclei of the brainstem in newborns, causing movement disorder and hearing loss",
      "side": "Both sides",
      "sources": [
-      "gp"
+      "wkern"
      ]
     }
    ],
@@ -3790,10 +4029,7 @@
     "wacha",
     "gp"
    ],
-   "unverified": [
-    "Carbon monoxide poisoning: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Kernicterus: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "globus_pallidus_external": {
    "function": "Relay of the indirect pathway. Normally inhibits the subthalamic nucleus.",
@@ -3859,11 +4095,11 @@
    "blood_supply": "Middle cerebral artery insular branches.",
    "correlates": [],
    "sources": [
-    "wm"
+    "wm",
+    "wclau"
    ],
    "unverified": [
     "No classic lesion syndrome is taught for this structure.",
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -3884,7 +4120,7 @@
      "signs": "Diffuse white matter damage with slowed thinking and gait trouble in chronic hypertension",
      "side": "Both sides",
      "sources": [
-      "lac"
+      "wbins"
      ]
     }
    ],
@@ -3893,8 +4129,7 @@
     "wm"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Small vessel disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "corpus_callosum": {
@@ -3903,10 +4138,10 @@
    "correlates": [
     {
      "title": "Split-brain (callosotomy)",
-     "signs": "An object felt only with the left hand cannot be named, because the information cannot reach the left hemisphere. Done for severe drop seizures",
+     "signs": "An object felt only with the left hand cannot be named, because the information cannot reach the left hemisphere. Done as a last resort for severe epilepsy that drugs cannot control",
      "side": "Left hand in most people",
      "sources": [
-      "wcc"
+      "wsplit"
      ]
     },
     {
@@ -3914,7 +4149,7 @@
      "signs": "Glioblastoma that crosses the callosum into both hemispheres",
      "side": "Both sides",
      "sources": [
-      "wcc"
+      "wgbm"
      ]
     },
     {
@@ -3930,10 +4165,7 @@
     "wcc",
     "wpca"
    ],
-   "unverified": [
-    "Split-brain (callosotomy): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Butterfly glioma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "corpus_callosum_rostrum": {
    "function": "Thin lower front part, joining the undersurfaces of the frontal lobes. Continues down to the lamina terminalis.",
@@ -3977,7 +4209,7 @@
      "signs": "One hand acts without the person's intention",
      "side": "Usually the left hand",
      "sources": [
-      "wcc"
+      "walien"
      ]
     },
     {
@@ -3994,7 +4226,6 @@
     "arts"
    ],
    "unverified": [
-    "Alien hand syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Multiple sclerosis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -4117,9 +4348,9 @@
     {
      "title": "Deep brain stimulation",
      "signs": "A target for severe obsessive-compulsive disorder",
-     "side": "Usually both sides",
+     "side": null,
      "sources": [
-      "stn"
+      "wdbs"
      ]
     }
    ],
@@ -4127,8 +4358,7 @@
     "wic"
    ],
    "unverified": [
-    "Anterior limb stroke: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Deep brain stimulation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Anterior limb stroke: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "internal_capsule_genu": {
@@ -4869,10 +5099,10 @@
    "correlates": [
     {
      "title": "Epilepsy",
-     "signs": "A deep brain stimulation target for some severe generalized epilepsies",
-     "side": "Usually both sides",
+     "signs": "An investigational deep brain stimulation target for epilepsy",
+     "side": null,
      "sources": [
-      "thal"
+      "wdbs"
      ]
     }
    ],
@@ -4881,8 +5111,7 @@
     "ubg"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Epilepsy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "thalamus_midline": {
@@ -4974,10 +5203,10 @@
     }
    ],
    "sources": [
-    "thal"
+    "thal",
+    "wita"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -5063,7 +5292,7 @@
      "signs": "Jet lag, shift-work problems, and drifting sleep times in people without light perception",
      "side": null,
      "sources": [
-      "physhyp"
+      "wcrsd"
      ]
     }
    ],
@@ -5072,9 +5301,7 @@
     "uvis",
     "cbs"
    ],
-   "unverified": [
-    "Circadian rhythm disorders: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "hypothalamus_supraoptic": {
    "function": "Makes mainly vasopressin (ADH), which is carried to the posterior pituitary and makes the kidneys save water.",
@@ -5185,7 +5412,7 @@
      "signs": "Rare inherited cause of severe early obesity",
      "side": null,
      "sources": [
-      "ufeed"
+      "wlept"
      ]
     }
    ],
@@ -5195,8 +5422,7 @@
     "ufeed"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Leptin deficiency: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "hypothalamus_lateral": {
@@ -5216,7 +5442,7 @@
      "signs": "Loss of orexin (hypocretin) neurons: sudden sleep and loss of muscle tone with strong emotion",
      "side": null,
      "sources": [
-      "rf"
+      "wnarc"
      ]
     }
    ],
@@ -5225,8 +5451,7 @@
     "uhyp"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Narcolepsy with cataplexy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "hypothalamus_posterior": {
@@ -5291,7 +5516,7 @@
      "signs": "Early puberty and laughing (gelastic) seizures in a young child",
      "side": "Midline",
      "sources": [
-      "uhyp"
+      "whama"
      ]
     }
    ],
@@ -5300,8 +5525,7 @@
     "wacha"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Hypothalamic hamartoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "infundibulum": {
@@ -5361,10 +5585,10 @@
     },
     {
      "title": "Loss of thirst (adipsia)",
-     "signs": "High sodium without feeling thirsty, for example after anterior communicating aneurysm surgery",
+     "signs": "High sodium without feeling thirsty, for example after damage or surgery in the hypothalamic region",
      "side": "Midline",
      "sources": [
-      "cdi"
+      "wadip"
      ]
     }
    ],
@@ -5708,7 +5932,7 @@
      "signs": "Can be opened by surgeons to drain blocked CSF",
      "side": "Midline",
      "sources": [
-      "whydro"
+      "wetv"
      ]
     }
    ],
@@ -5717,8 +5941,7 @@
     "wcc"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Third ventriculostomy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "midbrain": {
@@ -6018,6 +6241,7 @@
      "signs": "Excess activity toward the limbic system is linked to hallucinations and delusions; reduced activity toward the prefrontal cortex to flat mood and withdrawal",
      "side": null,
      "sources": [
+      "wdopa",
       "wda"
      ]
     },
@@ -6026,7 +6250,7 @@
      "signs": "Drugs of abuse raise dopamine from these cells",
      "side": null,
      "sources": [
-      "mid"
+      "waddic"
      ]
     }
    ],
@@ -6034,10 +6258,7 @@
     "mid",
     "bg"
    ],
-   "unverified": [
-    "Schizophrenia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Addiction: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "red_nucleus": {
    "function": "Receives the cerebellum and motor cortex. Starts the rubrospinal tract, which helps arm flexors.",
@@ -7326,6 +7547,7 @@
      "signs": "Chemotherapy and opioids act here; blocked by 5-HT3, dopamine D2 and NK1 antagonists",
      "side": "Midline",
      "sources": [
+      "wctz",
       "ap"
      ]
     },
@@ -7342,8 +7564,7 @@
     "ap"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Nausea from drugs and toxins: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "hypoglossal_trigone": {
@@ -8137,7 +8358,7 @@
      "signs": "Bright middle peduncles on MRI with tremor and ataxia in older FMR1 premutation carriers",
      "side": "Both sides",
      "sources": [
-      "cbld"
+      "wfxtas"
      ]
     }
    ],
@@ -8146,9 +8367,7 @@
     "wpontc",
     "u7b"
    ],
-   "unverified": [
-    "Fragile X tremor-ataxia syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "inferior_cerebellar_peduncle": {
    "function": "Brings in the dorsal spinocerebellar, cuneocerebellar, olivocerebellar and vestibular fibers, and sends fibers back to the vestibular nuclei.",
@@ -8285,7 +8504,7 @@
      "signs": "Usual site in children; makes excess CSF and causes hydrocephalus",
      "side": "Often one side",
      "sources": [
-      "chor"
+      "wcpp"
      ]
     }
    ],
@@ -8426,7 +8645,8 @@
      "signs": "Fills the ventricle in children: morning headache, vomiting, ataxia and hydrocephalus",
      "side": "Midline",
      "sources": [
-      "whydro"
+      "wmedul",
+      "wepend"
      ]
     },
     {
@@ -8442,9 +8662,7 @@
     "vfour",
     "bs"
    ],
-   "unverified": [
-    "Medulloblastoma or ependymoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "lateral_aperture": {
    "function": "Opening on each side of the fourth ventricle (foramen of Luschka) into the cerebellopontine angle. Memory aid: L for lateral.",
@@ -8596,6 +8814,7 @@
      "signs": "Slow-growing, usually benign tumor attached to the dura; causes seizures or slowly progressive weakness",
      "side": "Usually opposite side for weakness",
      "sources": [
+      "wmenin",
       "men"
      ]
     }
@@ -8604,8 +8823,7 @@
     "men"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Meningioma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "dura_mater": {
@@ -8654,15 +8872,15 @@
      "signs": "Leg weakness on one or both sides",
      "side": "Opposite side or both",
      "sources": [
-      "men"
+      "wmenin"
      ]
     }
    ],
    "sources": [
-    "wherni"
+    "wherni",
+    "wfalx"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Subfalcine herniation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Falx meningioma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
@@ -8781,7 +8999,7 @@
      "signs": "Cancer cells on the pia and arachnoid cause headache with several cranial nerve and root palsies",
      "side": "Often both sides",
      "sources": [
-      "men"
+      "wneom"
      ]
     }
    ],
@@ -8789,8 +9007,7 @@
     "men"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Leptomeningeal metastasis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "epidural_space": {
@@ -9033,8 +9250,7 @@
      "signs": "Needle at L3-L4 or L4-L5, below the end of the cord. Avoid when a mass could cause herniation",
      "side": "Midline",
      "sources": [
-      "wcist",
-      "wherni"
+      "wlp"
      ]
     }
    ],
@@ -9042,9 +9258,7 @@
     "wcist",
     "wconus"
    ],
-   "unverified": [
-    "Lumbar puncture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "denticulate_ligament": {
    "function": "Side extensions of pia that tie the spinal cord to the dura and hold it in the middle. They lie between dorsal and ventral roots.",
@@ -9140,6 +9354,7 @@
      "signs": "Brief loss of vision in one eye (amaurosis fugax), or strokes in anterior or middle cerebral territory",
      "side": "Eye same side; weakness opposite side",
      "sources": [
+      "wamau",
       "hemi"
      ]
     },
@@ -9165,7 +9380,6 @@
     "wcav"
    ],
    "unverified": [
-    "Carotid stenosis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Cavernous carotid aneurysm or fistula: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -9192,11 +9406,10 @@
    ],
    "sources": [
     "hemi",
-    "upup"
+    "upup",
+    "wopha"
    ],
-   "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
-   ]
+   "unverified": []
   },
   "central_retinal_artery": {
    "function": "Supplies the inner retina. It is an end artery with no backup.",
@@ -10082,9 +10295,10 @@
    "correlates": [
     {
      "title": "Vein of Galen malformation",
-     "signs": "Arteriovenous shunt in newborns: heart failure, large head, hydrocephalus and a murmur over the skull",
+     "signs": "Arteriovenous shunt in newborns: heart failure, hydrocephalus and a murmur over the skull",
      "side": "Midline",
      "sources": [
+      "wvgam",
       "wgalen"
      ]
     }
@@ -10093,8 +10307,7 @@
     "wgalen"
    ],
    "unverified": [
-    "The Wikipedia page read here says this vein drains to the superior sagittal sinus. Standard teaching, used here, is the straight sinus.",
-    "Vein of Galen malformation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "The Wikipedia page read here says this vein drains to the superior sagittal sinus. Standard teaching, used here, is the straight sinus."
    ]
   },
   "internal_cerebral_vein": {
@@ -10650,7 +10863,7 @@
      "signs": "Numb cheek and upper lip from injury to its infraorbital branch, with double vision on looking up",
      "side": "Same side",
      "sources": [
-      "trig"
+      "wblow"
      ]
     },
     {
@@ -10668,9 +10881,7 @@
     "cnrev",
     "cnart"
    ],
-   "unverified": [
-    "Orbital floor (blowout) fracture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "cn5_v3_mandibular": {
    "function": "Feeling from the lower face, jaw, lower teeth and front two-thirds of the tongue (touch, not taste). The only division with motor fibers: chewing muscles, tensor tympani and tensor veli palatini. Leaves through the foramen ovale.",
@@ -10689,7 +10900,7 @@
      "signs": "An inferior alveolar block numbs the lower teeth and lip, and often the tongue",
      "side": "Same side",
      "sources": [
-      "trig"
+      "wian"
      ]
     }
    ],
@@ -10698,9 +10909,7 @@
     "u5",
     "cnart"
    ],
-   "unverified": [
-    "Dental anesthesia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "cn6_abducens": {
    "function": "Moves the lateral rectus, which turns the eye outward. Leaves the brainstem at the pontomedullary junction and has a long path to the superior orbital fissure.",
@@ -10866,7 +11075,7 @@
      "signs": "Tearing while eating, when regrowing saliva fibers reach the tear gland after a facial palsy",
      "side": "Same side",
      "sources": [
-      "gpn"
+      "wbogo"
      ]
     }
    ],
@@ -10875,9 +11084,7 @@
     "gpn",
     "facn"
    ],
-   "unverified": [
-    "Crocodile tears: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "nerve_to_stapedius": {
    "function": "Branch of the facial nerve to the stapedius, which dampens loud sounds.",
@@ -11404,7 +11611,7 @@
      "signs": "Damage to the optic nerve, often with raised eye pressure. Slow loss of side vision; the angle-closure type causes a sudden painful red eye",
      "side": "Affected eye",
      "sources": [
-      "cn2s"
+      "wglau"
      ]
     }
    ],
@@ -11414,8 +11621,7 @@
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Glaucoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "retina": {
@@ -11427,7 +11633,7 @@
      "signs": "Flashes, floaters and a curtain over vision",
      "side": "Same eye",
      "sources": [
-      "ret"
+      "wrd"
      ]
     },
     {
@@ -11452,9 +11658,7 @@
     "uvis",
     "fov"
    ],
-   "unverified": [
-    "Retinal detachment: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "fovea": {
    "function": "Center of the macula, packed with cones. Gives the sharpest vision.",
@@ -11463,9 +11667,9 @@
     {
      "title": "Age-related macular degeneration",
      "signs": "Loss or distortion of central vision with side vision kept",
-     "side": "Usually both eyes, often unequally",
+     "side": "One or both eyes",
      "sources": [
-      "fov"
+      "wamd"
      ]
     },
     {
@@ -11473,8 +11677,8 @@
      "signs": "Fovea stands out against a pale retina in central retinal artery occlusion and Tay-Sachs disease",
      "side": "One eye for occlusion; both for Tay-Sachs",
      "sources": [
-      "crao",
-      "fov"
+      "wcherry",
+      "crao"
      ]
     }
    ],
@@ -11482,10 +11686,7 @@
     "fov",
     "ret"
    ],
-   "unverified": [
-    "Age-related macular degeneration: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Cherry-red spot: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "optic_disc": {
    "function": "Where retinal axons leave the eye. No light receptors, so it is the blind spot. Lies on the nasal side of the fovea.",
@@ -11505,7 +11706,7 @@
      "signs": "Enlarged cup in the disc",
      "side": "Affected eye",
      "sources": [
-      "ret"
+      "wglau"
      ]
     }
    ],
@@ -11514,9 +11715,7 @@
     "papil",
     "cn2s"
    ],
-   "unverified": [
-    "Glaucoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "olfactory_epithelium": {
    "function": "Patch in the roof of the nose with the smell receptor neurons, which are replaced throughout life.",
@@ -11527,7 +11726,7 @@
      "signs": "Colds, COVID-19, nasal polyps and aging",
      "side": "One or both sides",
      "sources": [
-      "cn1s"
+      "wanos"
      ]
     }
    ],
@@ -11536,9 +11735,7 @@
     "limbic",
     "cn1s"
    ],
-   "unverified": [
-    "Loss of smell: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "cochlea": {
    "function": "Coiled hearing organ. High pitches are sensed at the base, low pitches at the tip.",
@@ -11557,7 +11754,7 @@
      "signs": "Aminoglycosides, cisplatin and loop diuretics cause hearing loss and tinnitus",
      "side": "Both ears",
      "sources": [
-      "earp"
+      "wotox"
      ]
     },
     {
@@ -11575,8 +11772,7 @@
     "cn8"
    ],
    "unverified": [
-    "Noise or age-related hearing loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Drug damage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Noise or age-related hearing loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "organ_of_corti": {
@@ -11674,6 +11870,7 @@
      "signs": "Weber test louder in the bad ear; bone conduction better than air in that ear. From fluid, eardrum perforation or ossicle damage",
      "side": "Same side",
      "sources": [
+      "wweber",
       "midear"
      ]
     }
@@ -11681,9 +11878,7 @@
    "sources": [
     "midear"
    ],
-   "unverified": [
-    "Conductive hearing loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "incus": {
    "function": "Anvil. Joins the malleus to the stapes.",
@@ -12491,7 +12686,7 @@
      "signs": "Shooting pain and numbness in one dermatome, usually from a disc",
      "side": "Same side",
      "sources": [
-      "wces"
+      "wradic"
      ]
     },
     {
@@ -12508,8 +12703,7 @@
     "tabes"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Radiculopathy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "dorsal_root_ganglion": {
@@ -12586,10 +12780,10 @@
    ],
    "sources": [
     "scord",
-    "wces"
+    "wces",
+    "wspn"
    ],
    "unverified": [
-    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Disc herniation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
@@ -13523,6 +13717,7 @@
      "signs": "Dopamine-blocking antipsychotics cause acute dystonia, restlessness, parkinsonism and, later, tardive dyskinesia",
      "side": "Usually both sides",
      "sources": [
+      "weps",
       "wda"
      ]
     }
@@ -13533,9 +13728,7 @@
     "sn",
     "cbs"
    ],
-   "unverified": [
-    "Drug-induced movement disorders: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
-   ]
+   "unverified": []
   },
   "mesolimbic_pathway": {
    "function": "Dopamine from the ventral tegmental area to the nucleus accumbens and limbic areas, for reward.",
@@ -13546,6 +13739,7 @@
      "signs": "Too much activity is linked to hallucinations and delusions; antipsychotics block it",
      "side": null,
      "sources": [
+      "wdopa",
       "wda"
      ]
     }
@@ -13555,8 +13749,7 @@
     "mid"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Schizophrenia, positive symptoms: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "mesocortical_pathway": {
@@ -13568,6 +13761,7 @@
      "signs": "Too little activity is linked to flat mood, low drive and poor thinking",
      "side": null,
      "sources": [
+      "wdopa",
       "wda"
      ]
     }
@@ -13577,8 +13771,7 @@
     "mid"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Schizophrenia, negative symptoms: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "tuberoinfundibular_pathway": {
@@ -13655,7 +13848,7 @@
      "signs": "Absent light reflex shows loss of midbrain function",
      "side": "Both sides",
      "sources": [
-      "upup"
+      "wbd"
      ]
     }
    ],
@@ -13663,8 +13856,7 @@
     "upup"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Brain death testing: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "accommodation_reflex": {
@@ -13685,7 +13877,7 @@
      "signs": "The lens stiffens with age and near focus is lost",
      "side": "Both eyes",
      "sources": [
-      "upup"
+      "wpresb"
      ]
     }
    ],
@@ -13693,8 +13885,7 @@
     "upup"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Presbyopia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "vestibulo_ocular_reflex": {

@@ -7,6 +7,7 @@ import { selectionOnSide, switchesSides, traceableIds } from '../trace';
 import type { CranialNerveDetail, Structure, TractDetail } from '../types';
 import type { Selection, SideChoice } from '../viewState';
 import { AnkiCards } from './AnkiCards';
+import { Disclaimer } from './Disclaimer';
 
 interface Props {
   atlas: Atlas;
@@ -283,9 +284,7 @@ function Details({
           </ol>
         </Section>
       )}
-      <p className="disclaimer">
-        For learning only, not for clinical use. This content has not been independently reviewed yet.
-      </p>
+      <Disclaimer />
     </article>
   );
 }
@@ -339,13 +338,31 @@ function ModelNotice({
   }
   const infos = (entry.meshes ?? []).map((name) => atlas.meshes[name]);
   const notes = [...new Set(infos.map((info) => info.note).filter(Boolean))];
+  const schematic = infos.some((info) => info.quality === 'schematic');
+  const drawnFrom = [...new Set(infos.flatMap((info) => info.sources ?? []))];
   const approximate = infos.some((info) => info.quality === 'approx');
-  if (!approximate && !notes.length) return null;
+  if (!approximate && !schematic && !notes.length) return null;
   return (
-    <p className="model-note">
+    <div className="model-note">
+      {schematic && <b>Schematic. </b>}
       {approximate && 'The 3D shape is approximate. '}
-      {notes.join(' ')}
-    </p>
+      {notes.map((note) => note.replace(/^Schematic shape\. /, '')).join(' ')}
+      {drawnFrom.length > 0 && (
+        <ul className="drawn-from" aria-label="Shape drawn from">
+          {drawnFrom.map((source) => (
+            <li key={source}>
+              {source.startsWith('https://') ? (
+                <a href={source} target="_blank" rel="noreferrer">
+                  {new URL(source).hostname.replace(/^www\./, '')}
+                </a>
+              ) : (
+                source
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
   );
 }
 

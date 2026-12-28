@@ -33,6 +33,8 @@ interface Placement {
    * the lesion, "O <id>" if to the one that starts on the opposite side.
    */
   pathways?: string[];
+  /** What the 3D view leaves out. */
+  note?: string;
 }
 
 export interface Lesion extends Placement {
@@ -41,7 +43,7 @@ export interface Lesion extends Placement {
   /** Signs on the side of the lesion, or all of them if it is not one-sided. */
   signs: string[];
   oppositeSigns: string[];
-  /** Signs that depend on something other than side, such as language dominance. */
+  /** Signs that depend on something other than side, such as the dominant hemisphere. */
   otherSigns: string[];
   textEntries: string[];
   sources: string[];
@@ -61,14 +63,14 @@ export const lesions: Lesion[] = (placements as Placement[]).flatMap((placement)
   const [prefix, both] = /^both (sides|eyes)(?=:|$)/.exec(syndrome.lesion_side_or_both) ?? [''];
   const own = syndrome.lesion_side_or_both.slice(prefix.length).replace(/^:/, '');
   const opposite = split(syndrome.opposite_side, ';');
-  const byDominance = (sign: string) => /dominant/.test(sign);
+  const unsided = (sign: string) => /dominant|may also occur/.test(sign);
   return [
     {
       ...placement,
       extent: both === 'eyes' ? 'Both eyes' : both ? 'Both sides' : 'Signs',
       signs: split(own, ';'),
-      oppositeSigns: opposite.filter((sign) => !byDominance(sign)),
-      otherSigns: opposite.filter(byDominance),
+      oppositeSigns: opposite.filter((sign) => !unsided(sign)),
+      otherSigns: opposite.filter(unsided),
       textEntries: syndrome.text_entries,
       sources: syndrome.sources,
     },

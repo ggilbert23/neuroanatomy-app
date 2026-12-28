@@ -29,7 +29,7 @@ import { Line2 } from 'three/addons/lines/Line2.js';
 import { LineGeometry } from 'three/addons/lines/LineGeometry.js';
 import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 import { MeshBVH, acceleratedRaycast } from 'three-mesh-bvh';
-import { type Atlas, layerOf } from './atlas';
+import { type Atlas, catchesClicks, layerOf } from './atlas';
 import { AROUND, DAMAGED, SELECTED, structureColor } from './colors';
 import { type Route, type Surface, weld } from './routeGeometry';
 import type { Axis, MeshAppearance, Slice } from './viewState';
@@ -242,6 +242,9 @@ export class Viewer {
       const color = structureColor(this.atlas.meshes[mesh.name].id, layerOf(this.atlas, mesh.name));
       this.baseColors.set(mesh.name, color);
       mesh.material = this.createMaterial(color);
+      // Twins of equal shape can share one index in the file. The click search reorders
+      // it, so each mesh needs its own copy or the first twin can no longer be clicked.
+      mesh.geometry.setIndex(mesh.geometry.index!.clone());
       mesh.geometry.boundsTree = new MeshBVH(mesh.geometry);
       mesh.raycast = acceleratedRaycast;
       this.meshes.set(mesh.name, mesh);
@@ -557,6 +560,7 @@ export class Viewer {
     const ghosts: Mesh[] = [];
     for (const [name, mesh] of this.meshes) {
       const look = this.looks.get(name)?.look;
+      if (!catchesClicks(this.atlas, name)) continue;
       if (look === 'solid') solid.push(mesh);
       else if (look === 'ghost') ghosts.push(mesh);
     }

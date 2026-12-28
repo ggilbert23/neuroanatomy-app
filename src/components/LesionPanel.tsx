@@ -107,6 +107,7 @@ function Show({ atlas, shown, onSide, onDetails, onTrace }: Props & { shown: Sho
             </li>
           ))}
         </ul>
+        {lesion.note && <p className="model-note">{lesion.note}</p>}
         {whole.length > 0 && (
           <p className="model-note">
             The model does not split the {whole.join(' or ')} into left and right, so all of it is red.
