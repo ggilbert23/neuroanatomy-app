@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { type ReactNode, useState } from 'react';
 import type { AnkiFile } from '../anki';
 import { type Atlas, ancestors, hasTwoSides, highlightMeshes, modelEntry, relatedMeshes } from '../atlas';
 import { lectureName } from '../lectures';
@@ -21,10 +21,25 @@ const NOT_WRITTEN = <p className="pending">Not written yet.</p>;
 export function DetailPanel(props: Props) {
   const { atlas, selection } = props;
   const structure = selection && atlas.byId.get(selection.id);
+  const [cardsTarget, setCardsTarget] = useState<string | null>(null);
   return (
     <aside className="detail" aria-label="Structure details">
       {structure ? (
-        <Details key={structure.id} {...props} selection={selection} structure={structure} />
+        <Details
+          key={structure.id}
+          {...props}
+          onPick={(id) => {
+            setCardsTarget(null);
+            props.onPick(id);
+          }}
+          selection={selection}
+          structure={structure}
+          cardsTarget={cardsTarget}
+          onWiderCards={(id) => {
+            setCardsTarget(id);
+            props.onPick(id);
+          }}
+        />
       ) : (
         <div className="empty">
           <h2>Click any structure</h2>
@@ -49,7 +64,14 @@ function Details({
   onSide,
   onToggleRelated,
   onClose,
-}: Props & { selection: Selection; structure: Structure }) {
+  cardsTarget,
+  onWiderCards,
+}: Props & {
+  selection: Selection;
+  structure: Structure;
+  cardsTarget: string | null;
+  onWiderCards(id: string): void;
+}) {
   const { id } = structure;
   const clinical = atlas.clinical[id];
   const tract = atlas.tracts.get(id);
@@ -170,7 +192,15 @@ function Details({
         )}
       </Section>
 
-      {anki && <AnkiCards anki={anki} structureId={id} />}
+      {anki && (
+        <AnkiCards
+          anki={anki}
+          structureId={id}
+          ancestors={trail}
+          focus={cardsTarget === id}
+          onWider={onWiderCards}
+        />
+      )}
 
       {clinical?.blood_supply && (
         <Section title="Blood supply">

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import type { Structure } from './types';
 
 export interface AnkiCard {
   /** Question, with [...] for each blank. */
@@ -24,6 +25,20 @@ export function cardsFor(anki: AnkiFile, structureId: string): { active: AnkiCar
     active: cards.filter((card) => card.s !== 's'),
     suspended: cards.filter((card) => card.s === 's'),
   };
+}
+
+/**
+ * The nearest structure above this one that has more cards. Each list already
+ * includes the cards of everything beneath it. `ancestors` runs from the top down.
+ */
+export function widerCards(
+  anki: AnkiFile,
+  structureId: string,
+  ancestors: Structure[],
+): { structure: Structure; count: number } | null {
+  const countOf = (id: string) => anki.structures[id]?.length ?? 0;
+  const structure = ancestors.findLast((s) => countOf(s.id) > countOf(structureId));
+  return structure ? { structure, count: countOf(structure.id) } : null;
 }
 
 /**

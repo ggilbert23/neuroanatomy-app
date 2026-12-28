@@ -1,19 +1,43 @@
-import { useState } from 'react';
-import { type AnkiCard, type AnkiFile, cardsFor } from '../anki';
+import { useEffect, useRef, useState } from 'react';
+import { type AnkiCard, type AnkiFile, cardsFor, widerCards } from '../anki';
+import type { Structure } from '../types';
 
 const PAGE = 30;
 
-export function AnkiCards({ anki, structureId }: { anki: AnkiFile; structureId: string }) {
+interface Props {
+  anki: AnkiFile;
+  structureId: string;
+  ancestors: Structure[];
+  /** Scrolls here on arrival, after following a link to a wider structure's cards. */
+  focus: boolean;
+  onWider(id: string): void;
+}
+
+export function AnkiCards({ anki, structureId, ancestors, focus, onWider }: Props) {
+  const section = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (focus) section.current?.scrollIntoView();
+  }, [focus]);
+  const wider = widerCards(anki, structureId, ancestors);
   const { active, suspended } = cardsFor(anki, structureId);
+  const link = wider && (
+    <button className="link wider" onClick={() => onWider(wider.structure.id)}>
+      All {wider.structure.name} cards ({wider.count})
+    </button>
+  );
   return (
-    <section>
+    <section ref={section}>
       <h3>AnKing cards</h3>
       {active.length + suspended.length === 0 ? (
-        <p className="pending">No cards in your deck matched this structure.</p>
+        <>
+          <p className="pending">No cards in your deck matched this structure by itself.</p>
+          {link}
+        </>
       ) : (
         <>
           <CardList title="Unsuspended" cards={active} />
           <CardList title="Suspended" cards={suspended} />
+          {link}
           <p className="cards-date">From your deck export of {anki.meta.exported}.</p>
         </>
       )}

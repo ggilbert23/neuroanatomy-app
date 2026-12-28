@@ -1,7 +1,7 @@
 import { execSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { type AnkiFile, cardsFor } from '../src/anki';
+import { type AnkiFile, cardsFor, widerCards } from '../src/anki';
 import type { StructureFile } from '../src/types';
 
 const card = (s: 'u' | 's' | 'b') => ({ q: 'q', a: 'a', x: '', s });
@@ -17,6 +17,26 @@ describe('flashcards', () => {
     expect(active.map((c) => c.s)).toEqual(['u', 'b']);
     expect(suspended.map((c) => c.s)).toEqual(['s']);
     expect(cardsFor(sample, 'insula')).toEqual({ active: [], suspended: [] });
+  });
+
+  it('point to the nearest wider structure that has more cards', () => {
+    const list = JSON.parse(readFileSync('public/data/structures.json', 'utf8')) as StructureFile;
+    const above = ['brain', 'cerebrum', 'basal_ganglia'].map((id) =>
+      list.structures.find((s) => s.id === id)!,
+    );
+    const anki = {
+      ...sample,
+      structures: { brain: ['1', '2', '3'], cerebrum: ['1', '2'], basal_ganglia: ['1'] },
+    };
+    expect(widerCards(anki, 'putamen', above)).toMatchObject({
+      structure: { id: 'basal_ganglia' },
+      count: 1,
+    });
+    expect(widerCards(anki, 'basal_ganglia', above)).toMatchObject({
+      structure: { id: 'cerebrum' },
+      count: 2,
+    });
+    expect(widerCards(anki, 'brain', [])).toBeNull();
   });
 
   it('are never tracked by git', () => {

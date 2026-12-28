@@ -669,3 +669,7 @@ button.primary {
   color: var(--soft);
   font-size: 13px;
 }
+
+button.wider {
+  margin-block: 8px;
+}
