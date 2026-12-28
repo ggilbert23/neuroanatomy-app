@@ -1,5 +1,5 @@
 {
- "version": "1.1.0",
+ "version": "1.1.1",
  "made_for_structure_list": "1.1.0",
  "coordinates": "MNI152 (ICBM 2009) space. In the files: metres, Y up. x = right, y = up, z = backward (three.js style). Left side has negative x.",
  "packs": {
@@ -13,7 +13,7 @@
    "file": "deep_brain.glb",
    "licence": "FreeSurfer Software License; CerebNet CC BY 4.0; MNI template licence",
    "credit": "NextBrain histological atlas (Casamitjana et al. 2025), FreeSurfer and CerebNet segmentation of the ICBM 152 2009c template; meshes prepared by Planum (J. Duquette)",
-   "meshes": 155
+   "meshes": 153
   },
   "nerves_vessels_brainstem": {
    "file": "nerves_vessels_brainstem.glb",
@@ -55,7 +55,7 @@
    "file": "added_shapes.glb",
    "licence": "CC BY-SA 4.0",
    "credit": "Simple shapes made for this project from cited descriptions. Fluid spaces, falx, tentorium and midline veins drawn on the ICBM 152 2009c template (Fonov et al. 2011, McConnell Brain Imaging Centre). Watershed zones from the Arterial Atlas (Liu et al. 2023, CC BY-SA 4.0). Olfactory epithelium cut from Z-Anatomy (CC BY-SA 4.0).",
-   "meshes": 88
+   "meshes": 90
   }
  },
  "structures": {
@@ -2460,8 +2460,8 @@
     "extreme_capsule__L",
     "extreme_capsule__R"
    ],
-   "quality": "approx",
-   "pack": "deep_brain"
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "corona_radiata": {
    "name": "Corona radiata",
@@ -12781,12 +12781,13 @@
   "extreme_capsule__L": {
    "id": "extreme_capsule",
    "side": "left",
-   "pack": "deep_brain",
-   "source": "planum_nextbrain",
-   "quality": "approx",
-   "note": "White matter just outside the claustrum label, under the insula.",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Thin sheet drawn along the outer face of the claustrum, between it and the insula. The atlas labels white matter over only about half of it, so its thickness is not measured.",
    "sources": [
-    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain",
+    "https://en.wikipedia.org/wiki/Extreme_capsule"
    ]
   },
   "extra_vestibular_nuclei__L": {
@@ -12850,12 +12851,13 @@
   "extreme_capsule__R": {
    "id": "extreme_capsule",
    "side": "right",
-   "pack": "deep_brain",
-   "source": "planum_nextbrain",
-   "quality": "approx",
-   "note": "White matter just outside the claustrum label, under the insula.",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Thin sheet drawn along the outer face of the claustrum, between it and the insula. The atlas labels white matter over only about half of it, so its thickness is not measured.",
    "sources": [
-    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain",
+    "https://en.wikipedia.org/wiki/Extreme_capsule"
    ]
   },
   "extra_vestibular_nuclei__R": {
