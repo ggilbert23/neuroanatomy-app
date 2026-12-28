@@ -749,3 +749,20 @@ button.wider {
 .segmented button::first-letter {
   text-transform: uppercase;
 }
+
+.activities {
+  grid-template-columns: 1fr 1fr;
+}
+.activities :first-child {
+  grid-column: 1 / -1;
+}
+.activities button {
+  padding-inline: 6px;
+}
+.signs {
+  display: grid;
+  gap: 8px;
+}
+.shown-lesions {
+  margin-top: 14px;
+}

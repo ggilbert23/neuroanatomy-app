@@ -8,6 +8,7 @@ const files = [
   ['curriculum/structures.json', 'public/data/structures.json'],
   ['models/manifest.json', 'public/data/models.json'],
   ['content/clinical_content.json', 'public/data/clinical_content.json'],
+  ['review/safe_syndromes.json', 'src/syndromes.json'],
   // Private: gitignored, and only used by the build for the owner's artifact.
   ['anki_private/anki_cards.json', 'private/anki_cards.json'],
   ...readdirSync(join(source, 'models'))

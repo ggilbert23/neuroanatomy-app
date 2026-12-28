@@ -87,7 +87,7 @@ describe('tracing view', () => {
     const arcuate = crossing.stops.find((stop) => stop.id === 'internal_arcuate_fibers')!;
     expect(isExact(atlas, arcuate)).toBe(false);
     const looks = traceAppearance(atlas, traceLook(atlas, [arcuate], 'left'));
-    expect(looks.get('medulla')).toEqual({ look: 'ghost', selected: true });
+    expect(looks.get('medulla')).toMatchObject({ look: 'ghost', selected: true });
   });
 });
 

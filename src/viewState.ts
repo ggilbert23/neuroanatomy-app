@@ -206,18 +206,25 @@ export type MeshLook = 'solid' | 'ghost' | 'none';
 export interface MeshAppearance {
   look: MeshLook;
   selected: boolean;
+  /** Drawn in the lesion color. */
+  damaged?: boolean;
 }
 
-/** The scene while a pathway is traced: its pieces stand out and the rest is a faint outline. */
+/** The scene while a pathway is traced or a lesion is shown: its pieces stand out and the rest is a faint outline. */
 export function traceAppearance(
   atlas: Atlas,
   { solid, tint }: { solid: ReadonlySet<string>; tint: ReadonlySet<string> },
+  damaged = false,
 ): Map<string, MeshAppearance> {
   const result = new Map<string, MeshAppearance>();
   for (const name of Object.keys(atlas.meshes)) {
     const selected = solid.has(name) || tint.has(name);
     const context = DEFAULT_LAYERS[layerOf(atlas, name)] && !isOverlapping(atlas, name);
-    result.set(name, { look: solid.has(name) ? 'solid' : selected || context ? 'ghost' : 'none', selected });
+    result.set(name, {
+      look: solid.has(name) ? 'solid' : selected || context ? 'ghost' : 'none',
+      selected,
+      damaged,
+    });
   }
   return result;
 }

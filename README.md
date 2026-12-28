@@ -24,6 +24,7 @@ Next time, open Terminal, do the `cd` part of step 3, then step 4.
 - **Fade the rest** makes everything else see-through. It turns on by itself when you pick from the list.
 - **Slice** cuts the model in the axial, coronal or sagittal plane. Axial slices have shortcuts to spinal cord levels.
 - **Trace a pathway** follows each of the 49 pathways neuron by neuron, including where it crosses. The line is a schematic, and pathways that are only partly confirmed say so.
+- **Explore a lesion** shows where a classic lesion sits and which side of the body has which signs. It only uses syndromes that the accuracy review cleared, listed in `src/syndromes.json`. To place a newly cleared one, add it to `src/lesions.json`.
 - **Quiz yourself** gives you ten questions: find a named structure, or name a highlighted one. It uses structure names only.
 - **Layers** turns whole systems on or off. Arteries, veins, white matter tracts and dura start off.
 

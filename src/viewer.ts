@@ -30,7 +30,7 @@ import { LineGeometry } from 'three/addons/lines/LineGeometry.js';
 import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 import { MeshBVH, acceleratedRaycast } from 'three-mesh-bvh';
 import { type Atlas, layerOf } from './atlas';
-import { SELECTED, structureColor } from './colors';
+import { DAMAGED, SELECTED, structureColor } from './colors';
 import { type Route, type Surface, weld } from './routeGeometry';
 import type { Axis, MeshAppearance, Slice } from './viewState';
 
@@ -274,7 +274,11 @@ export class Viewer {
 
   private applyLooks() {
     for (const [name, mesh] of this.meshes) {
-      const { look, selected } = this.looks.get(name) ?? { look: 'none', selected: false };
+      const { look, selected, damaged }: MeshAppearance = this.looks.get(name) ?? {
+        look: 'none',
+        selected: false,
+      };
+      const highlight = damaged ? DAMAGED : SELECTED;
       const { material } = mesh;
       const ghost = look === 'ghost';
       mesh.visible = look !== 'none';
@@ -285,8 +289,8 @@ export class Viewer {
         material.needsUpdate = true;
       }
       material.opacity = ghost ? (selected ? 0.35 : GHOST_OPACITY) : 1;
-      material.color.copy(selected ? SELECTED : this.baseColors.get(name)!);
-      material.emissive.copy(SELECTED).multiplyScalar(selected ? 0.16 : 0);
+      material.color.copy(selected ? highlight : this.baseColors.get(name)!);
+      material.emissive.copy(highlight).multiplyScalar(selected ? 0.16 : 0);
       // Where two atlases overlap, the selected piece wins.
       material.polygonOffset = selected;
       material.polygonOffsetFactor = -2;

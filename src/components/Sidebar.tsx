@@ -9,8 +9,10 @@ interface Props {
   /** Hides the names while a quiz is running. */
   quizzing: boolean;
   onQuiz(): void;
-  tracing: boolean;
+  /** True while a pathway or a lesion is shown. */
+  guided: boolean;
   onTrace(): void;
+  onLesion(): void;
   layers: Record<LayerId, boolean>;
   selectedId: string | null;
   onPick(id: string): void;
@@ -25,10 +27,10 @@ const STATUS_NOTE: Partial<Record<ModelStatus, string>> = {
 };
 
 export function Sidebar(props: Props) {
-  const { atlas, open, quizzing, tracing, layers, selectedId } = props;
-  const { onPick, onQuiz, onTrace, onToggleLayer, onClose, onCredits } = props;
+  const { atlas, open, quizzing, guided, layers, selectedId } = props;
+  const { onPick, onQuiz, onTrace, onLesion, onToggleLayer, onClose, onCredits } = props;
   const [chosenTab, setTab] = useState<'structures' | 'layers'>('structures');
-  const tab = quizzing ? 'layers' : tracing ? 'structures' : chosenTab;
+  const tab = quizzing ? 'layers' : guided ? 'structures' : chosenTab;
   const [query, setQuery] = useState('');
   const [coreOnly, setCoreOnly] = useState(false);
   const [lecture, setLecture] = useState('');
@@ -73,13 +75,16 @@ export function Sidebar(props: Props) {
         </button>
       </header>
 
-      {!quizzing && !tracing && (
+      {!quizzing && !guided && (
         <div className="activities">
           <button className="primary" onClick={onQuiz}>
             Quiz yourself
           </button>
           <button className="primary" onClick={onTrace}>
             Trace a pathway
+          </button>
+          <button className="primary" onClick={onLesion}>
+            Explore a lesion
           </button>
         </div>
       )}
@@ -88,7 +93,7 @@ export function Sidebar(props: Props) {
         <button disabled={quizzing} aria-pressed={tab === 'structures'} onClick={() => setTab('structures')}>
           Structures
         </button>
-        <button disabled={tracing} aria-pressed={tab === 'layers'} onClick={() => setTab('layers')}>
+        <button disabled={guided} aria-pressed={tab === 'layers'} onClick={() => setTab('layers')}>
           Layers
         </button>
       </div>

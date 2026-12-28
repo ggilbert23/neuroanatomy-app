@@ -6,14 +6,14 @@ interface Props {
   hasPicked: boolean;
   allFaded: boolean;
   quizzing: boolean;
-  /** A traced pathway sets what is shown, so only slicing makes sense. */
-  tracing: boolean;
+  /** A traced pathway or a lesion sets what is shown, so only slicing makes sense. */
+  guided: boolean;
   dispatch: Dispatch<Action>;
   onZoom(): void;
   onSlice(slice: Slice | null): void;
 }
 
-export function Toolbar({ state, hasPicked, allFaded, quizzing, tracing, dispatch, onZoom, onSlice }: Props) {
+export function Toolbar({ state, hasPicked, allFaded, quizzing, guided, dispatch, onZoom, onSlice }: Props) {
   const slice = (
     <button
       aria-pressed={state.slice !== null}
@@ -22,7 +22,7 @@ export function Toolbar({ state, hasPicked, allFaded, quizzing, tracing, dispatc
       Slice
     </button>
   );
-  if (tracing) {
+  if (guided) {
     return (
       <div className="toolbar" role="toolbar" aria-label="Viewing tools">
         {slice}

@@ -2,6 +2,7 @@ import { type ReactNode, useState } from 'react';
 import type { AnkiFile } from '../anki';
 import { type Atlas, ancestors, hasTwoSides, highlightMeshes, modelEntry, relatedMeshes } from '../atlas';
 import { lectureName } from '../lectures';
+import { type Lesion, lesionsOf } from '../lesion';
 import { selectionOnSide, switchesSides, traceableIds } from '../trace';
 import type { CranialNerveDetail, Structure, TractDetail } from '../types';
 import type { Selection, SideChoice } from '../viewState';
@@ -16,6 +17,7 @@ interface Props {
   onToggleRelated(): void;
   /** null until the models have loaded. */
   onTrace: ((id: string) => void) | null;
+  onLesion: ((lesion: Lesion) => void) | null;
   onClose(): void;
 }
 
@@ -67,6 +69,7 @@ function Details({
   onSide,
   onToggleRelated,
   onTrace,
+  onLesion,
   onClose,
   cardsTarget,
   onWiderCards,
@@ -204,6 +207,20 @@ function Details({
           <p>No classic correlate listed for this structure.</p>
         ) : (
           NOT_WRITTEN
+        )}
+        {onLesion && lesionsOf(id).length > 0 && (
+          <div className="shown-lesions">
+            <p>See it as a lesion:</p>
+            <ul className="links">
+              {lesionsOf(id).map((lesion) => (
+                <li key={lesion.name}>
+                  <button className="link" onClick={() => onLesion(lesion)}>
+                    {lesion.name}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
         )}
       </Section>
 

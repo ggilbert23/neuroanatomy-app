@@ -12,6 +12,7 @@ import {
 } from './atlas';
 import { CreditsDialog } from './components/CreditsDialog';
 import { DetailPanel } from './components/DetailPanel';
+import { LesionPanel, type ShownLesion } from './components/LesionPanel';
 import { QuizPanel } from './components/QuizPanel';
 import { Sidebar } from './components/Sidebar';
 import { BRAIN_CUT, CORD_WIDTH, type Level, SliceBar } from './components/SliceBar';
@@ -29,6 +30,7 @@ import {
   quizPool,
 } from './quiz';
 import { type Route, RouteBuilder } from './routeGeometry';
+import { type Lesion, lesionLook } from './lesion';
 import { type Hemisphere, traceLook, traceSteps } from './trace';
 import type { Structure } from './types';
 import { type EdgeLabels, type ViewName, Viewer } from './viewer';
@@ -85,8 +87,12 @@ export function App({ atlas }: { atlas: Atlas }) {
   // undefined: not tracing. null: choosing a pathway.
   const [trace, setTrace] = useState<Trace | null | undefined>(undefined);
   const tracing = trace !== undefined;
-  const isTracing = useRef(false);
-  isTracing.current = tracing;
+  // undefined: no lesion mode. null: choosing a lesion.
+  const [lesion, setLesion] = useState<ShownLesion | null | undefined>(undefined);
+  /** A traced pathway or a lesion sets what the scene shows, so clicks change nothing. */
+  const guided = tracing || lesion !== undefined;
+  const isGuided = useRef(false);
+  isGuided.current = guided;
   const routes = useRef<RouteBuilder | null>(null);
   const route = useRef<Route | null>(null);
   const onQuizClick = useRef<((mesh: string | null) => void) | null>(null);
@@ -96,7 +102,7 @@ export function App({ atlas }: { atlas: Atlas }) {
     try {
       created = new Viewer(stage.current!, atlas, {
         onClick(mesh) {
-          if (isTracing.current) return;
+          if (isGuided.current) return;
           if (dissecting.current) {
             if (mesh) dispatch({ type: 'remove-mesh', mesh });
             return;
@@ -131,6 +137,11 @@ export function App({ atlas }: { atlas: Atlas }) {
   }, [atlas]);
 
   useEffect(() => {
+    if (lesion) {
+      const look = lesionLook(atlas, lesion.lesion, lesion.side);
+      viewer.current?.setAppearance(traceAppearance(atlas, look, true));
+      return;
+    }
     if (!trace) {
       viewer.current?.setAppearance(appearance(atlas, state));
       return;
@@ -139,7 +150,7 @@ export function App({ atlas }: { atlas: Atlas }) {
       trace.steps[trace.step]?.stops ??
       trace.steps.flatMap((step) => step.stops.filter((stop) => stop.mode !== 'show'));
     viewer.current?.setAppearance(traceAppearance(atlas, traceLook(atlas, stops, trace.start)));
-  }, [atlas, state, trace]);
+  }, [atlas, state, trace, lesion]);
   useEffect(() => viewer.current?.setSlice(state.slice), [state.slice]);
 
   const picked = selectedMeshes(atlas, state.selection);
@@ -226,13 +237,32 @@ export function App({ atlas }: { atlas: Atlas }) {
       }
     : null;
 
-  function chooseTrace() {
+  function clearForGuide() {
     if (state.dissecting) dispatch({ type: 'toggle-dissect' });
     dispatch({ type: 'clear' });
     dispatch({ type: 'slice', slice: null });
     viewer.current?.setRoute(null);
+    route.current = null;
     setListOpen(false);
+    setTrace(undefined);
+    setLesion(undefined);
+  }
+
+  function chooseTrace() {
+    clearForGuide();
     setTrace(null);
+  }
+
+  function chooseLesion() {
+    clearForGuide();
+    setLesion(null);
+  }
+
+  function showLesion(shown: Lesion, side: Hemisphere) {
+    clearForGuide();
+    setLesion({ lesion: shown, side });
+    const { solid, tint } = lesionLook(atlas, shown, side);
+    viewer.current?.frameMeshes([...solid, ...tint]);
   }
 
   function showRoute(next: Trace) {
@@ -279,11 +309,8 @@ export function App({ atlas }: { atlas: Atlas }) {
     frameStep(trace.step);
   }
 
-  function leaveTrace() {
-    viewer.current?.setRoute(null);
-    route.current = null;
-    dispatch({ type: 'slice', slice: null });
-    setTrace(undefined);
+  function leaveGuide() {
+    clearForGuide();
     viewer.current?.resetCamera();
   }
 
@@ -298,8 +325,8 @@ export function App({ atlas }: { atlas: Atlas }) {
     function onKey(event: KeyboardEvent) {
       if (event.metaKey || event.ctrlKey || event.altKey || creditsOpen) return;
       if ((event.target as HTMLElement).matches('input[type="search"], select')) return;
-      if (tracing) {
-        if (event.key === 'Escape') leaveTrace();
+      if (guided) {
+        if (event.key === 'Escape') leaveGuide();
         else if (event.key === 'ArrowRight' && trace) goToStep(trace.step + 1);
         else if (event.key === 'ArrowLeft' && trace) goToStep(trace.step - 1);
         return;
@@ -324,13 +351,14 @@ export function App({ atlas }: { atlas: Atlas }) {
   const hoverSide = hover && atlas.meshes[hover.mesh].side;
 
   return (
-    <div className={`app${state.selection || quizzing || tracing ? ' has-selection' : ''}`}>
+    <div className={`app${state.selection || quizzing || guided ? ' has-selection' : ''}`}>
       <Sidebar
         atlas={atlas}
         open={listOpen}
         quizzing={quizzing}
-        tracing={tracing}
+        guided={guided}
         onTrace={chooseTrace}
+        onLesion={chooseLesion}
         onQuiz={() => {
           dispatch({ type: 'clear' });
           setListOpen(false);
@@ -339,7 +367,7 @@ export function App({ atlas }: { atlas: Atlas }) {
         layers={state.layers}
         selectedId={state.selection?.id ?? null}
         onPick={(id) => {
-          if (tracing) leaveTrace();
+          if (guided) leaveGuide();
           pick(id);
         }}
         onToggleLayer={(layer) => dispatch({ type: 'toggle-layer', layer })}
@@ -400,7 +428,7 @@ export function App({ atlas }: { atlas: Atlas }) {
         )}
 
         <div className="stage-bottom">
-          {!tracing && (state.dissecting || state.hidden.size > 0) && (
+          {!guided && (state.dissecting || state.hidden.size > 0) && (
             <div className="dissect-bar" role="status">
               <span>
                 {state.dissecting && 'Click a structure to remove it. '}
@@ -418,7 +446,7 @@ export function App({ atlas }: { atlas: Atlas }) {
             hasPicked={picked.length > 0}
             allFaded={picked.length > 0 && picked.every((mesh) => state.faded.has(mesh))}
             quizzing={quizzing}
-            tracing={tracing}
+            guided={guided}
             dispatch={dispatch}
             onZoom={() => viewer.current?.frameMeshes(picked)}
             onSlice={changeSlice}
@@ -460,10 +488,28 @@ export function App({ atlas }: { atlas: Atlas }) {
             viewer.current?.resetCamera();
           }}
           onDetails={(id) => {
-            leaveTrace();
+            leaveGuide();
             pick(id);
           }}
-          onExit={leaveTrace}
+          onExit={leaveGuide}
+        />
+      ) : lesion !== undefined ? (
+        <LesionPanel
+          atlas={atlas}
+          shown={lesion}
+          ready={loaded}
+          onOpen={(shown) => showLesion(shown, lesion?.side ?? 'left')}
+          onSide={(side) => lesion && showLesion(lesion.lesion, side)}
+          onChoose={() => {
+            chooseLesion();
+            viewer.current?.resetCamera();
+          }}
+          onDetails={(id) => {
+            leaveGuide();
+            pick(id);
+          }}
+          onTrace={openTrace}
+          onExit={leaveGuide}
         />
       ) : (
         <DetailPanel
@@ -473,6 +519,7 @@ export function App({ atlas }: { atlas: Atlas }) {
           onPick={pick}
           onSide={(side) => dispatch({ type: 'side', side })}
           onTrace={loaded ? openTrace : null}
+          onLesion={loaded ? (shown) => showLesion(shown, 'left') : null}
           onToggleRelated={() => dispatch({ type: 'toggle-related' })}
           onClose={() => dispatch({ type: 'clear' })}
         />
