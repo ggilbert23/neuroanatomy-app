@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "date": "2026-12-28",
   "structures_version": "1.1.2",
   "audience": "USMLE Step 1 and first-semester neuroanatomy",
@@ -5596,7 +5596,8 @@
     "uaut"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
+    "Blood supply: written from general knowledge, not confirmed in an opened source.",
+    "Loss of thirst (adipsia): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "mammillothalamic_tract": {
@@ -8510,7 +8511,9 @@
    "sources": [
     "latv"
    ],
-   "unverified": []
+   "unverified": [
+    "Choroid plexus papilloma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+   ]
   },
   "lateral_ventricle_occipital_horn": {
    "function": "Back part, in the occipital lobe. Size varies between people.",
@@ -8879,7 +8882,8 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Subfalcine herniation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
+    "Subfalcine herniation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
+    "Falx meningioma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "tentorium_cerebelli": {

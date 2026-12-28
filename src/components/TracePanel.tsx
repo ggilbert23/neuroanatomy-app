@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { type Atlas, modelEntry } from '../atlas';
 import { type Hemisphere, type Stop, type TraceStep, isExact, stopSides, traceableIds } from '../trace';
 import type { TractDetail } from '../types';
+import { Disclaimer } from './Disclaimer';
 
 export interface Trace {
   tract: TractDetail;
@@ -161,9 +162,7 @@ function Walk({ atlas, trace, onStep, onStart, onDetails }: Props & { trace: Tra
       <p className="model-note">
         The line is a schematic. It joins the structures in order. It is not a map of real nerve fibers.
       </p>
-      <p className="disclaimer">
-        For learning only, not for clinical use. This content has not been independently reviewed yet.
-      </p>
+      <Disclaimer />
     </>
   );
 }

@@ -7,6 +7,7 @@ import { selectionOnSide, switchesSides, traceableIds } from '../trace';
 import type { CranialNerveDetail, Structure, TractDetail } from '../types';
 import type { Selection, SideChoice } from '../viewState';
 import { AnkiCards } from './AnkiCards';
+import { Disclaimer } from './Disclaimer';
 
 interface Props {
   atlas: Atlas;
@@ -283,9 +284,7 @@ function Details({
           </ol>
         </Section>
       )}
-      <p className="disclaimer">
-        For learning only, not for clinical use. This content has not been independently reviewed yet.
-      </p>
+      <Disclaimer />
     </article>
   );
 }

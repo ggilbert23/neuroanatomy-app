@@ -2,7 +2,7 @@
 
 A clickable 3D brain, brainstem and spinal cord. Click or search for a structure to see its name, function and clinical correlates.
 
-For learning only, not for clinical use. The anatomy and text have not been independently reviewed yet.
+For learning only, not for clinical use. Checked by AI against published sources, not by a clinician. Items marked "Not confirmed" still need checking.
 
 ## Run it on a Mac
 

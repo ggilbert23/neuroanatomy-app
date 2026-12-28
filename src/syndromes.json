@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-12-28",
-  "text_version": "1.2.2",
+  "text_version": "2.0.1",
   "note": "signs_safe means the signs and sides were confirmed against the listed source. Any syndrome not listed has not been confirmed: do not use it in lesion mode yet. lesion_side_or_both holds same-side signs, or signs marked \"both sides\". Crossing pathways must switch side at the decussation before lesion mode is built on them. The 14 syndromes cleared on the second pass need model files 1.1.0 or later in the app.",
   "syndromes": [
     {
