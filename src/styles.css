@@ -640,3 +640,32 @@ button.primary {
   border-radius: 8px;
   font-weight: 600;
 }
+
+.no-cards {
+  padding: 9px 0;
+  color: var(--soft);
+}
+.cards {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.card {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  padding: 12px;
+  overflow-wrap: anywhere;
+  text-align: start;
+  white-space: pre-line;
+}
+.card .extra {
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.card small,
+.cards-date {
+  color: var(--soft);
+  font-size: 13px;
+}

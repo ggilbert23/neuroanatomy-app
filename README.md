@@ -31,6 +31,7 @@ Next time, open Terminal, do the `cd` part of step 3, then step 4.
 ## For whoever works on the code
 
 - `public/data/` and `public/models/` hold the structure list, model index, clinical text and GLB files. They are copies: change the originals in the project files, then run `npm run sync` (for example, when new clinical text is ready).
+- `npm run build:artifact` also adds the owner's flashcards if `private/anki_cards.json` exists. That folder is gitignored. Never commit it, and never share an artifact that contains it.
 - To add course material, follow [docs/LECTURE_UPDATES.md](docs/LECTURE_UPDATES.md). It needs no code changes.
 - `src/atlas.ts` joins the data files. `src/viewState.ts` decides what every mesh looks like. `src/viewer.ts` draws it. `src/quiz.ts` picks and scores quiz questions.
 - `npm test` checks the data and the viewing tools. `npm run build` runs those checks, then writes the app to `dist/`.

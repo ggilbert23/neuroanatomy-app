@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { Vector3 } from 'three';
+import { useAnki } from './anki';
 import {
   type Atlas,
   LAYERS,
@@ -59,6 +60,7 @@ declare global {
 }
 
 export function App({ atlas }: { atlas: Atlas }) {
+  const anki = useAnki();
   const reducer = useMemo(() => createReducer(atlas), [atlas]);
   const [state, dispatch] = useReducer(reducer, initialState);
   const [progress, setProgress] = useState(0);
@@ -353,6 +355,7 @@ export function App({ atlas }: { atlas: Atlas }) {
       ) : (
         <DetailPanel
           atlas={atlas}
+          anki={anki}
           selection={state.selection}
           onPick={pick}
           onSide={(side) => dispatch({ type: 'side', side })}

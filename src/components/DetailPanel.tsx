@@ -1,11 +1,14 @@
 import type { ReactNode } from 'react';
+import type { AnkiFile } from '../anki';
 import { type Atlas, ancestors, hasTwoSides, highlightMeshes, modelEntry, relatedMeshes } from '../atlas';
 import { lectureName } from '../lectures';
 import type { CranialNerveDetail, Structure, TractDetail } from '../types';
 import type { Selection, SideChoice } from '../viewState';
+import { AnkiCards } from './AnkiCards';
 
 interface Props {
   atlas: Atlas;
+  anki: AnkiFile | null;
   selection: Selection | null;
   onPick(id: string): void;
   onSide(side: SideChoice): void;
@@ -39,6 +42,7 @@ export function DetailPanel(props: Props) {
 
 function Details({
   atlas,
+  anki,
   selection,
   structure,
   onPick,
@@ -165,6 +169,8 @@ function Details({
           NOT_WRITTEN
         )}
       </Section>
+
+      {anki && <AnkiCards anki={anki} structureId={id} />}
 
       {clinical?.blood_supply && (
         <Section title="Blood supply">

@@ -12,3 +12,12 @@ dist-artifact
 *.docx
 *.mp3
 *.mp4
+
+# The owner's flashcards. Never commit or publish these.
+private/
+anki_cards.json
+*.apkg
+*.colpkg
+*.anki2
+*.anki21
+*.anki21b
