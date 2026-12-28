@@ -1,0 +1,559 @@
+{
+ "meta": {
+  "version": "0.1.0",
+  "date": "2026-12-28",
+  "structures_version": "1.1.0",
+  "audience": "USMLE Step 1 and first-semester neuroanatomy",
+  "note": "Study aid, not medical advice. \"unverified\" lists every point not confirmed in a source that was opened."
+ },
+ "sources": {
+  "bs": {
+   "title": "StatPearls: Neuroanatomy, Brainstem",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544297/",
+   "opened": true
+  },
+  "cn": {
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470353/",
+   "opened": true
+  },
+  "bstroke": {
+   "title": "StatPearls: Brainstem Stroke",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560896/",
+   "opened": true
+  },
+  "pons": {
+   "title": "StatPearls: Neuroanatomy, Pons",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560589/",
+   "opened": true
+  },
+  "mid": {
+   "title": "StatPearls: Neuroanatomy, Mesencephalon Midbrain",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551509",
+   "opened": true
+  },
+  "hemi": {
+   "title": "StatPearls: Neuroanatomy, Cerebral Hemisphere",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549789/",
+   "opened": true
+  },
+  "front": {
+   "title": "StatPearls: Neuroanatomy, Frontal Cortex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554483/",
+   "opened": true
+  },
+  "aph": {
+   "title": "StatPearls: Aphasia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559315/",
+   "opened": true
+  },
+  "limbic": {
+   "title": "StatPearls: Neuroanatomy, Limbic System",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538491/",
+   "opened": true
+  },
+  "bg": {
+   "title": "StatPearls: Neuroanatomy, Basal Ganglia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537141/",
+   "opened": true
+  },
+  "thal": {
+   "title": "StatPearls: Neuroanatomy, Thalamus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542184/",
+   "opened": true
+  },
+  "pca": {
+   "title": "StatPearls: Posterior Cerebral Artery Stroke",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532296/",
+   "opened": true
+  },
+  "cn3p": {
+   "title": "StatPearls: Cranial Nerve III Palsy",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526112/",
+   "opened": true
+  },
+  "uhip": {
+   "title": "UTHealth Neuroscience Online: Limbic System, Hippocampus",
+   "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html",
+   "opened": true
+  },
+  "ubg": {
+   "title": "UTHealth Neuroscience Online: Basal Ganglia",
+   "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html",
+   "opened": true
+  },
+  "udis": {
+   "title": "UTHealth Neuroscience Online: Disorders of the Motor System",
+   "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter06.html",
+   "opened": true
+  },
+  "u7": {
+   "title": "UTHealth Neuroanatomy Online: Lab 9, Facial Nerve",
+   "url": "https://nba.uth.tmc.edu/neuroanatomy/L9/Lab09p20_index.html",
+   "opened": true
+  },
+  "usom": {
+   "title": "UTHealth Neuroscience Online: Somatosensory Processes",
+   "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter05.html",
+   "opened": true
+  },
+  "umot": {
+   "title": "UTHealth Neuroscience Online: Motor Cortex",
+   "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter03.html",
+   "opened": true
+  },
+  "thstr": {
+   "title": "PMC8436465: Isolated thalamic stroke",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8436465/",
+   "opened": true
+  },
+  "wacha": {
+   "title": "Wikipedia: Anterior choroidal artery",
+   "url": "https://en.wikipedia.org/wiki/Anterior_choroidal_artery",
+   "opened": true
+  },
+  "wmca": {
+   "title": "Wikipedia: Middle cerebral artery syndrome",
+   "url": "https://en.wikipedia.org/wiki/Middle_cerebral_artery_syndrome",
+   "opened": true
+  },
+  "wheub": {
+   "title": "Wikipedia: Recurrent artery of Heubner",
+   "url": "https://en.wikipedia.org/wiki/Recurrent_artery_of_Heubner",
+   "opened": true
+  },
+  "wbs": {
+   "title": "Wikipedia: Brown-Sequard syndrome",
+   "url": "https://en.wikipedia.org/wiki/Brown-S%C3%A9quard_syndrome",
+   "opened": true
+  },
+  "wherni": {
+   "title": "Wikipedia: Brain herniation",
+   "url": "https://en.wikipedia.org/wiki/Brain_herniation",
+   "opened": true
+  },
+  "temp": {
+   "title": "StatPearls: Neuroanatomy, Temporal Lobe",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519512/",
+   "opened": false
+  },
+  "sn": {
+   "title": "StatPearls: Neuroanatomy, Substantia Nigra",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536995/",
+   "opened": false
+  },
+  "bell": {
+   "title": "StatPearls: Bell Palsy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482290/",
+   "opened": false
+  },
+  "fpar": {
+   "title": "Wikipedia: Facial nerve paralysis",
+   "url": "https://en.wikipedia.org/wiki/Facial_nerve_paralysis",
+   "opened": false
+  },
+  "scd": {
+   "title": "Wikipedia: Subacute combined degeneration",
+   "url": "https://en.wikipedia.org/wiki/Subacute_combined_degeneration_of_spinal_cord",
+   "opened": false
+  },
+  "als": {
+   "title": "StatPearls: Amyotrophic Lateral Sclerosis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556151/",
+   "opened": false
+  },
+  "lcst": {
+   "title": "StatPearls: Neuroanatomy, Lateral Corticospinal Tract",
+   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534818/",
+   "opened": false
+  },
+  "ml": {
+   "title": "StatPearls: Neuroanatomy, Medial Lemniscus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526040/",
+   "opened": false
+  }
+ },
+ "entries": {
+  "precentral_gyrus": {
+   "function": "Holds the primary motor cortex, which starts voluntary movement of the opposite side of the body. The body is mapped along it: leg on the medial surface, arm in the middle, face at the lower lateral end.",
+   "blood_supply": "Leg area by the anterior cerebral artery; arm and face areas by the middle cerebral artery.",
+   "correlates": [
+    {
+     "title": "Middle cerebral artery stroke",
+     "signs": "Weakness of the face and arm greater than the leg, with upper motor neuron signs (spasticity, brisk reflexes, Babinski sign) after an early flaccid phase",
+     "side": "Opposite side",
+     "sources": [
+      "front",
+      "hemi",
+      "udis"
+     ]
+    },
+    {
+     "title": "Anterior cerebral artery stroke",
+     "signs": "Weakness of the leg and foot greater than the arm and face",
+     "side": "Opposite side",
+     "sources": [
+      "front",
+      "hemi"
+     ]
+    }
+   ],
+   "sources": [
+    "front",
+    "hemi",
+    "umot"
+   ],
+   "unverified": []
+  },
+  "hippocampus": {
+   "function": "Turns new experiences into long-term declarative memory (facts and events) and supports spatial memory. Signals run entorhinal cortex, dentate gyrus, CA3, CA1, then out through the subiculum and fornix.",
+   "blood_supply": "Mainly hippocampal branches of the posterior cerebral artery, with some supply from the anterior choroidal artery.",
+   "correlates": [
+    {
+     "title": "Anterograde amnesia",
+     "signs": "Cannot form new lasting memories, while older memories and skills are largely kept. Severe only when both hippocampi are damaged, as in patient H.M.",
+     "side": "Both sides needed",
+     "sources": [
+      "limbic",
+      "uhip"
+     ]
+    },
+    {
+     "title": "Hypoxic brain injury",
+     "signs": "CA1 pyramidal neurons are among the first cells to die after cardiac arrest, leaving memory loss",
+     "side": "Both sides",
+     "sources": [
+      "temp"
+     ]
+    },
+    {
+     "title": "Alzheimer disease",
+     "signs": "Early shrinkage of the hippocampus and entorhinal cortex with loss of recent memory",
+     "side": "Both sides",
+     "sources": [
+      "limbic"
+     ]
+    },
+    {
+     "title": "Temporal lobe epilepsy",
+     "signs": "Focal seizures with impaired awareness, often with a rising stomach sensation or deja vu; hippocampal sclerosis is a common cause",
+     "side": "Seizure focus is usually on one side",
+     "sources": [
+      "uhip"
+     ]
+    }
+   ],
+   "sources": [
+    "limbic",
+    "uhip",
+    "wacha"
+   ],
+   "unverified": [
+    "Hypoxic brain injury: I could not open the cited source, so this is written from general knowledge."
+   ]
+  },
+  "caudate_nucleus": {
+   "function": "Part of the striatum, the input station of the basal ganglia. Helps select movements and supports planning and other executive functions.",
+   "blood_supply": "Mainly lenticulostriate branches of the middle cerebral artery; the head also gets the recurrent artery of Heubner, and the tail the anterior choroidal artery.",
+   "correlates": [
+    {
+     "title": "Huntington disease",
+     "signs": "Chorea, personality change and dementia. Caused by a CAG repeat in the HTT gene on chromosome 4. The caudate shrinks, so the frontal horns look enlarged on imaging",
+     "side": "Both sides",
+     "sources": [
+      "bg",
+      "ubg"
+     ]
+    },
+    {
+     "title": "Caudate stroke",
+     "signs": "Loss of drive (abulia), poor planning, sometimes chorea or mild weakness",
+     "side": "Movement signs on the opposite side",
+     "sources": [
+      "bg"
+     ]
+    }
+   ],
+   "sources": [
+    "bg",
+    "wheub",
+    "wacha"
+   ],
+   "unverified": [
+    "Caudate stroke: the cited page supports the nucleus's role, not this exact list of stroke signs."
+   ]
+  },
+  "thalamus": {
+   "function": "Main relay between the rest of the nervous system and the cortex. Almost all sensation except smell passes through it, and separate nuclei serve movement, memory, emotion and arousal.",
+   "blood_supply": "Branches of the posterior communicating and posterior cerebral arteries: tuberothalamic, paramedian, thalamogeniculate and posterior choroidal.",
+   "correlates": [
+    {
+     "title": "Pure sensory lacunar stroke",
+     "signs": "Numbness of face, arm and leg without weakness, usually from a small infarct of the VPL and VPM nuclei",
+     "side": "Opposite side",
+     "sources": [
+      "pca",
+      "thstr"
+     ]
+    },
+    {
+     "title": "Thalamic pain syndrome (Dejerine-Roussy)",
+     "signs": "Sensory loss at first, then severe burning pain and pain from light touch weeks to months later",
+     "side": "Opposite side",
+     "sources": [
+      "thal"
+     ]
+    },
+    {
+     "title": "Artery of Percheron stroke",
+     "signs": "One shared vessel feeds both medial thalami, so one blockage causes sleepiness, confusion, memory loss and abnormal vertical eye movements",
+     "side": "Both sides",
+     "sources": [
+      "pca",
+      "thstr"
+     ]
+    }
+   ],
+   "sources": [
+    "thal",
+    "thstr"
+   ],
+   "unverified": []
+  },
+  "substantia_nigra": {
+   "function": "Midbrain nucleus of the basal ganglia. The pars compacta sends dopamine to the striatum to help movement start; the pars reticulata is an inhibitory output that holds back the thalamus and superior colliculus.",
+   "blood_supply": "Paramedian branches of the posterior cerebral and basilar arteries, with some supply from the anterior choroidal artery.",
+   "correlates": [
+    {
+     "title": "Parkinson disease",
+     "signs": "Resting tremor, rigidity, slow movement, shuffling gait and postural instability. Pigmented dopamine cells are lost and Lewy bodies (alpha-synuclein) appear",
+     "side": "Often starts on one side, opposite the more affected nigra",
+     "sources": [
+      "bg",
+      "mid"
+     ]
+    },
+    {
+     "title": "MPTP toxicity",
+     "signs": "A contaminant of illicit opioids destroys the pars compacta and causes sudden parkinsonism",
+     "side": "Both sides",
+     "sources": [
+      "sn"
+     ]
+    }
+   ],
+   "sources": [
+    "bg",
+    "mid",
+    "wacha"
+   ],
+   "unverified": [
+    "MPTP toxicity: I could not open the cited source, so this is written from general knowledge."
+   ]
+  },
+  "medial_lemniscus": {
+   "function": "Carries fine touch, vibration and position sense from the gracile and cuneate nuclei up to the VPL nucleus of the thalamus. Its fibers have already crossed in the caudal medulla.",
+   "blood_supply": "Medulla: anterior spinal and vertebral branches. Pons: paramedian basilar branches. Midbrain: posterior cerebral and basilar branches.",
+   "correlates": [
+    {
+     "title": "Medial medullary syndrome",
+     "signs": "Loss of vibration and position sense with weakness of arm and leg, sparing the face, plus tongue weakness",
+     "side": "Body signs opposite side; tongue deviates to the same side",
+     "sources": [
+      "bstroke",
+      "cn"
+     ]
+    },
+    {
+     "title": "Medial pontine stroke",
+     "signs": "Loss of touch and position sense with weakness",
+     "side": "Opposite side",
+     "sources": [
+      "pons"
+     ]
+    }
+   ],
+   "sources": [
+    "usom",
+    "ml",
+    "bs",
+    "pons"
+   ],
+   "unverified": [
+    "One source (StatPearls, Brainstem Stroke) appeared to list the vibration loss of medial medullary syndrome on the same side. The medial lemniscus has already crossed at that level, so opposite side is anatomically correct."
+   ]
+  },
+  "middle_cerebral_artery": {
+   "function": "Largest branch of the internal carotid artery. Supplies the lateral surface of the hemisphere, including face and arm motor and sensory areas and the language areas; its deep branches supply the basal ganglia and internal capsule.",
+   "blood_supply": null,
+   "correlates": [
+    {
+     "title": "Main trunk stroke",
+     "signs": "Weakness and sensory loss of face and arm more than leg, loss of the opposite half of vision, and eyes that look toward the lesion",
+     "side": "Opposite side; gaze turns toward the lesion",
+     "sources": [
+      "wmca",
+      "hemi"
+     ]
+    },
+    {
+     "title": "Dominant hemisphere stroke (usually left)",
+     "signs": "Broca aphasia with the superior division, Wernicke aphasia with the inferior division, global aphasia with the main trunk",
+     "side": "Weakness on the right with a left lesion",
+     "sources": [
+      "aph"
+     ]
+    },
+    {
+     "title": "Nondominant hemisphere stroke (usually right)",
+     "signs": "Neglect of the opposite side and lack of awareness of the deficit",
+     "side": "Opposite side, usually left",
+     "sources": [
+      "wmca",
+      "hemi"
+     ]
+    }
+   ],
+   "sources": [
+    "hemi",
+    "wmca"
+   ],
+   "unverified": []
+  },
+  "cn3_oculomotor": {
+   "function": "Moves the eye up, down and inward (superior, inferior and medial rectus, inferior oblique) and lifts the eyelid. Its parasympathetic fibers constrict the pupil and focus the lens. Leaves the midbrain in the interpeduncular fossa and the skull through the superior orbital fissure.",
+   "blood_supply": "Small branches of the posterior cerebral artery and nearby vessels in its first part; cavernous carotid branches further forward.",
+   "correlates": [
+    {
+     "title": "Compressive palsy",
+     "signs": "Eye turned down and out, drooping lid, and a fixed dilated pupil, because pupil fibers run on the outside of the nerve. A posterior communicating artery aneurysm is the feared cause and needs urgent vessel imaging",
+     "side": "Same side",
+     "sources": [
+      "cn3p"
+     ]
+    },
+    {
+     "title": "Ischemic palsy",
+     "signs": "Down and out eye with a drooping lid but a normal pupil, usually with diabetes or hypertension; most recover within about 3 months",
+     "side": "Same side",
+     "sources": [
+      "cn3p"
+     ]
+    },
+    {
+     "title": "Uncal herniation",
+     "signs": "Dilated unreactive pupil first, then a down and out eye, as the temporal lobe squeezes the nerve",
+     "side": "Same side as the herniation",
+     "sources": [
+      "wherni"
+     ]
+    },
+    {
+     "title": "Weber syndrome",
+     "signs": "Oculomotor palsy with weakness of the face, arm and leg",
+     "side": "Eye signs same side; weakness opposite side",
+     "sources": [
+      "bstroke",
+      "mid"
+     ]
+    }
+   ],
+   "sources": [
+    "cn",
+    "bs",
+    "cn3p"
+   ],
+   "unverified": [
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
+   ]
+  },
+  "cn7_facial": {
+   "function": "Moves the muscles of facial expression and the stapedius; carries taste from the front two-thirds of the tongue; drives tears and submandibular and sublingual saliva. Enters the internal acoustic meatus and leaves the skull at the stylomastoid foramen.",
+   "blood_supply": "Near the brainstem, the anterior inferior cerebellar artery; in the facial canal, branches of the middle meningeal and posterior auricular arteries.",
+   "correlates": [
+    {
+     "title": "Bell palsy (lower motor neuron)",
+     "signs": "Weakness of the whole half of the face including the forehead, unable to close the eye. Depending on the site there may also be loss of taste, dry eye and sounds that seem too loud",
+     "side": "Same side",
+     "sources": [
+      "u7",
+      "bell"
+     ]
+    },
+    {
+     "title": "Upper motor neuron facial weakness",
+     "signs": "Weak lower face with the forehead spared, because the upper face gets input from both hemispheres",
+     "side": "Opposite side to the brain lesion",
+     "sources": [
+      "u7"
+     ]
+    },
+    {
+     "title": "Ramsay Hunt syndrome",
+     "signs": "Facial palsy with painful blisters in the ear, from varicella-zoster virus in the geniculate ganglion",
+     "side": "Same side",
+     "sources": [
+      "fpar"
+     ]
+    }
+   ],
+   "sources": [
+    "cn",
+    "u7",
+    "bs"
+   ],
+   "unverified": [
+    "Blood supply: written from general knowledge, not confirmed in an opened source.",
+    "Ramsay Hunt syndrome: I could not open the cited source, so this is written from general knowledge."
+   ]
+  },
+  "lateral_corticospinal_tract": {
+   "function": "Main pathway for voluntary movement, above all skilled hand and finger movement. Fibers cross in the pyramidal decussation of the caudal medulla and descend in the lateral funiculus of the cord.",
+   "blood_supply": "In the cord, the anterior spinal artery with some supply from the arterial ring (vasocorona) on the cord surface.",
+   "correlates": [
+    {
+     "title": "Upper motor neuron lesion",
+     "signs": "Weakness, spasticity, brisk reflexes, clonus and a Babinski sign, with little muscle wasting",
+     "side": "Opposite side if above the medullary crossing; same side if in the cord",
+     "sources": [
+      "udis"
+     ]
+    },
+    {
+     "title": "Brown-Sequard syndrome",
+     "signs": "Spastic weakness and loss of vibration and position sense on one side, loss of pain and temperature on the other",
+     "side": "Weakness and vibration loss same side; pain and temperature loss opposite side",
+     "sources": [
+      "wbs"
+     ]
+    },
+    {
+     "title": "Amyotrophic lateral sclerosis",
+     "signs": "Upper motor neuron signs mixed with lower motor neuron signs (wasting, fasciculations), with normal sensation",
+     "side": "Often starts on one side, then spreads",
+     "sources": [
+      "als"
+     ]
+    },
+    {
+     "title": "Subacute combined degeneration",
+     "signs": "Vitamin B12 deficiency damages this tract together with the dorsal columns: spastic weakness plus loss of vibration and position sense",
+     "side": "Both sides",
+     "sources": [
+      "scd"
+     ]
+    }
+   ],
+   "sources": [
+    "lcst",
+    "udis"
+   ],
+   "unverified": [
+    "The proportion of fibers that cross is given as anything from 75 to 90 percent depending on the source.",
+    "Blood supply: written from general knowledge, not confirmed in an opened source.",
+    "Amyotrophic lateral sclerosis: I could not open the cited source, so this is written from general knowledge.",
+    "Subacute combined degeneration: I could not open the cited source, so this is written from general knowledge."
+   ]
+  }
+ }
+}

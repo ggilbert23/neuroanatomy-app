@@ -1,0 +1,59 @@
+import type { Dispatch } from 'react';
+import type { Action, Slice, ViewState } from '../viewState';
+
+interface Props {
+  state: ViewState;
+  hasPicked: boolean;
+  allFaded: boolean;
+  dispatch: Dispatch<Action>;
+  onZoom(): void;
+  onSlice(slice: Slice | null): void;
+}
+
+export function Toolbar({ state, hasPicked, allFaded, dispatch, onZoom, onSlice }: Props) {
+  return (
+    <div className="toolbar" role="toolbar" aria-label="Dissection tools">
+      <button disabled={!hasPicked} onClick={() => dispatch({ type: 'hide' })} title="Shortcut: H">
+        Hide
+      </button>
+      <button
+        disabled={!hasPicked}
+        aria-pressed={allFaded}
+        onClick={() => dispatch({ type: 'fade' })}
+        title="Make the selected structure transparent. Shortcut: T"
+      >
+        Transparent
+      </button>
+      <button
+        disabled={!hasPicked && !state.isolated}
+        aria-pressed={state.isolated !== null}
+        onClick={() => dispatch({ type: 'isolate' })}
+        title="Show only the selected structure. Shortcut: I"
+      >
+        Isolate
+      </button>
+      <button
+        disabled={!hasPicked || state.isolated !== null}
+        aria-pressed={hasPicked && state.ghostOthers}
+        onClick={() => dispatch({ type: 'toggle-ghost' })}
+        title="Make everything except the selected structure transparent"
+      >
+        Fade the rest
+      </button>
+      <button disabled={!hasPicked} onClick={onZoom}>
+        Zoom to
+      </button>
+      <span className="divider" />
+      <button
+        aria-pressed={state.slice !== null}
+        onClick={() => onSlice(state.slice ? null : { axis: 'coronal', position: 0.015, flipped: false })}
+      >
+        Slice
+      </button>
+      <button disabled={!state.past.length} onClick={() => dispatch({ type: 'undo' })} title="Shortcut: U">
+        Undo
+      </button>
+      <button onClick={() => dispatch({ type: 'show-all' })}>Start over</button>
+    </div>
+  );
+}
