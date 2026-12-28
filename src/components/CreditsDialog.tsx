@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 
 const BY_SA = { name: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' };
 const BY = { name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/' };
-const FREESURFER = { name: 'FreeSurfer Software License', url: './licenses/FreeSurfer.html' };
+const FREESURFER = { name: 'FreeSurfer Software License', url: './licenses/FreeSurfer.txt' };
 
 // Keep in step with CREDITS.md, which the 3D model work maintains.
 const CREDITS = [
