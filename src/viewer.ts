@@ -76,7 +76,13 @@ export function slicePlane({ axis, position, flipped }: Slice): Plane {
   return new Plane(normal, -position * component);
 }
 
-async function download(url: string, onBytes: (count: number) => void): Promise<ArrayBuffer> {
+async function downloadModel(url: string, onBytes: (count: number) => void): Promise<ArrayBuffer> {
+  if (!__MODELS_AS_JSON__) return (await download(url, onBytes)).arrayBuffer();
+  const { glb } = JSON.parse(await (await download(`${url}.json`, onBytes)).text()) as { glb: string };
+  return Uint8Array.from(atob(glb), (char) => char.charCodeAt(0)).buffer;
+}
+
+async function download(url: string, onBytes: (count: number) => void): Promise<Blob> {
   const response = await fetch(url);
   if (!response.ok || !response.body) throw new Error(`${url}: ${response.status}`);
   const chunks: Uint8Array<ArrayBuffer>[] = [];
@@ -87,7 +93,7 @@ async function download(url: string, onBytes: (count: number) => void): Promise<
     chunks.push(value);
     onBytes(value.length);
   }
-  return new Blob(chunks).arrayBuffer();
+  return new Blob(chunks);
 }
 
 export class Viewer {
@@ -157,7 +163,7 @@ export class Viewer {
     await Promise.all(
       Object.entries(this.atlas.models.packs).map(async ([pack, { file }]) => {
         try {
-          const data = await download(`${baseUrl}${file}`, (count) => {
+          const data = await downloadModel(`${baseUrl}${file}`, (count) => {
             received += count;
             if (!this.disposed) this.events.onProgress(Math.min(received / totalBytes, 1));
           });

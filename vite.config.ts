@@ -1,17 +1,38 @@
-import { readdirSync, statSync } from 'node:fs';
+import { readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import react from '@vitejs/plugin-react';
-import { defineConfig } from 'vite';
+import { type Plugin, defineConfig } from 'vite';
 
-const modelBytes = readdirSync('public/models').reduce(
-  (sum, name) => sum + statSync(`public/models/${name}`).size,
-  0,
-);
+const modelFiles = readdirSync('public/models');
+const modelBytes = modelFiles.reduce((sum, name) => sum + statSync(`public/models/${name}`).size, 0);
 
-export default defineConfig({
-  // Relative paths, so the built app works from any folder or web address.
-  base: './',
-  plugins: [react()],
-  // Lets the loading bar show real progress.
-  define: { __MODEL_BYTES__: modelBytes },
-  build: { chunkSizeWarningLimit: 1500 },
+/** Claude artifacts do not serve .glb files to a page, so that build ships each model as text in JSON. */
+function modelsAsJson(): Plugin {
+  return {
+    name: 'models-as-json',
+    closeBundle() {
+      for (const name of modelFiles) {
+        const glb = readFileSync(`public/models/${name}`).toString('base64');
+        writeFileSync(`dist-artifact/models/${name}.json`, JSON.stringify({ glb }));
+        rmSync(`dist-artifact/models/${name}`);
+      }
+    },
+  };
+}
+
+export default defineConfig(({ mode }) => {
+  const forArtifact = mode === 'artifact';
+  return {
+    // Relative paths, so the built app works from any folder or web address.
+    base: './',
+    plugins: [react(), forArtifact && modelsAsJson()],
+    define: {
+      // Lets the loading bar show real progress. Base64 text is a third larger.
+      __MODEL_BYTES__: forArtifact ? Math.ceil((modelBytes * 4) / 3) : modelBytes,
+      __MODELS_AS_JSON__: forArtifact,
+    },
+    build: {
+      chunkSizeWarningLimit: 1500,
+      outDir: forArtifact ? 'dist-artifact' : 'dist',
+    },
+  };
 });
