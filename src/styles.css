@@ -132,6 +132,9 @@ h1 {
   display: none;
 }
 .sidebar > footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
   padding: 12px 0;
   border-top: 1px solid var(--line);
 }

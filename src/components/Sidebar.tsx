@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { useInstallButton } from '../desktop';
 import { type Atlas, LAYERS, type LayerId, isSchematic, modelEntry, searchStructures } from '../atlas';
 import { lectureName } from '../lectures';
 import type { ModelStatus, Structure } from '../types';
@@ -29,6 +30,7 @@ const STATUS_NOTE: Partial<Record<ModelStatus, string>> = {
 export function Sidebar(props: Props) {
   const { atlas, open, quizzing, guided, layers, selectedId } = props;
   const { onPick, onQuiz, onTrace, onLesion, onToggleLayer, onClose, onCredits } = props;
+  const installButton = useInstallButton();
   const [chosenTab, setTab] = useState<'structures' | 'layers'>('structures');
   const tab = quizzing ? 'layers' : guided ? 'structures' : chosenTab;
   const [query, setQuery] = useState('');
@@ -183,6 +185,11 @@ export function Sidebar(props: Props) {
       )}
 
       <footer>
+        {installButton && (
+          <button className="link" onClick={installButton.press}>
+            {installButton.label}
+          </button>
+        )}
         <button className="link" onClick={onCredits}>
           Credits and licenses
         </button>
