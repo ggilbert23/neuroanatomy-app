@@ -28,6 +28,10 @@ interface Placement {
   within?: string[];
   /** Structure and title of the matching clinical correlate. */
   details?: string[];
+  /**
+   * "S <id>" if the damaged part belongs to the pathway that starts on the side of
+   * the lesion, "O <id>" if to the one that starts on the opposite side.
+   */
   pathways?: string[];
 }
 
@@ -56,14 +60,15 @@ export const lesions: Lesion[] = (placements as Placement[]).flatMap((placement)
   if (!syndrome) return [];
   const [prefix, both] = /^both (sides|eyes)(?=:|$)/.exec(syndrome.lesion_side_or_both) ?? [''];
   const own = syndrome.lesion_side_or_both.slice(prefix.length).replace(/^:/, '');
-  const [opposite = '', ...other] = split(syndrome.opposite_side, ';');
+  const opposite = split(syndrome.opposite_side, ';');
+  const byDominance = (sign: string) => /dominant/.test(sign);
   return [
     {
       ...placement,
       extent: both === 'eyes' ? 'Both eyes' : both ? 'Both sides' : 'Signs',
       signs: split(own, ';'),
-      oppositeSigns: opposite ? [opposite] : [],
-      otherSigns: other,
+      oppositeSigns: opposite.filter((sign) => !byDominance(sign)),
+      otherSigns: opposite.filter(byDominance),
       textEntries: syndrome.text_entries,
       sources: syndrome.sources,
     },
@@ -75,6 +80,20 @@ export const unplaced = usable.map((s) => s.name).filter((name) => !lesions.some
 
 export const lesionsOf = (structureId: string) =>
   lesions.filter((l) => l.textEntries.includes(structureId) || l.damaged.includes(structureId));
+
+export interface LesionPathway {
+  id: string;
+  start: Hemisphere;
+}
+
+/** Pathways to trace, each from the side that takes it through the damaged piece. */
+export function lesionPathways(lesion: Lesion, side: Hemisphere): LesionPathway[] {
+  return (lesion.pathways ?? []).map((entry) => {
+    const [code, id] = entry.split(' ');
+    const start = code === 'S' ? side : side === 'left' ? 'right' : 'left';
+    return { id, start };
+  });
+}
 
 export function lesionLook(atlas: Atlas, lesion: Lesion, side: Hemisphere): TraceLook {
   const stops = (ids: string[]) =>

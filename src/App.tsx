@@ -288,11 +288,11 @@ export function App({ atlas }: { atlas: Atlas }) {
     );
   }
 
-  function openTrace(id: string) {
+  function openTrace(id: string, start: Hemisphere = 'left') {
     const tract = atlas.tracts.get(id);
     if (!tract) return;
     chooseTrace();
-    showRoute({ tract, steps: traceSteps(tract), start: 'left', step: -1 });
+    showRoute({ tract, steps: traceSteps(tract), start, step: -1 });
     frameStep(-1, true);
   }
 
@@ -480,7 +480,7 @@ export function App({ atlas }: { atlas: Atlas }) {
           atlas={atlas}
           trace={trace}
           ready={loaded}
-          onOpen={openTrace}
+          onOpen={(id) => openTrace(id)}
           onStep={goToStep}
           onStart={startOn}
           onChoose={() => {
@@ -518,7 +518,7 @@ export function App({ atlas }: { atlas: Atlas }) {
           selection={state.selection}
           onPick={pick}
           onSide={(side) => dispatch({ type: 'side', side })}
-          onTrace={loaded ? openTrace : null}
+          onTrace={loaded ? (id) => openTrace(id) : null}
           onLesion={loaded ? (shown) => showLesion(shown, 'left') : null}
           onToggleRelated={() => dispatch({ type: 'toggle-related' })}
           onClose={() => dispatch({ type: 'clear' })}

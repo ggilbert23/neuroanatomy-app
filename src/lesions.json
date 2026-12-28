@@ -3,27 +3,27 @@
     "name": "Weber",
     "group": "Brainstem",
     "oneSided": true,
-    "damaged": ["cerebral_peduncle"],
+    "damaged": ["cerebral_peduncle", "cn3_oculomotor"],
     "details": ["cerebral_peduncle", "Weber syndrome"],
-    "pathways": ["lateral_corticospinal_tract"]
+    "pathways": ["S lateral_corticospinal_tract"]
   },
   {
     "name": "Benedikt",
     "group": "Brainstem",
     "oneSided": true,
-    "damaged": ["red_nucleus"],
+    "damaged": ["red_nucleus", "cn3_oculomotor"],
     "within": ["midbrain"],
     "details": ["midbrain", "Benedikt syndrome (tegmentum)"],
-    "pathways": ["dentatorubrothalamic_tract"]
+    "pathways": ["O dentatorubrothalamic_tract"]
   },
   {
     "name": "Claude",
     "group": "Brainstem",
     "oneSided": true,
-    "damaged": ["red_nucleus"],
+    "damaged": ["red_nucleus", "cn3_oculomotor"],
     "within": ["midbrain"],
     "details": ["midbrain_tegmentum", "Benedikt and Claude syndromes"],
-    "pathways": ["dentatorubrothalamic_tract"]
+    "pathways": ["O dentatorubrothalamic_tract"]
   },
   {
     "name": "Parinaud (dorsal midbrain)",
@@ -31,30 +31,31 @@
     "oneSided": false,
     "damaged": ["posterior_commissure", "superior_colliculus"],
     "details": ["posterior_commissure", "Dorsal midbrain (Parinaud) syndrome"],
-    "pathways": ["vertical_gaze_pathway", "pupillary_light_reflex"]
+    "pathways": ["S vertical_gaze_pathway", "S pupillary_light_reflex"]
   },
   {
     "name": "Millard-Gubler",
     "group": "Brainstem",
     "oneSided": true,
-    "damaged": ["pons"],
-    "pathways": ["lateral_corticospinal_tract"]
+    "damaged": ["basilar_pons", "cn6_abducens", "cn7_facial"],
+    "pathways": ["S lateral_corticospinal_tract"],
+    "within": ["pons"]
   },
   {
     "name": "Superior cerebellar artery",
     "group": "Brainstem",
     "oneSided": true,
     "damaged": ["superior_cerebellar_peduncle", "superior_cerebellar_artery"],
-    "pathways": ["lateral_spinothalamic_tract"]
+    "pathways": ["O lateral_spinothalamic_tract"]
   },
   {
     "name": "Locked-in",
     "group": "Brainstem",
     "oneSided": false,
-    "damaged": ["pons"],
-    "within": ["basilar_artery"],
+    "damaged": ["basilar_pons"],
+    "within": ["pons", "basilar_artery"],
     "details": ["basilar_artery", "Locked-in syndrome"],
-    "pathways": ["lateral_corticospinal_tract", "corticobulbar_tract"]
+    "pathways": ["S lateral_corticospinal_tract", "S corticobulbar_tract"]
   },
   {
     "name": "Top of the basilar",
@@ -67,10 +68,10 @@
     "name": "Medial medullary (Dejerine)",
     "group": "Brainstem",
     "oneSided": true,
-    "damaged": ["pyramid"],
+    "damaged": ["pyramid", "hypoglossal_nucleus", "medial_lemniscus"],
     "within": ["medulla"],
     "details": ["medulla", "Medial medullary (Dejerine) syndrome"],
-    "pathways": ["lateral_corticospinal_tract", "dcml_pathway"]
+    "pathways": ["S lateral_corticospinal_tract", "O dcml_pathway"]
   },
   {
     "name": "Internuclear ophthalmoplegia",
@@ -78,7 +79,7 @@
     "oneSided": true,
     "damaged": ["medial_longitudinal_fasciculus"],
     "details": ["medial_longitudinal_fasciculus", "Internuclear ophthalmoplegia"],
-    "pathways": ["horizontal_gaze_pathway"]
+    "pathways": ["S horizontal_gaze_pathway"]
   },
   {
     "name": "One-and-a-half",
@@ -86,7 +87,7 @@
     "oneSided": true,
     "damaged": ["abducens_nucleus", "medial_longitudinal_fasciculus"],
     "details": ["abducens_nucleus", "One-and-a-half syndrome"],
-    "pathways": ["horizontal_gaze_pathway"]
+    "pathways": ["S horizontal_gaze_pathway", "O horizontal_gaze_pathway"]
   },
   {
     "name": "Frontal eye field stroke",
@@ -94,7 +95,7 @@
     "oneSided": true,
     "damaged": ["frontal_eye_field"],
     "details": ["frontal_eye_field", "Destructive lesion (stroke)"],
-    "pathways": ["horizontal_gaze_pathway"]
+    "pathways": ["S horizontal_gaze_pathway"]
   },
   {
     "name": "Bitemporal hemianopia",
@@ -102,7 +103,7 @@
     "oneSided": false,
     "damaged": ["optic_chiasm"],
     "details": ["optic_chiasm", "Bitemporal hemianopia"],
-    "pathways": ["visual_pathway"]
+    "pathways": ["S visual_pathway"]
   },
   {
     "name": "Optic tract lesion",
@@ -110,7 +111,7 @@
     "oneSided": true,
     "damaged": ["optic_tract"],
     "details": ["optic_tract", "Tract lesion"],
-    "pathways": ["visual_pathway"]
+    "pathways": ["S visual_pathway"]
   },
   {
     "name": "Brown-Sequard",
@@ -118,7 +119,7 @@
     "oneSided": true,
     "damaged": ["spinal_cord"],
     "details": ["spinal_cord", "Brown-Sequard syndrome (half cut)"],
-    "pathways": ["lateral_corticospinal_tract", "dcml_pathway", "lateral_spinothalamic_tract"]
+    "pathways": ["O lateral_corticospinal_tract", "S dcml_pathway", "O lateral_spinothalamic_tract"]
   },
   {
     "name": "Central cord",
@@ -126,23 +127,28 @@
     "oneSided": false,
     "damaged": ["spinal_cord_cervical"],
     "details": ["spinal_cord_cervical", "Central cord syndrome"],
-    "pathways": ["lateral_corticospinal_tract"]
+    "pathways": ["S lateral_corticospinal_tract"]
   },
   {
     "name": "Anterior cord",
     "group": "Spinal cord",
     "oneSided": false,
-    "damaged": ["anterior_spinal_artery"],
+    "damaged": [
+      "anterior_spinal_artery",
+      "ventral_horn",
+      "lateral_corticospinal_tract",
+      "spinothalamic_bundle_cord"
+    ],
     "details": ["anterior_spinal_artery", "Anterior cord syndrome"],
-    "pathways": ["lateral_corticospinal_tract", "lateral_spinothalamic_tract"]
+    "pathways": ["S lateral_corticospinal_tract", "S lateral_spinothalamic_tract"]
   },
   {
     "name": "ALS",
     "group": "Spinal cord",
     "oneSided": false,
-    "damaged": ["ventral_horn"],
+    "damaged": ["ventral_horn", "lateral_corticospinal_tract"],
     "details": ["ventral_horn", "Amyotrophic lateral sclerosis"],
-    "pathways": ["lateral_corticospinal_tract"]
+    "pathways": ["S lateral_corticospinal_tract"]
   },
   {
     "name": "Conus medullaris",
@@ -164,7 +170,7 @@
     "oneSided": true,
     "damaged": ["middle_cerebral_artery"],
     "details": ["middle_cerebral_artery", "Main trunk stroke"],
-    "pathways": ["lateral_corticospinal_tract", "visual_pathway"]
+    "pathways": ["S lateral_corticospinal_tract", "S visual_pathway"]
   },
   {
     "name": "PCA stroke",
@@ -172,7 +178,7 @@
     "oneSided": true,
     "damaged": ["posterior_cerebral_artery"],
     "details": ["posterior_cerebral_artery", "Cortical branch stroke"],
-    "pathways": ["visual_pathway"]
+    "pathways": ["S visual_pathway"]
   },
   {
     "name": "Pure sensory lacunar stroke",
@@ -180,30 +186,32 @@
     "oneSided": true,
     "damaged": ["thalamus_vpl", "thalamus_vpm"],
     "details": ["thalamus_vpl", "Pure sensory stroke"],
-    "pathways": ["dcml_pathway", "lateral_spinothalamic_tract", "ventral_trigeminothalamic_tract"]
+    "pathways": ["O dcml_pathway", "O lateral_spinothalamic_tract", "O ventral_trigeminothalamic_tract"]
   },
   {
     "name": "Thalamic pain (Dejerine-Roussy)",
     "group": "Cerebral strokes",
     "oneSided": true,
-    "damaged": ["thalamus"],
+    "damaged": ["thalamus_vpl", "thalamus_vpm"],
     "details": ["thalamus", "Thalamic pain syndrome (Dejerine-Roussy)"],
-    "pathways": ["lateral_spinothalamic_tract"]
+    "pathways": ["O lateral_spinothalamic_tract"],
+    "within": ["thalamus"]
   },
   {
     "name": "Hemiballismus",
     "group": "Cerebral strokes",
     "oneSided": true,
-    "damaged": ["subthalamus"],
+    "damaged": ["subthalamic_nucleus"],
     "details": ["subthalamus", "Hemiballismus"],
-    "pathways": ["indirect_pathway"]
+    "pathways": ["S indirect_pathway"]
   },
   {
     "name": "Bell palsy (lower motor neuron)",
     "group": "Cranial nerves",
     "oneSided": true,
     "damaged": ["cn7_facial"],
-    "details": ["cn7_facial", "Bell palsy (lower motor neuron)"]
+    "details": ["cn7_facial", "Bell palsy (lower motor neuron)"],
+    "pathways": ["S corneal_reflex"]
   },
   {
     "name": "Upper motor neuron facial weakness",
@@ -211,7 +219,7 @@
     "oneSided": true,
     "damaged": ["corticobulbar_tract"],
     "details": ["cn7_facial", "Upper motor neuron facial weakness"],
-    "pathways": ["corticobulbar_tract"]
+    "pathways": ["S corticobulbar_tract"]
   },
   {
     "name": "Cavernous sinus",

@@ -1,8 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { buildAtlas } from '../src/atlas';
-import { lesionLook, lesions, undivided, unplaced } from '../src/lesion';
+import { lesionLook, lesionPathways, lesions, undivided, unplaced } from '../src/lesion';
 import reviewed from '../src/syndromes.json';
+import { traceLook, traceSteps } from '../src/trace';
 import type { ClinicalFile, ModelFile, StructureFile } from '../src/types';
 
 const read = <T>(name: string) => JSON.parse(readFileSync(`public/data/${name}.json`, 'utf8')) as T;
@@ -22,12 +23,41 @@ describe('lesions', () => {
     expect(unplaced).toEqual([]);
   });
 
+  it('traces each pathway through the damaged piece, not its healthy twin', () => {
+    for (const lesion of lesions.filter((l) => l.oneSided)) {
+      const damaged = [...lesionLook(atlas, lesion, 'left').solid].filter(
+        (mesh) => atlas.meshes[mesh].side === 'left',
+      );
+      for (const { id, start } of lesionPathways(lesion, 'left')) {
+        const stops = traceSteps(atlas.tracts.get(id)!).flatMap((step) => step.stops);
+        const hits = (from: 'left' | 'right') => {
+          const { solid, tint } = traceLook(atlas, stops, from);
+          return damaged.filter((mesh) => solid.has(mesh) || tint.has(mesh)).length;
+        };
+        if (hits('left') + hits('right') > 0) expect(hits(start), `${lesion.name}: ${id}`).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('starts the Brown-Sequard pathways on the sides that run through the cut half', () => {
+    const lesion = lesions.find((l) => l.name === 'Brown-Sequard')!;
+    expect(lesionPathways(lesion, 'left')).toEqual([
+      { id: 'lateral_corticospinal_tract', start: 'right' },
+      { id: 'dcml_pathway', start: 'left' },
+      { id: 'lateral_spinothalamic_tract', start: 'right' },
+    ]);
+  });
+
   it.each(lesions.map((lesion) => [lesion.name, lesion] as const))(
     '%s is placed and has signs',
     (_, lesion) => {
-      const ids = [...lesion.damaged, ...(lesion.within ?? []), ...(lesion.pathways ?? [])];
+      const ids = [
+        ...lesion.damaged,
+        ...(lesion.within ?? []),
+        ...lesionPathways(lesion, 'left').map((p) => p.id),
+      ];
       for (const id of ids) expect(atlas.byId.has(id), id).toBe(true);
-      for (const id of lesion.pathways ?? []) expect(atlas.tracts.has(id), id).toBe(true);
+      for (const { id } of lesionPathways(lesion, 'left')) expect(atlas.tracts.has(id), id).toBe(true);
       if (lesion.details) {
         const [id, title] = lesion.details;
         expect(atlas.clinical[id]?.correlates?.map((c) => c.title)).toContain(title);

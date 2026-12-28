@@ -30,7 +30,7 @@ import { LineGeometry } from 'three/addons/lines/LineGeometry.js';
 import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 import { MeshBVH, acceleratedRaycast } from 'three-mesh-bvh';
 import { type Atlas, layerOf } from './atlas';
-import { DAMAGED, SELECTED, structureColor } from './colors';
+import { AROUND, DAMAGED, SELECTED, structureColor } from './colors';
 import { type Route, type Surface, weld } from './routeGeometry';
 import type { Axis, MeshAppearance, Slice } from './viewState';
 
@@ -274,11 +274,11 @@ export class Viewer {
 
   private applyLooks() {
     for (const [name, mesh] of this.meshes) {
-      const { look, selected, damaged }: MeshAppearance = this.looks.get(name) ?? {
+      const { look, selected, lesion }: MeshAppearance = this.looks.get(name) ?? {
         look: 'none',
         selected: false,
       };
-      const highlight = damaged ? DAMAGED : SELECTED;
+      const highlight = lesion === 'damaged' ? DAMAGED : lesion ? AROUND : SELECTED;
       const { material } = mesh;
       const ghost = look === 'ghost';
       mesh.visible = look !== 'none';

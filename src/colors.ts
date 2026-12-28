@@ -22,6 +22,8 @@ export const SELECTED = new Color('#2fe06b');
 
 /** The damaged piece in lesion mode. Arteries and veins are off there, so red is free. */
 export const DAMAGED = new Color('#ff3b30');
+/** A larger piece shown around the damaged one, for orientation. */
+export const AROUND = new Color('#cfd8ea');
 
 function hash(text: string): number {
   let value = 2166136261;

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import type { Atlas } from '../atlas';
-import { type Lesion, lesionLook, lesions, undivided } from '../lesion';
+import { type Lesion, lesionLook, lesionPathways, lesions, undivided } from '../lesion';
 import type { Hemisphere } from '../trace';
 
 export interface ShownLesion {
@@ -17,7 +17,7 @@ interface Props {
   onSide(side: Hemisphere): void;
   onChoose(): void;
   onDetails(id: string): void;
-  onTrace(id: string): void;
+  onTrace(id: string, start: Hemisphere): void;
   onExit(): void;
 }
 
@@ -143,10 +143,11 @@ function Show({ atlas, shown, onSide, onDetails, onTrace }: Props & { shown: Sho
         <section>
           <h3>Trace a pathway involved</h3>
           <ul className="links">
-            {lesion.pathways.map((id) => (
-              <li key={id}>
-                <button className="link" onClick={() => onTrace(id)}>
+            {lesionPathways(lesion, side).map(({ id, start }) => (
+              <li key={id + start}>
+                <button className="link" onClick={() => onTrace(id, start)}>
                   {name(id)}
+                  {lesion.oneSided && `, starting on the ${start}`}
                 </button>
               </li>
             ))}
@@ -172,6 +173,7 @@ function Show({ atlas, shown, onSide, onDetails, onTrace }: Props & { shown: Sho
       </section>
       <p className="model-note">
         The red piece shows the structure involved, not the exact size or edge of a real lesion.
+        {lesion.within && ' Pale pieces around it are only for orientation.'}
       </p>
       <p className="disclaimer">For learning only, not for clinical use.</p>
     </>

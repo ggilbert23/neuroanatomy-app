@@ -206,15 +206,15 @@ export type MeshLook = 'solid' | 'ghost' | 'none';
 export interface MeshAppearance {
   look: MeshLook;
   selected: boolean;
-  /** Drawn in the lesion color. */
-  damaged?: boolean;
+  /** In lesion mode: the damaged piece itself, or a larger one shown around it. */
+  lesion?: 'damaged' | 'around';
 }
 
 /** The scene while a pathway is traced or a lesion is shown: its pieces stand out and the rest is a faint outline. */
 export function traceAppearance(
   atlas: Atlas,
   { solid, tint }: { solid: ReadonlySet<string>; tint: ReadonlySet<string> },
-  damaged = false,
+  forLesion = false,
 ): Map<string, MeshAppearance> {
   const result = new Map<string, MeshAppearance>();
   for (const name of Object.keys(atlas.meshes)) {
@@ -223,7 +223,7 @@ export function traceAppearance(
     result.set(name, {
       look: solid.has(name) ? 'solid' : selected || context ? 'ghost' : 'none',
       selected,
-      damaged,
+      ...(forLesion && selected && { lesion: solid.has(name) ? 'damaged' : 'around' }),
     });
   }
   return result;
