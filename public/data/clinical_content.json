@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "date": "2026-12-28",
   "structures_version": "1.1.0",
   "audience": "USMLE Step 1 and first-semester neuroanatomy",
@@ -439,18 +439,18 @@
   },
   "med": {
    "title": "StatPearls: Neuroanatomy, Medulla Oblongata",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551589/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/24901",
+   "opened": true
   },
   "temp": {
    "title": "StatPearls: Neuroanatomy, Temporal Lobe",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519512/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/29929",
+   "opened": true
   },
   "cing": {
    "title": "StatPearls: Neuroanatomy, Cingulate Cortex",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537077/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/19561",
+   "opened": true
   },
   "gp": {
    "title": "StatPearls: Neuroanatomy, Globus Pallidus",
@@ -474,43 +474,43 @@
   },
   "parin": {
    "title": "StatPearls: Parinaud Syndrome",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441892/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/26673",
+   "opened": true
   },
   "rimlf": {
    "title": "Wikipedia: Rostral interstitial nucleus of the MLF",
    "url": "https://en.wikipedia.org/wiki/Rostral_interstitial_nucleus_of_medial_longitudinal_fasciculus",
-   "opened": false
+   "opened": true
   },
   "inc": {
    "title": "Wikipedia: Interstitial nucleus of Cajal",
    "url": "https://en.wikipedia.org/wiki/Interstitial_nucleus_of_Cajal",
-   "opened": false
+   "opened": true
   },
   "pit": {
-   "title": "StatPearls: Physiology, Pituitary Gland",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459247/",
-   "opened": false
+   "title": "StatPearls: Physiology, Pituitary Hormones",
+   "url": "https://www.statpearls.com/point-of-care/27248",
+   "opened": true
   },
   "nhyp": {
    "title": "StatPearls: Anatomy, Neurohypophysis",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560733/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/25794",
+   "opened": true
   },
   "pineal": {
    "title": "StatPearls: Physiology, Pineal Gland",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525955/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/27230",
+   "opened": true
   },
   "ap": {
    "title": "StatPearls: Neuroanatomy, Area Postrema",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544249/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/17808",
+   "opened": true
   },
   "rf": {
    "title": "StatPearls: Neuroanatomy, Reticular Formation",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556102/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/28436",
+   "opened": true
   },
   "lc": {
    "title": "Wikipedia: Locus coeruleus",
@@ -520,12 +520,12 @@
   "raphe": {
    "title": "Wikipedia: Raphe nuclei",
    "url": "https://en.wikipedia.org/wiki/Raphe_nuclei",
-   "opened": false
+   "opened": true
   },
   "ppn": {
    "title": "Wikipedia: Pedunculopontine nucleus",
    "url": "https://en.wikipedia.org/wiki/Pedunculopontine_nucleus",
-   "opened": false
+   "opened": true
   },
   "nbm": {
    "title": "Wikipedia: Nucleus basalis",
@@ -534,8 +534,8 @@
   },
   "cbld": {
    "title": "StatPearls: Neuroanatomy, Cerebellar Dysfunction",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545251/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/882",
+   "opened": true
   },
   "vent": {
    "title": "StatPearls: Neuroanatomy, Ventricular System",
@@ -544,8 +544,13 @@
   },
   "chor": {
    "title": "StatPearls: Neuroanatomy, Choroid Plexus",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538156/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/19499",
+   "opened": true
+  },
+  "csf": {
+   "title": "StatPearls: Neuroanatomy, Cerebrospinal Fluid",
+   "url": "https://www.statpearls.com/point-of-care/820",
+   "opened": true
   },
   "men": {
    "title": "StatPearls: Neuroanatomy, Cranial Meninges",
@@ -554,18 +559,18 @@
   },
   "tent": {
    "title": "StatPearls: Neuroanatomy, Tentorium Cerebelli",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557840/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/36277",
+   "opened": true
   },
   "smen": {
    "title": "StatPearls: Anatomy, Back, Spinal Meninges",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK547755/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/32145",
+   "opened": true
   },
   "lac": {
    "title": "StatPearls: Lacunar Stroke",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK563216/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/113551",
+   "opened": true
   },
   "cow": {
    "title": "StatPearls: Neuroanatomy, Circle of Willis",
@@ -605,7 +610,7 @@
   "gpn": {
    "title": "Wikipedia: Greater petrosal nerve",
    "url": "https://en.wikipedia.org/wiki/Greater_petrosal_nerve",
-   "opened": false
+   "opened": true
   },
   "taste": {
    "title": "StatPearls: Neuroanatomy, Neural Taste Pathway",
@@ -614,8 +619,8 @@
   },
   "cn8": {
    "title": "StatPearls: Neuroanatomy, Cranial Nerve 8 (Vestibulocochlear)",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537359/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/19673",
+   "opened": true
   },
   "vs": {
    "title": "Wikipedia: Vestibular schwannoma",
@@ -645,17 +650,17 @@
   "trig": {
    "title": "Wikipedia: Trigeminal nerve",
    "url": "https://en.wikipedia.org/wiki/Trigeminal_nerve",
-   "opened": false
+   "opened": true
   },
   "corn": {
    "title": "Wikipedia: Corneal reflex",
    "url": "https://en.wikipedia.org/wiki/Corneal_reflex",
-   "opened": false
+   "opened": true
   },
   "jaw": {
    "title": "Wikipedia: Jaw jerk reflex",
    "url": "https://en.wikipedia.org/wiki/Jaw_jerk_reflex",
-   "opened": false
+   "opened": true
   },
   "cg": {
    "title": "StatPearls: Neuroanatomy, Ciliary Ganglion",
@@ -665,17 +670,17 @@
   "ppg": {
    "title": "Wikipedia: Pterygopalatine ganglion",
    "url": "https://en.wikipedia.org/wiki/Pterygopalatine_ganglion",
-   "opened": false
+   "opened": true
   },
   "og": {
    "title": "Wikipedia: Otic ganglion",
    "url": "https://en.wikipedia.org/wiki/Otic_ganglion",
-   "opened": false
+   "opened": true
   },
   "stell": {
    "title": "Wikipedia: Stellate ganglion",
    "url": "https://en.wikipedia.org/wiki/Stellate_ganglion",
-   "opened": false
+   "opened": true
   },
   "horn": {
    "title": "PMC5398733: Horner syndrome, clinical perspectives",
@@ -683,9 +688,9 @@
    "opened": true
   },
   "ret": {
-   "title": "StatPearls: Neuroanatomy, Retina",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK545310/",
-   "opened": false
+   "title": "Wikipedia: Retina",
+   "url": "https://en.wikipedia.org/wiki/Retina",
+   "opened": true
   },
   "papil": {
    "title": "Wikipedia: Papilledema",
@@ -694,8 +699,8 @@
   },
   "midear": {
    "title": "StatPearls: Middle Ear Anatomy and Physiology",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482338/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/21403",
+   "opened": true
   },
   "inear": {
    "title": "StatPearls: Inner Ear Anatomy and Cochlear Physiology",
@@ -709,8 +714,8 @@
   },
   "scord": {
    "title": "StatPearls: Neuroanatomy, Spinal Cord",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559056/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/29308",
+   "opened": true
   },
   "syr": {
    "title": "Wikipedia: Syringomyelia",
@@ -728,9 +733,9 @@
    "opened": true
   },
   "fa": {
-   "title": "StatPearls: Friedreich Ataxia",
-   "url": "https://www.ncbi.nlm.nih.gov/books/NBK563199/",
-   "opened": false
+   "title": "PMC4855486: Friedreich ataxia pathology",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4855486",
+   "opened": true
   },
   "als": {
    "title": "StatPearls: Amyotrophic Lateral Sclerosis",
@@ -740,12 +745,12 @@
   "ccs": {
    "title": "Wikipedia: Central cord syndrome",
    "url": "https://en.wikipedia.org/wiki/Central_cord_syndrome",
-   "opened": false
+   "opened": true
   },
   "phren": {
    "title": "Wikipedia: Phrenic nerve",
    "url": "https://en.wikipedia.org/wiki/Phrenic_nerve",
-   "opened": false
+   "opened": true
   },
   "cpm": {
    "title": "Wikipedia: Central pontine myelinolysis",
@@ -770,12 +775,12 @@
   "fus": {
    "title": "Wikipedia: Fusiform gyrus",
    "url": "https://en.wikipedia.org/wiki/Fusiform_gyrus",
-   "opened": false
+   "opened": true
   },
   "precu": {
    "title": "Wikipedia: Precuneus",
    "url": "https://en.wikipedia.org/wiki/Precuneus",
-   "opened": false
+   "opened": true
   },
   "plant": {
    "title": "Wikipedia: Planum temporale",
@@ -785,12 +790,12 @@
   "labbe": {
    "title": "Wikipedia: Inferior anastomotic vein",
    "url": "https://en.wikipedia.org/wiki/Inferior_anastomotic_vein",
-   "opened": false
+   "opened": true
   },
   "trol": {
    "title": "Wikipedia: Superior anastomotic vein",
    "url": "https://en.wikipedia.org/wiki/Superior_anastomotic_vein",
-   "opened": false
+   "opened": true
   },
   "cbt": {
    "title": "StatPearls: Neuroanatomy, Corticobulbar Tract",
@@ -799,8 +804,8 @@
   },
   "stt": {
    "title": "StatPearls: Neuroanatomy, Spinothalamic Tract",
-   "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507824/",
-   "opened": false
+   "url": "https://www.statpearls.com/point-of-care/29365",
+   "opened": true
   },
   "lcst": {
    "title": "StatPearls: Neuroanatomy, Lateral Corticospinal Tract",
@@ -815,17 +820,12 @@
   "bnst": {
    "title": "Wikipedia: Stria terminalis",
    "url": "https://en.wikipedia.org/wiki/Stria_terminalis",
-   "opened": false
+   "opened": true
   },
   "sept": {
    "title": "Wikipedia: Septal area",
    "url": "https://en.wikipedia.org/wiki/Septal_area",
-   "opened": false
-  },
-  "descsp": {
-   "title": "UTHealth Neuroanatomy Online: Lab 6, Descending Pathways",
-   "url": "https://nba.uth.tmc.edu/neuroanatomy/L6/L6_index.html",
-   "opened": false
+   "opened": true
   },
   "upain": {
    "title": "UTHealth Neuroscience Online: Pain Modulation",
@@ -845,16 +845,46 @@
   "cn1s": {
    "title": "StatPearls: Neuroanatomy, Cranial Nerve 1 (Olfactory)",
    "url": "https://www.statpearls.com/point-of-care/26149",
-   "opened": false
+   "opened": true
   },
   "cn2s": {
    "title": "StatPearls: Neuroanatomy, Cranial Nerve 2 (Optic)",
    "url": "https://www.statpearls.com/point-of-care/876",
-   "opened": false
+   "opened": true
   },
   "wda": {
    "title": "Wikipedia: Dopaminergic pathways",
    "url": "https://en.wikipedia.org/wiki/Dopaminergic_pathways",
+   "opened": true
+  },
+  "latv": {
+   "title": "Wikipedia: Lateral ventricles",
+   "url": "https://en.wikipedia.org/wiki/Lateral_ventricles",
+   "opened": true
+  },
+  "vfour": {
+   "title": "StatPearls: Neuroanatomy, Fourth Ventricle",
+   "url": "https://www.statpearls.com/point-of-care/21940",
+   "opened": true
+  },
+  "fov": {
+   "title": "StatPearls: Anatomy, Head and Neck, Eye Fovea",
+   "url": "https://www.statpearls.com/point-of-care/21941",
+   "opened": true
+  },
+  "gust": {
+   "title": "StatPearls: Neuroanatomy, Nucleus Gustatory",
+   "url": "https://www.statpearls.com/point-of-care/36422",
+   "opened": true
+  },
+  "earp": {
+   "title": "StatPearls: Physiology, Ear",
+   "url": "https://www.statpearls.com/point-of-care/20838",
+   "opened": true
+  },
+  "s3m": {
+   "title": "UTHealth Neuroscience Online: Spinal Reflexes and Descending Motor Pathways",
+   "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter02.html",
    "opened": true
   }
  },
@@ -1103,7 +1133,7 @@
     "wpca"
    ],
    "unverified": [
-    "Herpes simplex encephalitis: I could not open the cited source, so this is written from general knowledge."
+    "Herpes simplex encephalitis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "occipital_lobe": {
@@ -1519,7 +1549,7 @@
     "hemi"
    ],
    "unverified": [
-    "Early Alzheimer disease: I could not open the cited source, so this is written from general knowledge."
+    "Early Alzheimer disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "superior_temporal_gyrus": {
@@ -2042,7 +2072,7 @@
     "wpca"
    ],
    "unverified": [
-    "Head injury: I could not open the cited source, so this is written from general knowledge."
+    "Head injury: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "circular_sulcus_insula_anterior": {
@@ -2153,7 +2183,7 @@
     "fus"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "middle_occipital_sulcus": {
@@ -2229,7 +2259,7 @@
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Kallmann syndrome: I could not open the cited source, so this is written from general knowledge."
+    "Kallmann syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "pericallosal_sulcus": {
@@ -2262,7 +2292,7 @@
     "precu"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
    ]
   },
   "inferior_temporal_sulcus": {
@@ -2704,7 +2734,7 @@
     }
    ],
    "sources": [
-    "taste",
+    "gust",
     "wm",
     "hemi"
    ],
@@ -2731,7 +2761,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Uncinate seizure: I could not open the cited source, so this is written from general knowledge."
+    "Uncinate seizure: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "limbic_system": {
@@ -2788,12 +2818,12 @@
    ],
    "sources": [
     "limbic",
-    "uamy"
+    "uamy",
+    "cing"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Subfalcine herniation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Akinetic mutism: I could not open the cited source, so this is written from general knowledge."
+    "Akinetic mutism: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "subcallosal_area": {
@@ -2815,7 +2845,7 @@
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Depression: I could not open the cited source, so this is written from general knowledge."
+    "Depression: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "parahippocampal_gyrus": {
@@ -2884,7 +2914,7 @@
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Uncinate seizure: I could not open the cited source, so this is written from general knowledge."
+    "Uncinate seizure: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "entorhinal_cortex": {
@@ -2928,7 +2958,7 @@
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Olfactory aura: I could not open the cited source, so this is written from general knowledge."
+    "Olfactory aura: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "hippocampal_formation": {
@@ -2995,7 +3025,7 @@
     "wacha"
    ],
    "unverified": [
-    "Hypoxic brain injury: I could not open the cited source, so this is written from general knowledge."
+    "Hypoxic brain injury: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "dentate_gyrus": {
@@ -3181,7 +3211,7 @@
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Septo-optic dysplasia: I could not open the cited source, so this is written from general knowledge.",
+    "Septo-optic dysplasia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Midline shift: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -3204,7 +3234,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Anterior communicating aneurysm rupture: I could not open the cited source, so this is written from general knowledge."
+    "Anterior communicating aneurysm rupture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "basal_forebrain": {
@@ -3235,7 +3265,7 @@
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Anterior communicating artery syndrome: I could not open the cited source, so this is written from general knowledge."
+    "Anterior communicating artery syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "basal_nucleus_of_meynert": {
@@ -3274,7 +3304,7 @@
     "sept"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -3316,9 +3346,7 @@
     "bnst"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Anxiety disorders: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "basal_ganglia": {
@@ -3643,7 +3671,7 @@
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Multiple sclerosis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Small vessel disease: I could not open the cited source, so this is written from general knowledge."
+    "Small vessel disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "corpus_callosum": {
@@ -3806,7 +3834,8 @@
    ],
    "sources": [
     "parin",
-    "upup"
+    "upup",
+    "rimlf"
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source."
@@ -3849,9 +3878,7 @@
     "wic",
     "udis"
    ],
-   "unverified": [
-    "Ataxic hemiparesis: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "internal_capsule_anterior_limb": {
    "function": "Between the caudate head and lentiform nucleus. Carries frontopontine fibers and links between the thalamus and frontal lobe.",
@@ -4007,7 +4034,7 @@
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Hypertensive hemorrhage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "CADASIL: I could not open the cited source, so this is written from general knowledge."
+    "CADASIL: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "extreme_capsule": {
@@ -4174,8 +4201,7 @@
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Cingulotomy: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "stria_terminalis": {
@@ -4784,7 +4810,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Kallmann syndrome: I could not open the cited source, so this is written from general knowledge."
+    "Kallmann syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "hypothalamus_anterior": {
@@ -4858,7 +4884,7 @@
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Central diabetes insipidus: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "SIADH: I could not open the cited source, so this is written from general knowledge."
+    "SIADH: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "hypothalamus_paraventricular": {
@@ -4982,7 +5008,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Narcolepsy with cataplexy: I could not open the cited source, so this is written from general knowledge."
+    "Narcolepsy with cataplexy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "hypothalamus_posterior": {
@@ -5169,7 +5195,6 @@
     "nhyp"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Stalk injury or surgery: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
@@ -5200,9 +5225,8 @@
     "pit"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Pituitary apoplexy: I could not open the cited source, so this is written from general knowledge."
+    "Pituitary apoplexy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "anterior_pituitary": {
@@ -5240,9 +5264,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Prolactinoma: I could not open the cited source, so this is written from general knowledge.",
-    "Growth hormone or ACTH adenoma: I could not open the cited source, so this is written from general knowledge.",
-    "Sheehan syndrome: I could not open the cited source, so this is written from general knowledge."
+    "Sheehan syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "posterior_pituitary": {
@@ -5270,10 +5292,8 @@
     "nhyp"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Central diabetes insipidus: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "SIADH: I could not open the cited source, so this is written from general knowledge."
+    "SIADH: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "epithalamus": {
@@ -5315,10 +5335,7 @@
    "sources": [
     "pineal"
    ],
-   "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "habenula": {
    "function": "Links the forebrain with midbrain dopamine and serotonin centers. Signals disappointment and unpleasant outcomes.",
@@ -5998,7 +6015,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Ocular tilt reaction: I could not open the cited source, so this is written from general knowledge."
+    "Ocular tilt reaction: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "interpeduncular_fossa": {
@@ -6049,10 +6066,9 @@
    "blood_supply": "Paramedian posterior cerebral and basilar branches.",
    "correlates": [],
    "sources": [
-    "descsp"
+    "s3m"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -6061,10 +6077,9 @@
    "blood_supply": "Paramedian posterior cerebral and basilar branches.",
    "correlates": [],
    "sources": [
-    "descsp"
+    "s3m"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -6086,8 +6101,7 @@
     "bg"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Parkinson disease: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "pons": {
@@ -6159,9 +6173,7 @@
     "pons",
     "u7b"
    ],
-   "unverified": [
-    "Pontine lacune: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "pontine_tegmentum": {
    "function": "Back of the pons. Contains cranial nerve nuclei V to VIII, the gaze center, the medial longitudinal fasciculus and arousal nuclei.",
@@ -6209,9 +6221,7 @@
     "wpontc",
     "u7b"
    ],
-   "unverified": [
-    "Ataxic hemiparesis: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "abducens_nucleus": {
    "function": "Moves the same-side eye outward and, through the opposite medial longitudinal fasciculus, the other eye inward. So it turns both eyes to its own side.",
@@ -6816,7 +6826,7 @@
     "bs"
    ],
    "unverified": [
-    "Parkinson disease: I could not open the cited source, so this is written from general knowledge."
+    "Parkinson disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "nucleus_ambiguus": {
@@ -7122,10 +7132,8 @@
     "ap"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Nausea from drugs and toxins: I could not open the cited source, so this is written from general knowledge.",
-    "Neuromyelitis optica: I could not open the cited source, so this is written from general knowledge."
+    "Nausea from drugs and toxins: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "hypoglossal_trigone": {
@@ -7214,7 +7222,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Depression and anxiety: I could not open the cited source, so this is written from general knowledge."
+    "Depression and anxiety: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "dorsal_raphe_nucleus": {
@@ -7234,9 +7242,9 @@
     "raphe"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Depression: I could not open the cited source, so this is written from general knowledge."
+    "Depression: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "nucleus_raphe_magnus": {
@@ -7277,9 +7285,7 @@
     "rf"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "REM sleep behavior disorder: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "pontine_reticular_nuclei": {
@@ -7297,10 +7303,10 @@
    ],
    "sources": [
     "rf",
-    "descsp"
+    "s3m"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Decerebrate posture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
@@ -7424,7 +7430,7 @@
     "raphe"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -7504,7 +7510,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Cerebellar hemorrhage or swelling: I could not open the cited source, so this is written from general knowledge."
+    "Cerebellar hemorrhage or swelling: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cerebellar_hemisphere": {
@@ -7555,8 +7561,8 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Alcoholic cerebellar degeneration: I could not open the cited source, so this is written from general knowledge.",
-    "Medulloblastoma: I could not open the cited source, so this is written from general knowledge."
+    "Alcoholic cerebellar degeneration: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
+    "Medulloblastoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cerebellar_intermediate_zone": {
@@ -7618,7 +7624,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Alcoholic cerebellar degeneration: I could not open the cited source, so this is written from general knowledge."
+    "Alcoholic cerebellar degeneration: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cerebellar_posterior_lobe": {
@@ -7770,7 +7776,7 @@
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Purkinje cell loss: I could not open the cited source, so this is written from general knowledge."
+    "Purkinje cell loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "deep_cerebellar_nuclei": {
@@ -7791,7 +7797,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Hypertensive cerebellar hemorrhage: I could not open the cited source, so this is written from general knowledge."
+    "Hypertensive cerebellar hemorrhage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "dentate_nucleus": {
@@ -7930,7 +7936,7 @@
     "u7b"
    ],
    "unverified": [
-    "Fragile X tremor-ataxia syndrome: I could not open the cited source, so this is written from general knowledge."
+    "Fragile X tremor-ataxia syndrome: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "inferior_cerebellar_peduncle": {
@@ -8011,7 +8017,8 @@
    ],
    "sources": [
     "whydro",
-    "vent"
+    "latv",
+    "csf"
    ],
    "unverified": [
     "Germinal matrix hemorrhage: I could not open the cited source, so this is written from general knowledge."
@@ -8032,7 +8039,7 @@
    ],
    "sources": [
     "bg",
-    "vent"
+    "latv"
    ],
    "unverified": [
     "Huntington disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
@@ -8052,10 +8059,9 @@
     }
    ],
    "sources": [
-    "vent"
+    "latv"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Hydrocephalus: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -8073,11 +8079,10 @@
     }
    ],
    "sources": [
-    "vent"
+    "latv"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Choroid plexus papilloma: I could not open the cited source, so this is written from general knowledge."
+    "Choroid plexus papilloma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "lateral_ventricle_occipital_horn": {
@@ -8094,10 +8099,9 @@
     }
    ],
    "sources": [
-    "vent"
+    "latv"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Intraventricular blood: I could not open the cited source, so this is written from general knowledge."
    ]
   },
@@ -8124,7 +8128,7 @@
    ],
    "sources": [
     "uhip",
-    "vent"
+    "latv"
    ],
    "unverified": [
     "Alzheimer disease: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
@@ -8141,15 +8145,15 @@
      "side": "Usually both lateral ventricles widen",
      "sources": [
       "whydro",
-      "vent"
+      "csf"
      ]
     }
    ],
    "sources": [
-    "vent"
+    "csf",
+    "latv"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Colloid cyst: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -8167,7 +8171,7 @@
     }
    ],
    "sources": [
-    "vent",
+    "csf",
     "uhyp"
    ],
    "unverified": [
@@ -8219,17 +8223,16 @@
      "signs": "Missing vermis with a large cystic fourth ventricle",
      "side": "Midline",
      "sources": [
-      "vent"
+      "vfour"
      ]
     }
    ],
    "sources": [
-    "vent",
+    "vfour",
     "bs"
    ],
    "unverified": [
-    "Medulloblastoma or ependymoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Dandy-Walker malformation: I could not open the cited source, so this is written from general knowledge."
+    "Medulloblastoma or ependymoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "lateral_aperture": {
@@ -8246,7 +8249,8 @@
     }
    ],
    "sources": [
-    "vent",
+    "vfour",
+    "csf",
     "wcist"
    ],
    "unverified": [
@@ -8267,7 +8271,8 @@
     }
    ],
    "sources": [
-    "vent",
+    "vfour",
+    "csf",
     "wcist"
    ],
    "unverified": [
@@ -8330,13 +8335,11 @@
    ],
    "sources": [
     "chor",
-    "vent",
+    "csf",
     "wacha",
     "wpca"
    ],
-   "unverified": [
-    "Choroid plexus papilloma: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "arachnoid_granulations": {
    "function": "Small outpouchings of arachnoid into the dural sinuses, above all the superior sagittal sinus, where CSF returns to the blood.",
@@ -8456,7 +8459,7 @@
   },
   "tentorium_cerebelli": {
    "function": "Dural shelf between the occipital lobes and cerebellum. Divides the skull into supratentorial and infratentorial spaces.",
-   "blood_supply": "Tentorial branches of the internal carotid, and middle meningeal branches.",
+   "blood_supply": "Meningeal branches of the ascending pharyngeal, occipital and vertebral arteries, and tentorial branches of the internal carotid.",
    "correlates": [
     {
      "title": "Transtentorial herniation",
@@ -8471,9 +8474,7 @@
     "wherni",
     "tent"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "tentorial_notch": {
    "function": "Opening in the tentorium through which the midbrain passes.",
@@ -8501,7 +8502,7 @@
     "tent"
    ],
    "unverified": [
-    "Duret hemorrhages: I could not open the cited source, so this is written from general knowledge."
+    "Duret hemorrhages: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "falx_cerebelli": {
@@ -8540,9 +8541,9 @@
     "pit"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Empty sella: I could not open the cited source, so this is written from general knowledge."
+    "Empty sella: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "arachnoid_mater": {
@@ -8618,9 +8619,7 @@
     "wedh",
     "smen"
    ],
-   "unverified": [
-    "Epidural anesthesia: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "subdural_space": {
    "function": "Potential space between dura and arachnoid. Not a real gap in healthy people.",
@@ -8700,7 +8699,7 @@
      "signs": "Enlarged posterior fossa cyst in this area; an enlarged cistern alone is often harmless",
      "side": "Midline",
      "sources": [
-      "vent"
+      "vfour"
      ]
     },
     {
@@ -8716,7 +8715,7 @@
     "wcist"
    ],
    "unverified": [
-    "Dandy-Walker malformation: I could not open the cited source, so this is written from general knowledge.",
+    "Dandy-Walker malformation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Tonsillar herniation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -8859,8 +8858,7 @@
     "smen"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Surgical landmark: I could not open the cited source, so this is written from general knowledge."
+    "Surgical landmark: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "filum_terminale": {
@@ -8881,12 +8879,12 @@
     "smen"
    ],
    "unverified": [
-    "Tethered cord: I could not open the cited source, so this is written from general knowledge."
+    "Tethered cord: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "spinal_dura": {
    "function": "Single-layered sac around the cord and roots, ending at about S2. Separated from bone by the epidural space.",
-   "blood_supply": "Segmental spinal arteries.",
+   "blood_supply": "Branches of the anterior and posterior spinal and segmental arteries.",
    "correlates": [
     {
      "title": "Post-puncture headache",
@@ -8909,10 +8907,8 @@
     "smen"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Post-puncture headache: I could not open the cited source, so this is written from general knowledge.",
-    "Cord compression: I could not open the cited source, so this is written from general knowledge."
+    "Post-puncture headache: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
+    "Cord compression: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cns_arteries": {
@@ -9000,8 +8996,8 @@
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Amaurosis fugax: I could not open the cited source, so this is written from general knowledge.",
-    "Giant cell arteritis: I could not open the cited source, so this is written from general knowledge."
+    "Amaurosis fugax: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
+    "Giant cell arteritis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "central_retinal_artery": {
@@ -9021,8 +9017,8 @@
     "ret"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Central retinal artery occlusion: I could not open the cited source, so this is written from general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
+    "Central retinal artery occlusion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "middle_meningeal_artery": {
@@ -9682,7 +9678,7 @@
    ],
    "unverified": [
     "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
-    "Giant cell arteritis: I could not open the cited source, so this is written from general knowledge."
+    "Giant cell arteritis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cns_veins": {
@@ -9877,7 +9873,7 @@
     "wsinus"
    ],
    "unverified": [
-    "Petrosal sinus sampling: I could not open the cited source, so this is written from general knowledge."
+    "Petrosal sinus sampling: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "occipital_sinus": {
@@ -9996,7 +9992,6 @@
     "trol"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Cortical vein thrombosis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -10017,8 +10012,7 @@
     "labbe"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Surgical injury or thrombosis: I could not open the cited source, so this is written from general knowledge."
+    "Surgical injury or thrombosis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "internal_jugular_vein": {
@@ -10090,12 +10084,12 @@
    ],
    "sources": [
     "cn",
-    "cnrev"
+    "cnrev",
+    "cn1s"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Loss of smell (anosmia): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Olfactory groove meningioma (Foster Kennedy syndrome): I could not open the cited source, so this is written from general knowledge."
+    "Olfactory groove meningioma (Foster Kennedy syndrome): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "olfactory_bulb": {
@@ -10113,12 +10107,10 @@
    ],
    "sources": [
     "limbic",
-    "cnrev"
+    "cnrev",
+    "cn1s"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Kallmann syndrome: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "olfactory_tract": {
    "function": "Carries smell from the bulb along the underside of the frontal lobe to the primary olfactory cortex.",
@@ -10138,7 +10130,6 @@
     "cn1s"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Frontal base tumor or injury: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -10150,7 +10141,6 @@
     "cn1s"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -10162,7 +10152,7 @@
     "cn1s"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -10199,11 +10189,10 @@
    "sources": [
     "uvis",
     "cnrev",
-    "upup"
+    "upup",
+    "cn2s"
    ],
-   "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source."
-   ]
+   "unverified": []
   },
   "optic_chiasm": {
    "function": "Where fibers from the inner (nasal) half of each retina cross, so each side of the brain sees the opposite half of the world. Lies above the pituitary.",
@@ -10437,7 +10426,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Herpes zoster (shingles): I could not open the cited source, so this is written from general knowledge."
+    "Herpes zoster (shingles): the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cn5_v1_ophthalmic": {
@@ -10466,8 +10455,7 @@
     "wcav"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Loss of corneal reflex: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "cn5_v2_maxillary": {
@@ -10498,7 +10486,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Orbital floor (blowout) fracture: I could not open the cited source, so this is written from general knowledge."
+    "Orbital floor (blowout) fracture: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cn5_v3_mandibular": {
@@ -10528,7 +10516,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Dental anesthesia: I could not open the cited source, so this is written from general knowledge."
+    "Dental anesthesia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cn6_abducens": {
@@ -10712,7 +10700,7 @@
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Dry eye: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Crocodile tears: I could not open the cited source, so this is written from general knowledge."
+    "Crocodile tears: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "nerve_to_stapedius": {
@@ -11121,7 +11109,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Cluster headache: I could not open the cited source, so this is written from general knowledge."
+    "Cluster headache: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "submandibular_ganglion": {
@@ -11163,8 +11151,7 @@
     "og"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Frey syndrome: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "sympathetic_trunk": {
@@ -11226,9 +11213,8 @@
     "stell"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Stellate ganglion block: I could not open the cited source, so this is written from general knowledge."
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "sense_organs": {
@@ -11262,8 +11248,9 @@
     "upup"
    ],
    "unverified": [
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Glaucoma: I could not open the cited source, so this is written from general knowledge."
+    "Glaucoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "retina": {
@@ -11297,12 +11284,11 @@
    ],
    "sources": [
     "ret",
-    "uvis"
+    "uvis",
+    "fov"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Retinal detachment: I could not open the cited source, so this is written from general knowledge.",
-    "Diabetic retinopathy: I could not open the cited source, so this is written from general knowledge."
+    "Retinal detachment: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "fovea": {
@@ -11314,7 +11300,7 @@
      "signs": "Loss or distortion of central vision with side vision kept",
      "side": "Usually both eyes, often unequally",
      "sources": [
-      "ret"
+      "fov"
      ]
     },
     {
@@ -11322,18 +11308,17 @@
      "signs": "Fovea stands out against a pale retina in central retinal artery occlusion and Tay-Sachs disease",
      "side": "One eye for occlusion; both for Tay-Sachs",
      "sources": [
-      "ret"
+      "fov"
      ]
     }
    ],
    "sources": [
+    "fov",
     "ret"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Age-related macular degeneration: I could not open the cited source, so this is written from general knowledge.",
-    "Cherry-red spot: I could not open the cited source, so this is written from general knowledge."
+    "Age-related macular degeneration: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
+    "Cherry-red spot: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "optic_disc": {
@@ -11360,11 +11345,11 @@
    ],
    "sources": [
     "ret",
-    "papil"
+    "papil",
+    "cn2s"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Glaucoma: I could not open the cited source, so this is written from general knowledge."
+    "Glaucoma: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "olfactory_epithelium": {
@@ -11382,11 +11367,11 @@
    ],
    "sources": [
     "cnrev",
-    "limbic"
+    "limbic",
+    "cn1s"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Loss of smell: I could not open the cited source, so this is written from general knowledge."
+    "Loss of smell: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cochlea": {
@@ -11398,7 +11383,7 @@
      "signs": "High pitches go first, because the base is hit hardest",
      "side": "Usually both ears",
      "sources": [
-      "inear"
+      "earp"
      ]
     },
     {
@@ -11406,7 +11391,7 @@
      "signs": "Aminoglycosides, cisplatin and loop diuretics cause hearing loss and tinnitus",
      "side": "Both ears",
      "sources": [
-      "inear"
+      "earp"
      ]
     },
     {
@@ -11420,12 +11405,12 @@
    ],
    "sources": [
     "uaud",
-    "inear"
+    "earp"
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Noise or age-related hearing loss: I could not open the cited source, so this is written from general knowledge.",
-    "Drug damage: I could not open the cited source, so this is written from general knowledge.",
+    "Noise or age-related hearing loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
+    "Drug damage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
     "Meniere disease: I could not open the cited source, so this is written from general knowledge."
    ]
   },
@@ -11438,17 +11423,17 @@
      "signs": "Permanent sensorineural hearing loss from noise or toxic drugs",
      "side": "Affected ear",
      "sources": [
-      "inear"
+      "earp"
      ]
     }
    ],
    "sources": [
-    "inear",
+    "earp",
     "uaud"
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Hair cell loss: I could not open the cited source, so this is written from general knowledge."
+    "Hair cell loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "semicircular_canals": {
@@ -11533,9 +11518,7 @@
     "midear"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Conductive hearing loss: I could not open the cited source, so this is written from general knowledge."
+    "Conductive hearing loss: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "incus": {
@@ -11555,9 +11538,7 @@
     "midear"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Ossicle damage: I could not open the cited source, so this is written from general knowledge."
+    "Ossicle damage: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "stapes": {
@@ -11578,8 +11559,6 @@
     "otos"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Otosclerosis: I could not open the cited source, so this is written from general knowledge."
    ]
   },
@@ -11659,8 +11638,7 @@
     "wacs"
    ],
    "unverified": [
-    "Central cord syndrome: I could not open the cited source, so this is written from general knowledge.",
-    "Cervical myelopathy: I could not open the cited source, so this is written from general knowledge."
+    "Cervical myelopathy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "spinal_cord_thoracic": {
@@ -11691,7 +11669,7 @@
    ],
    "unverified": [
     "Injury: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Autonomic dysreflexia: I could not open the cited source, so this is written from general knowledge."
+    "Autonomic dysreflexia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "spinal_cord_lumbar": {
@@ -11712,6 +11690,7 @@
     "wadam"
    ],
    "unverified": [
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Poliomyelitis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
@@ -11742,7 +11721,7 @@
     "wadam"
    ],
    "unverified": [
-    "Sacral sparing: I could not open the cited source, so this is written from general knowledge."
+    "Sacral sparing: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cervical_enlargement": {
@@ -11762,7 +11741,7 @@
     "scord"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Lesion here: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
@@ -11843,9 +11822,7 @@
    "sources": [
     "wacs"
    ],
-   "unverified": [
-    "Landmark: I could not open the cited source, so this is written from general knowledge."
-   ]
+   "unverified": []
   },
   "posterior_median_sulcus": {
    "function": "Shallow groove down the back of the cord between the two gracile fasciculi.",
@@ -11855,7 +11832,9 @@
     "scord",
     "wacs"
    ],
-   "unverified": []
+   "unverified": [
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge."
+   ]
   },
   "spinal_gray_matter": {
    "function": "Butterfly-shaped core of cell bodies: dorsal horn for sensation, ventral horn for movement, lateral horn for autonomic output.",
@@ -11929,7 +11908,7 @@
     "scord"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -12001,7 +11980,7 @@
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Multiple system atrophy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Neurogenic shock: I could not open the cited source, so this is written from general knowledge."
+    "Neurogenic shock: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "ciliospinal_center": {
@@ -12094,9 +12073,8 @@
     "phren"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "High cervical injury: I could not open the cited source, so this is written from general knowledge."
+    "High cervical injury: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "spinal_accessory_nucleus": {
@@ -12184,7 +12162,7 @@
     "wacs"
    ],
    "unverified": [
-    "Multiple sclerosis: I could not open the cited source, so this is written from general knowledge."
+    "Multiple sclerosis: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "dorsal_columns": {
@@ -12348,7 +12326,7 @@
     "scord"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -12410,7 +12388,7 @@
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Shingles: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge.",
-    "Sensory neuronopathy: I could not open the cited source, so this is written from general knowledge."
+    "Sensory neuronopathy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "ventral_root": {
@@ -12461,6 +12439,7 @@
     "wces"
    ],
    "unverified": [
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
     "Disc herniation: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
@@ -12512,7 +12491,7 @@
     "scord"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -12525,7 +12504,7 @@
    ],
    "unverified": [
     "Existence and role in humans are uncertain.",
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -12556,7 +12535,7 @@
     "wacs"
    ],
    "unverified": [
-    "Cordotomy: I could not open the cited source, so this is written from general knowledge."
+    "Cordotomy: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "dcml_pathway": {
@@ -12642,7 +12621,7 @@
     "wacs"
    ],
    "unverified": [
-    "Lesion: I could not open the cited source, so this is written from general knowledge."
+    "Lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "spinoreticular_tract": {
@@ -12720,7 +12699,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Friedreich ataxia: I could not open the cited source, so this is written from general knowledge."
+    "Friedreich ataxia: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "cuneocerebellar_tract": {
@@ -12812,17 +12791,17 @@
      "signs": "Little weakness on its own, because trunk muscles get input from both sides",
      "side": null,
      "sources": [
-      "descsp"
+      "s3m"
      ]
     }
    ],
    "sources": [
     "udis",
-    "descsp",
+    "s3m",
     "wacs"
    ],
    "unverified": [
-    "Lesion: I could not open the cited source, so this is written from general knowledge."
+    "Lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "corticobulbar_tract": {
@@ -12874,7 +12853,7 @@
    ],
    "sources": [
     "mid",
-    "descsp"
+    "s3m"
    ],
    "unverified": [
     "How far down the human cord it runs is disputed.",
@@ -12887,11 +12866,10 @@
    "blood_supply": "Anterior spinal artery (cord); basilar branches (brainstem).",
    "correlates": [],
    "sources": [
-    "descsp"
+    "s3m"
    ],
    "unverified": [
     "No separate lesion syndrome is taught.",
-    "Function: I could not open the cited source, so this is written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -12945,21 +12923,21 @@
      "signs": "Loss of cortical control over reticulospinal tracts contributes to raised tone after stroke",
      "side": "Opposite side to the brain lesion",
      "sources": [
-      "descsp"
+      "s3m"
      ]
     }
    ],
    "sources": [
-    "descsp"
+    "s3m"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Spasticity: I could not open the cited source, so this is written from general knowledge."
+    "Spasticity: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "medullary_reticulospinal_tract": {
-   "function": "Lowers extensor tone. From the medullary reticular formation to both sides of the cord.",
+   "function": "Lowers extensor tone. From the medullary reticular formation, mostly down the same side with some crossed fibers.",
    "blood_supply": "Anterior spinal artery (cord).",
    "correlates": [
     {
@@ -12967,17 +12945,17 @@
      "signs": "Losing its drive from the cortex lets tone rise",
      "side": "Opposite side to the brain lesion",
      "sources": [
-      "descsp"
+      "s3m"
      ]
     }
    ],
    "sources": [
-    "descsp"
+    "s3m"
    ],
    "unverified": [
-    "Function: I could not open the cited source, so this is written from general knowledge.",
+    "Function: the cited source covers this region, but I did not find this exact statement in it. Written from general knowledge.",
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Spasticity: I could not open the cited source, so this is written from general knowledge."
+    "Spasticity: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "descending_hypothalamic_tract": {
@@ -13160,10 +13138,11 @@
     }
    ],
    "sources": [
-    "taste",
+    "gust",
     "u9"
    ],
    "unverified": [
+    "The StatPearls page describes both crossed and uncrossed fibers above the medulla. The usual Step 1 teaching, used here, is that the pathway stays on the same side.",
     "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
@@ -13207,8 +13186,7 @@
     "wpontc"
    ],
    "unverified": [
-    "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "Ataxic hemiparesis: I could not open the cited source, so this is written from general knowledge."
+    "Blood supply: written from general knowledge, not confirmed in an opened source."
    ]
   },
   "olivocerebellar_tract": {
@@ -13669,6 +13647,7 @@
    "sources": [
     "ueye",
     "parin",
+    "rimlf",
     "thstr"
    ],
    "unverified": [
@@ -13702,8 +13681,7 @@
    ],
    "unverified": [
     "Blood supply: written from general knowledge, not confirmed in an opened source.",
-    "V1 lesion: I could not open the cited source, so this is written from general knowledge.",
-    "Facial nerve lesion: I could not open the cited source, so this is written from general knowledge."
+    "Facial nerve lesion: the cited source covers this topic, but I did not find every detail given here in it. Partly general knowledge."
    ]
   },
   "jaw_jerk_reflex": {
