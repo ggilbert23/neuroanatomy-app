@@ -766,3 +766,10 @@ button.wider {
 .shown-lesions {
   margin-top: 14px;
 }
+.drawn-from {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin-top: 4px;
+  font-size: 14px;
+}

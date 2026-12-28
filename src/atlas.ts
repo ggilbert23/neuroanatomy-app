@@ -196,14 +196,27 @@ export function layerOf(atlas: Atlas, meshName: string): LayerId {
   const info = atlas.meshes[meshName];
   if (info.pack === 'cortex') return 'cortex';
   if (info.pack === 'white_matter_tracts' && info.id !== 'middle_cerebellar_peduncle') return 'tracts';
+  // Listed under the optic nerve, but it is the front of the optic radiation.
+  if (info.id === 'meyer_loop') return 'tracts';
+  // Listed with the CSF, but they sit on the outside of the brain.
+  if (info.id === 'arachnoid_granulations') return 'meninges';
   const region = atlas.byId.get(info.id)?.region ?? structureForMesh(atlas, meshName)?.region;
   return (region && LAYER_BY_REGION[region]) || 'deep';
 }
 
 export function isOverlapping(atlas: Atlas, meshName: string): boolean {
   const { id } = atlas.meshes[meshName];
-  return id.startsWith('extra_') || OVERLAPPING_IDS.has(id);
+  return id.startsWith('extra_') || OVERLAPPING_IDS.has(id) || modelEntry(atlas, id).hide_by_default === true;
 }
+
+/** Fluid spaces and membranes wrap other pieces, so they stay see-through even when picked. */
+export function isSeeThrough(atlas: Atlas, meshName: string): boolean {
+  const { id } = atlas.meshes[meshName];
+  return modelEntry(atlas, id).hide_by_default === true && !OVERLAPPING_IDS.has(id);
+}
+
+export const isSchematic = (atlas: Atlas, id: string): boolean =>
+  (modelEntry(atlas, id).meshes ?? []).some((mesh) => atlas.meshes[mesh].quality === 'schematic');
 
 export function ancestors(atlas: Atlas, id: string): Structure[] {
   const trail: Structure[] = [];

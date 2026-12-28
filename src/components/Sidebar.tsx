@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { type Atlas, LAYERS, type LayerId, modelEntry, searchStructures } from '../atlas';
+import { type Atlas, LAYERS, type LayerId, isSchematic, modelEntry, searchStructures } from '../atlas';
 import { lectureName } from '../lectures';
 import type { ModelStatus, Structure } from '../types';
 
@@ -48,7 +48,9 @@ export function Sidebar(props: Props) {
   const regions = useMemo(() => Map.groupBy(pool, (s) => s.region), [pool]);
 
   const row = (structure: Structure, found = false) => {
-    const note = STATUS_NOTE[modelEntry(atlas, structure.id).status];
+    const note =
+      STATUS_NOTE[modelEntry(atlas, structure.id).status] ??
+      (isSchematic(atlas, structure.id) ? 'Schematic' : undefined);
     return (
       <li key={structure.id}>
         <button

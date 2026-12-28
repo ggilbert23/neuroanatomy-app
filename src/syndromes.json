@@ -1,7 +1,7 @@
 {
   "reviewed": "2026-12-28",
   "text_version": "1.2.2",
-  "note": "signs_safe means the signs and sides were confirmed against the listed source. Any syndrome not listed has not been confirmed: do not use it in lesion mode yet. lesion_side_or_both holds same-side signs, or signs marked \"both sides\". Crossing pathways must switch side at the decussation before lesion mode is built on them.",
+  "note": "signs_safe means the signs and sides were confirmed against the listed source. Any syndrome not listed has not been confirmed: do not use it in lesion mode yet. lesion_side_or_both holds same-side signs, or signs marked \"both sides\". Crossing pathways must switch side at the decussation before lesion mode is built on them. The 14 syndromes cleared on the second pass need model files 1.1.0 or later in the app.",
   "syndromes": [
     {
       "name": "Weber",
@@ -50,7 +50,7 @@
         "https://litfl.com/the-brainstem-rules-of-four"
       ],
       "signs_safe": true,
-      "model_issue_to_fix_first": "PPRF is only shown as the whole pons"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Millard-Gubler",
@@ -71,7 +71,7 @@
         "https://litfl.com/the-brainstem-rules-of-four"
       ],
       "signs_safe": true,
-      "model_issue_to_fix_first": "extra_vestibular_nuclei is misplaced"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Superior cerebellar artery",
@@ -129,7 +129,7 @@
         "https://litfl.com/the-brainstem-rules-of-four"
       ],
       "signs_safe": true,
-      "model_issue_to_fix_first": "extra_vestibular_nuclei is misplaced; spinal trigeminal nucleus is only shown as the whole medulla; the sympathetic pathway has no model"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Medial medullary (Dejerine)",
@@ -151,7 +151,7 @@
       "opposite_side": "weakness, usually on this side",
       "sources": ["https://www.statpearls.com/point-of-care/30513"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "uncus is only shown as the whole parahippocampal gyrus"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Kernohan notch",
@@ -160,7 +160,7 @@
       "opposite_side": "",
       "sources": ["https://www.statpearls.com/point-of-care/30513"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "uncus is only shown as the whole parahippocampal gyrus"
+      "model_issue_to_fix_first": "the damaged piece is the cerebral peduncle on the side opposite the mass, which lesion mode cannot show yet"
     },
     {
       "name": "Brown-Sequard",
@@ -182,7 +182,7 @@
       "opposite_side": "",
       "sources": ["MSD Manual, Syrinx"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "central canal and anterior white commissure are only shown as the whole cord"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Central cord",
@@ -212,7 +212,7 @@
       "opposite_side": "",
       "sources": ["https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "fasciculus_cuneatus runs too far down the cord"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Subacute combined degeneration",
@@ -221,7 +221,7 @@
       "opposite_side": "",
       "sources": ["https://www.statpearls.com/point-of-care/29319"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "fasciculus_cuneatus runs too far down the cord"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Tabes dorsalis",
@@ -230,7 +230,7 @@
       "opposite_side": "",
       "sources": ["https://www.statpearls.com/point-of-care/29851"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "fasciculus_cuneatus runs too far down the cord"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "ALS",
@@ -283,7 +283,7 @@
       "opposite_side": "weakness, worst in the leg; incontinence, loss of drive and grasp reflex may also occur",
       "sources": ["https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "leg area (paracentral_lobule) is not in the motor cortex highlight"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "PCA stroke",
@@ -301,7 +301,7 @@
       "opposite_side": "weakness, sensory loss, and loss of this half of vision in both eyes",
       "sources": ["https://radiopaedia.org/articles/anterior-choroidal-artery-syndrome"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "internal capsule limbs highlight the whole capsule"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Pure motor lacunar stroke",
@@ -310,7 +310,7 @@
       "opposite_side": "weakness of the face, arm and leg",
       "sources": ["https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "internal capsule limbs highlight the whole capsule"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Pure sensory lacunar stroke",
@@ -382,7 +382,7 @@
         "https://en.wikipedia.org/wiki/Quadrantanopia"
       ],
       "signs_safe": true,
-      "model_issue_to_fix_first": "the optic radiation model has no Meyer loop"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Inferior quadrantanopia",
@@ -391,7 +391,7 @@
       "opposite_side": "loss of the lower quarter of vision on this side in both eyes",
       "sources": ["https://en.wikipedia.org/wiki/Quadrantanopia"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "the whole optic radiation is highlighted"
+      "model_issue_to_fix_first": null
     },
     {
       "name": "Bell palsy (lower motor neuron)",
@@ -431,9 +431,10 @@
       "opposite_side": "",
       "sources": ["https://www.statpearls.com/point-of-care/43000"],
       "signs_safe": true,
-      "model_issue_to_fix_first": "cn10_vagus differs between sides"
+      "model_issue_to_fix_first": null
     }
   ],
   "wording_version": 2,
-  "format": "In opposite_side, only the text before the first semicolon is tied to the opposite side. Later parts are signs without a side. In lesion_side_or_both, semicolons separate signs."
+  "format": "In opposite_side, only the text before the first semicolon is tied to the opposite side. Later parts are signs without a side. In lesion_side_or_both, semicolons separate signs.",
+  "needs_models": "1.1.0 or later"
 }

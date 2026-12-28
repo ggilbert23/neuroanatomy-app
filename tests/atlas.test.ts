@@ -33,6 +33,14 @@ function meshNamesInFiles(): Set<string> {
   return names;
 }
 
+describe('layers that wrap others', () => {
+  it('stay out of the scene until picked, and are see-through then', () => {
+    expect(lookOf(initialState, 'arachnoid_mater')).toBe('none');
+    const picked = run({ type: 'toggle-layer', layer: 'meninges' }, { type: 'pick', id: 'arachnoid_mater' });
+    expect(appearance(atlas, picked).get('arachnoid_mater')).toEqual({ look: 'ghost', selected: true });
+  });
+});
+
 describe('data files', () => {
   it('lists exactly the meshes that are in the model files', () => {
     expect([...meshNamesInFiles()].sort()).toEqual(Object.keys(models.meshes).sort());

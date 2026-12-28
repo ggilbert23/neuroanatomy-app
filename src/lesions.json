@@ -74,44 +74,53 @@
     "pathways": ["S lateral_corticospinal_tract", "O dcml_pathway"]
   },
   {
-    "name": "Internuclear ophthalmoplegia",
-    "group": "Vision and eye movement",
+    "name": "Foville",
+    "group": "Brainstem",
     "oneSided": true,
-    "damaged": ["medial_longitudinal_fasciculus"],
-    "details": ["medial_longitudinal_fasciculus", "Internuclear ophthalmoplegia"],
-    "pathways": ["S horizontal_gaze_pathway"]
+    "damaged": ["abducens_nucleus", "facial_motor_nucleus", "medial_lemniscus", "basilar_pons"],
+    "within": ["pons"],
+    "details": ["pontine_tegmentum", "Foville syndrome"],
+    "pathways": ["S lateral_corticospinal_tract", "O dcml_pathway", "O horizontal_gaze_pathway"]
   },
   {
-    "name": "One-and-a-half",
-    "group": "Vision and eye movement",
+    "name": "Lateral pontine (AICA)",
+    "group": "Brainstem",
     "oneSided": true,
-    "damaged": ["abducens_nucleus", "medial_longitudinal_fasciculus"],
-    "details": ["abducens_nucleus", "One-and-a-half syndrome"],
-    "pathways": ["S horizontal_gaze_pathway", "O horizontal_gaze_pathway"]
+    "damaged": [
+      "aica",
+      "vestibular_nuclei",
+      "cochlear_nuclei",
+      "facial_motor_nucleus",
+      "middle_cerebellar_peduncle",
+      "spinothalamic_bundle_brainstem"
+    ],
+    "within": ["pons"],
+    "details": ["aica", "Lateral pontine syndrome"],
+    "pathways": ["O lateral_spinothalamic_tract"]
   },
   {
-    "name": "Frontal eye field stroke",
-    "group": "Vision and eye movement",
+    "name": "Lateral medullary (Wallenberg)",
+    "group": "Brainstem",
     "oneSided": true,
-    "damaged": ["frontal_eye_field"],
-    "details": ["frontal_eye_field", "Destructive lesion (stroke)"],
-    "pathways": ["S horizontal_gaze_pathway"]
+    "damaged": [
+      "pica",
+      "vestibular_nuclei",
+      "nucleus_ambiguus",
+      "inferior_cerebellar_peduncle",
+      "spinothalamic_bundle_brainstem"
+    ],
+    "within": ["medulla"],
+    "details": ["medulla", "Lateral medullary (Wallenberg) syndrome"],
+    "pathways": ["O lateral_spinothalamic_tract", "S ventral_trigeminothalamic_tract"],
+    "note": "The sympathetic fibers behind the Horner syndrome have no 3D model, so they are not shown."
   },
   {
-    "name": "Bitemporal hemianopia",
-    "group": "Vision and eye movement",
-    "oneSided": false,
-    "damaged": ["optic_chiasm"],
-    "details": ["optic_chiasm", "Bitemporal hemianopia"],
-    "pathways": ["S visual_pathway"]
-  },
-  {
-    "name": "Optic tract lesion",
-    "group": "Vision and eye movement",
+    "name": "Uncal herniation",
+    "group": "Brainstem",
     "oneSided": true,
-    "damaged": ["optic_tract"],
-    "details": ["optic_tract", "Tract lesion"],
-    "pathways": ["S visual_pathway"]
+    "damaged": ["cn3_oculomotor"],
+    "within": ["uncus"],
+    "details": ["uncus", "Uncal herniation"]
   },
   {
     "name": "Brown-Sequard",
@@ -165,6 +174,38 @@
     "details": ["cauda_equina", "Cauda equina syndrome"]
   },
   {
+    "name": "Syringomyelia",
+    "group": "Spinal cord",
+    "oneSided": false,
+    "damaged": ["central_canal"],
+    "within": ["spinal_cord_cervical"],
+    "details": ["central_canal", "Syringomyelia"]
+  },
+  {
+    "name": "Posterior cord",
+    "group": "Spinal cord",
+    "oneSided": false,
+    "damaged": ["dorsal_columns"],
+    "details": ["posterior_spinal_arteries", "Posterior cord syndrome"],
+    "pathways": ["S dcml_pathway"]
+  },
+  {
+    "name": "Subacute combined degeneration",
+    "group": "Spinal cord",
+    "oneSided": false,
+    "damaged": ["dorsal_columns", "lateral_corticospinal_tract"],
+    "details": ["spinal_white_matter", "Subacute combined degeneration"],
+    "pathways": ["S dcml_pathway", "S lateral_corticospinal_tract"]
+  },
+  {
+    "name": "Tabes dorsalis",
+    "group": "Spinal cord",
+    "oneSided": false,
+    "damaged": ["dorsal_columns"],
+    "details": ["dorsal_columns", "Tabes dorsalis"],
+    "pathways": ["S dcml_pathway"]
+  },
+  {
     "name": "MCA stroke",
     "group": "Cerebral strokes",
     "oneSided": true,
@@ -206,6 +247,88 @@
     "pathways": ["S indirect_pathway"]
   },
   {
+    "name": "ACA stroke",
+    "group": "Cerebral strokes",
+    "oneSided": true,
+    "damaged": ["anterior_cerebral_artery"],
+    "details": ["anterior_cerebral_artery", "Stroke"],
+    "pathways": ["S lateral_corticospinal_tract"]
+  },
+  {
+    "name": "Anterior choroidal stroke",
+    "group": "Cerebral strokes",
+    "oneSided": true,
+    "damaged": ["anterior_choroidal_artery"],
+    "details": ["anterior_choroidal_artery", "Anterior choroidal stroke"],
+    "pathways": ["S lateral_corticospinal_tract"]
+  },
+  {
+    "name": "Pure motor lacunar stroke",
+    "group": "Cerebral strokes",
+    "oneSided": true,
+    "damaged": ["corticospinal_tract_brain"],
+    "within": ["internal_capsule"],
+    "details": ["internal_capsule_posterior_limb", "Pure motor stroke"],
+    "pathways": ["S lateral_corticospinal_tract"]
+  },
+  {
+    "name": "Internuclear ophthalmoplegia",
+    "group": "Vision and eye movement",
+    "oneSided": true,
+    "damaged": ["medial_longitudinal_fasciculus"],
+    "details": ["medial_longitudinal_fasciculus", "Internuclear ophthalmoplegia"],
+    "pathways": ["S horizontal_gaze_pathway"]
+  },
+  {
+    "name": "One-and-a-half",
+    "group": "Vision and eye movement",
+    "oneSided": true,
+    "damaged": ["abducens_nucleus", "medial_longitudinal_fasciculus"],
+    "details": ["abducens_nucleus", "One-and-a-half syndrome"],
+    "pathways": ["S horizontal_gaze_pathway", "O horizontal_gaze_pathway"]
+  },
+  {
+    "name": "Frontal eye field stroke",
+    "group": "Vision and eye movement",
+    "oneSided": true,
+    "damaged": ["frontal_eye_field"],
+    "details": ["frontal_eye_field", "Destructive lesion (stroke)"],
+    "pathways": ["S horizontal_gaze_pathway"]
+  },
+  {
+    "name": "Bitemporal hemianopia",
+    "group": "Vision and eye movement",
+    "oneSided": false,
+    "damaged": ["optic_chiasm"],
+    "details": ["optic_chiasm", "Bitemporal hemianopia"],
+    "pathways": ["S visual_pathway"]
+  },
+  {
+    "name": "Optic tract lesion",
+    "group": "Vision and eye movement",
+    "oneSided": true,
+    "damaged": ["optic_tract"],
+    "details": ["optic_tract", "Tract lesion"],
+    "pathways": ["S visual_pathway"]
+  },
+  {
+    "name": "Superior quadrantanopia",
+    "group": "Vision and eye movement",
+    "oneSided": true,
+    "damaged": ["meyer_loop"],
+    "within": ["optic_radiation"],
+    "details": ["meyer_loop", "Superior quadrantanopia (\"pie in the sky\")"],
+    "pathways": ["S visual_pathway"]
+  },
+  {
+    "name": "Inferior quadrantanopia",
+    "group": "Vision and eye movement",
+    "oneSided": true,
+    "damaged": ["optic_radiation"],
+    "details": ["parietal_optic_radiation", "Inferior quadrantanopia (\"pie on the floor\")"],
+    "pathways": ["S visual_pathway"]
+  },
+  {
     "name": "Bell palsy (lower motor neuron)",
     "group": "Cranial nerves",
     "oneSided": true,
@@ -227,5 +350,13 @@
     "oneSided": true,
     "damaged": ["cavernous_sinus"],
     "details": ["cavernous_sinus", "Cavernous sinus syndrome"]
+  },
+  {
+    "name": "Jugular foramen",
+    "group": "Cranial nerves",
+    "oneSided": true,
+    "damaged": ["cn9_glossopharyngeal", "cn10_vagus", "cn11_accessory"],
+    "within": ["internal_jugular_vein"],
+    "details": ["internal_jugular_vein", "Jugular foramen syndrome"]
   }
 ]

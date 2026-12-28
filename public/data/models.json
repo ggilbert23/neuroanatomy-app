@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "made_for_structure_list": "1.1.0",
  "coordinates": "MNI152 (ICBM 2009) space. In the files: metres, Y up. x = right, y = up, z = backward (three.js style). Left side has negative x.",
  "packs": {
@@ -13,19 +13,19 @@
    "file": "deep_brain.glb",
    "licence": "FreeSurfer Software License; CerebNet CC BY 4.0; MNI template licence",
    "credit": "NextBrain histological atlas (Casamitjana et al. 2025), FreeSurfer and CerebNet segmentation of the ICBM 152 2009c template; meshes prepared by Planum (J. Duquette)",
-   "meshes": 143
+   "meshes": 155
   },
   "nerves_vessels_brainstem": {
    "file": "nerves_vessels_brainstem.glb",
    "licence": "CC BY-SA 4.0",
    "credit": "Z-Anatomy - The libre 3D atlas of anatomy (CC BY-SA 4.0); BodyParts3D, (c) The Database Center for Life Science (CC BY 4.0); brainstem fit by Open Neuroanatomy Atlas (M. Polvivaara)",
-   "meshes": 163
+   "meshes": 158
   },
   "white_matter_tracts": {
    "file": "white_matter_tracts.glb",
    "licence": "CC BY-SA 4.0, plus WU-Minn HCP Open Access Data Use Terms",
    "credit": "HCP1065 and HCP842 tractography atlases, Yeh 2022 and Yeh et al. 2018; data from the Human Connectome Project, WU-Minn Consortium",
-   "meshes": 51
+   "meshes": 49
   },
   "spinal_cord": {
    "file": "spinal_cord.glb",
@@ -43,13 +43,19 @@
    "file": "bodyparts3d_extras.glb",
    "licence": "CC BY 4.0",
    "credit": "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International; prepared by human-atlas (ashemag)",
-   "meshes": 21
+   "meshes": 19
   },
   "substantia_nigra_parts": {
    "file": "substantia_nigra_parts.glb",
    "licence": "CC BY 4.0",
    "credit": "CIT168 subcortical atlas, Pauli, Nili and Tyszka 2018, Scientific Data 5:180063",
    "meshes": 4
+  },
+  "added_shapes": {
+   "file": "added_shapes.glb",
+   "licence": "CC BY-SA 4.0",
+   "credit": "Simple shapes made for this project from cited descriptions. Fluid spaces, falx, tentorium and midline veins drawn on the ICBM 152 2009c template (Fonov et al. 2011, McConnell Brain Imaging Centre). Watershed zones from the Arterial Atlas (Liu et al. 2023, CC BY-SA 4.0). Olfactory epithelium cut from Z-Anatomy (CC BY-SA 4.0).",
+   "meshes": 88
   }
  },
  "structures": {
@@ -125,6 +131,7 @@
     "temporal_pole",
     "transverse_temporal_gyri",
     "transverse_temporal_sulcus",
+    "longitudinal_fissure",
     "hippocampus",
     "dentate_gyrus",
     "subiculum",
@@ -134,6 +141,7 @@
     "septal_nuclei",
     "basal_nucleus_of_meynert",
     "diagonal_band",
+    "anterior_perforated_substance",
     "bed_nucleus_stria_terminalis",
     "caudate_head",
     "caudate_body",
@@ -157,6 +165,7 @@
     "lateral_lemniscus",
     "medial_longitudinal_fasciculus",
     "central_tegmental_tract",
+    "dorsal_longitudinal_fasciculus",
     "spinothalamic_bundle_brainstem",
     "thalamus_anterior_nuclei",
     "thalamus_mediodorsal",
@@ -172,17 +181,24 @@
     "thalamus_reticular",
     "lateral_geniculate_nucleus",
     "medial_geniculate_nucleus",
+    "interthalamic_adhesion",
     "hypothalamus_preoptic_area",
+    "hypothalamus_anterior",
+    "hypothalamus_suprachiasmatic",
     "hypothalamus_supraoptic",
     "hypothalamus_paraventricular",
     "hypothalamus_ventromedial",
+    "hypothalamus_dorsomedial",
     "hypothalamus_arcuate",
     "hypothalamus_lateral",
     "hypothalamus_posterior",
     "mammillary_body",
     "tuber_cinereum",
     "infundibulum",
+    "median_eminence",
+    "ovlt",
     "mammillothalamic_tract",
+    "hypothalamohypophyseal_tract",
     "anterior_pituitary",
     "posterior_pituitary",
     "pineal_gland",
@@ -192,6 +208,7 @@
     "zona_incerta",
     "ansa_lenticularis",
     "lenticular_fasciculus",
+    "thalamic_fasciculus",
     "lamina_terminalis",
     "cerebellar_hemisphere",
     "cerebellar_vermis",
@@ -218,8 +235,12 @@
     "cn11_accessory",
     "cn12_hypoglossal",
     "ciliary_ganglion",
+    "pterygopalatine_ganglion",
+    "submandibular_ganglion",
+    "otic_ganglion",
     "sympathetic_trunk",
     "eyeball",
+    "olfactory_epithelium",
     "cochlea",
     "semicircular_canals",
     "malleus",
@@ -228,29 +249,47 @@
     "dorsal_root",
     "ventral_root",
     "dorsal_root_ganglion",
+    "arachnoid_granulations",
     "falx_cerebri",
     "tentorium_cerebelli",
+    "falx_cerebelli",
+    "diaphragma_sellae",
     "spinal_dura",
+    "arachnoid_mater",
+    "pia_mater",
+    "epidural_space",
+    "subdural_space",
+    "subarachnoid_space",
     "internal_carotid_artery",
     "middle_meningeal_artery",
-    "anterior_communicating_artery",
-    "posterior_communicating_artery",
+    "circle_of_willis",
     "anterior_cerebral_artery",
     "middle_cerebral_artery",
     "posterior_cerebral_artery",
     "vertebral_artery",
     "basilar_artery",
     "anterior_spinal_artery",
+    "posterior_spinal_arteries",
+    "artery_of_adamkiewicz",
+    "watershed_zone",
     "external_carotid_artery",
     "superior_sagittal_sinus",
     "inferior_sagittal_sinus",
     "straight_sinus",
+    "confluence_of_sinuses",
     "transverse_sinus",
     "sigmoid_sinus",
     "cavernous_sinus",
     "superior_petrosal_sinus",
     "inferior_petrosal_sinus",
     "occipital_sinus",
+    "great_cerebral_vein",
+    "internal_cerebral_vein",
+    "basal_vein",
+    "bridging_veins",
+    "superficial_middle_cerebral_vein",
+    "vein_of_trolard",
+    "vein_of_labbe",
     "internal_jugular_vein",
     "spinal_cord"
    ]
@@ -327,6 +366,7 @@
     "temporal_pole",
     "transverse_temporal_gyri",
     "transverse_temporal_sulcus",
+    "longitudinal_fissure",
     "hippocampus",
     "dentate_gyrus",
     "subiculum",
@@ -336,6 +376,7 @@
     "septal_nuclei",
     "basal_nucleus_of_meynert",
     "diagonal_band",
+    "anterior_perforated_substance",
     "bed_nucleus_stria_terminalis",
     "caudate_head",
     "caudate_body",
@@ -359,6 +400,7 @@
     "lateral_lemniscus",
     "medial_longitudinal_fasciculus",
     "central_tegmental_tract",
+    "dorsal_longitudinal_fasciculus",
     "spinothalamic_bundle_brainstem",
     "thalamus_anterior_nuclei",
     "thalamus_mediodorsal",
@@ -374,17 +416,24 @@
     "thalamus_reticular",
     "lateral_geniculate_nucleus",
     "medial_geniculate_nucleus",
+    "interthalamic_adhesion",
     "hypothalamus_preoptic_area",
+    "hypothalamus_anterior",
+    "hypothalamus_suprachiasmatic",
     "hypothalamus_supraoptic",
     "hypothalamus_paraventricular",
     "hypothalamus_ventromedial",
+    "hypothalamus_dorsomedial",
     "hypothalamus_arcuate",
     "hypothalamus_lateral",
     "hypothalamus_posterior",
     "mammillary_body",
     "tuber_cinereum",
     "infundibulum",
+    "median_eminence",
+    "ovlt",
     "mammillothalamic_tract",
+    "hypothalamohypophyseal_tract",
     "anterior_pituitary",
     "posterior_pituitary",
     "pineal_gland",
@@ -394,6 +443,7 @@
     "zona_incerta",
     "ansa_lenticularis",
     "lenticular_fasciculus",
+    "thalamic_fasciculus",
     "lamina_terminalis",
     "cerebellar_hemisphere",
     "cerebellar_vermis",
@@ -481,6 +531,7 @@
     "temporal_pole",
     "transverse_temporal_gyri",
     "transverse_temporal_sulcus",
+    "longitudinal_fissure",
     "hippocampus",
     "dentate_gyrus",
     "subiculum",
@@ -490,6 +541,7 @@
     "septal_nuclei",
     "basal_nucleus_of_meynert",
     "diagonal_band",
+    "anterior_perforated_substance",
     "bed_nucleus_stria_terminalis",
     "caudate_head",
     "caudate_body",
@@ -521,6 +573,7 @@
     "lateral_lemniscus",
     "medial_longitudinal_fasciculus",
     "central_tegmental_tract",
+    "dorsal_longitudinal_fasciculus",
     "spinothalamic_bundle_brainstem"
    ]
   },
@@ -543,8 +596,12 @@
     "cn11_accessory",
     "cn12_hypoglossal",
     "ciliary_ganglion",
+    "pterygopalatine_ganglion",
+    "submandibular_ganglion",
+    "otic_ganglion",
     "sympathetic_trunk",
     "eyeball",
+    "olfactory_epithelium",
     "cochlea",
     "semicircular_canals",
     "malleus",
@@ -1186,7 +1243,13 @@
    "name": "Longitudinal cerebral fissure",
    "kind": "landmark",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "longitudinal_fissure"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "frontomarginal_gyrus": {
    "name": "Frontomarginal gyrus and sulcus",
@@ -1543,6 +1606,7 @@
    "status": "highlight_group",
    "show": [
     "precentral_gyrus",
+    "paracentral_lobule",
     "superior_frontal_gyrus",
     "middle_frontal_gyrus",
     "precentral_sulcus",
@@ -1554,6 +1618,7 @@
     "planum_temporale",
     "superior_temporal_gyrus",
     "postcentral_gyrus",
+    "secondary_somatosensory_cortex",
     "superior_parietal_lobule",
     "transverse_temporal_gyri",
     "calcarine_sulcus",
@@ -1562,6 +1627,7 @@
     "lingual_gyrus",
     "middle_occipital_gyrus",
     "superior_occipital_gyrus",
+    "inferior_occipital_gyrus",
     "insula",
     "piriform_cortex"
    ]
@@ -1572,7 +1638,8 @@
    "priority": "step1_core",
    "status": "highlight_group",
    "show": [
-    "precentral_gyrus"
+    "precentral_gyrus",
+    "paracentral_lobule"
    ],
    "message": "Approximate: highlights the pieces that overlap this area."
   },
@@ -1594,7 +1661,8 @@
    "priority": "course_detail",
    "status": "highlight_group",
    "show": [
-    "superior_frontal_gyrus"
+    "superior_frontal_gyrus",
+    "paracentral_lobule"
    ],
    "message": "Approximate: highlights the pieces that overlap this area."
   },
@@ -1674,7 +1742,8 @@
    "priority": "step1_core",
    "status": "highlight_group",
    "show": [
-    "postcentral_gyrus"
+    "postcentral_gyrus",
+    "paracentral_lobule"
    ],
    "message": "Approximate: highlights the pieces that overlap this area."
   },
@@ -1682,7 +1751,14 @@
    "name": "Secondary somatosensory cortex",
    "kind": "surface_region",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "secondary_somatosensory_cortex__L",
+    "secondary_somatosensory_cortex__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "somatosensory_association_cortex": {
    "name": "Somatosensory association cortex",
@@ -1735,7 +1811,8 @@
     "cuneus",
     "lingual_gyrus",
     "middle_occipital_gyrus",
-    "superior_occipital_gyrus"
+    "superior_occipital_gyrus",
+    "inferior_occipital_gyrus"
    ],
    "message": "Approximate: highlights the pieces that overlap this area."
   },
@@ -1819,7 +1896,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "parahippocampal_gyrus",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Uncus has no model of its own. It is a part somewhere inside or on the highlighted Parahippocampal gyrus."
   },
   "entorhinal_cortex": {
    "name": "Entorhinal cortex",
@@ -1831,7 +1908,8 @@
     "entorhinal_cortex__R"
    ],
    "quality": "good",
-   "pack": "cortex"
+   "pack": "cortex",
+   "hide_by_default": true
   },
   "piriform_cortex": {
    "name": "Piriform cortex",
@@ -1934,7 +2012,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "fornix",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Crus of fornix has no model of its own. It is a part somewhere inside or on the highlighted Fornix."
   },
   "body_of_fornix": {
    "name": "Body of fornix",
@@ -1942,7 +2020,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "fornix",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Body of fornix has no model of its own. It is a part somewhere inside or on the highlighted Fornix."
   },
   "column_of_fornix": {
    "name": "Column of fornix",
@@ -1950,7 +2028,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "fornix",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Column of fornix has no model of its own. It is a part somewhere inside or on the highlighted Fornix."
   },
   "septum_pellucidum": {
    "name": "Septum pellucidum",
@@ -1983,6 +2061,7 @@
    "show": [
     "basal_nucleus_of_meynert",
     "diagonal_band",
+    "anterior_perforated_substance",
     "bed_nucleus_stria_terminalis"
    ]
   },
@@ -2014,7 +2093,13 @@
    "name": "Anterior perforated substance",
    "kind": "landmark",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "anterior_perforated_substance__L",
+    "anterior_perforated_substance__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "bed_nucleus_stria_terminalis": {
    "name": "Bed nucleus of the stria terminalis",
@@ -2196,6 +2281,7 @@
     "posterior_commissure",
     "hippocampal_commissure",
     "extra_internal_capsule",
+    "external_capsule",
     "extreme_capsule",
     "corticospinal_tract_brain",
     "anterior_thalamic_radiation",
@@ -2208,6 +2294,7 @@
     "uncinate_fasciculus",
     "cingulum",
     "stria_terminalis",
+    "ventral_amygdalofugal_pathway",
     "medial_forebrain_bundle",
     "frontal_aslant_tract",
     "optic_radiation",
@@ -2235,7 +2322,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "corpus_callosum_genu",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Rostrum of corpus callosum has no model of its own. It is a part somewhere inside or on the highlighted Genu of corpus callosum."
   },
   "corpus_callosum_genu": {
    "name": "Genu of corpus callosum",
@@ -2318,7 +2405,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "extra_internal_capsule",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Anterior limb of internal capsule has no model of its own. It is a part somewhere inside or on the highlighted structure."
   },
   "internal_capsule_genu": {
    "name": "Genu of internal capsule",
@@ -2326,7 +2413,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "extra_internal_capsule",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Genu of internal capsule has no model of its own. It is a part somewhere inside or on the highlighted structure."
   },
   "internal_capsule_posterior_limb": {
    "name": "Posterior limb of internal capsule",
@@ -2334,7 +2421,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "extra_internal_capsule",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Posterior limb of internal capsule has no model of its own. It is a part somewhere inside or on the highlighted structure."
   },
   "internal_capsule_retrolenticular": {
    "name": "Retrolenticular part of internal capsule",
@@ -2342,7 +2429,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "extra_internal_capsule",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Retrolenticular part of internal capsule has no model of its own. It is a part somewhere inside or on the highlighted structure."
   },
   "internal_capsule_sublenticular": {
    "name": "Sublenticular part of internal capsule",
@@ -2350,13 +2437,19 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "extra_internal_capsule",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Sublenticular part of internal capsule has no model of its own. It is a part somewhere inside or on the highlighted structure."
   },
   "external_capsule": {
    "name": "External capsule",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "external_capsule__L",
+    "external_capsule__R"
+   ],
+   "quality": "approx",
+   "pack": "deep_brain"
   },
   "extreme_capsule": {
    "name": "Extreme capsule",
@@ -2367,8 +2460,8 @@
     "extreme_capsule__L",
     "extreme_capsule__R"
    ],
-   "quality": "good",
-   "pack": "white_matter_tracts"
+   "quality": "approx",
+   "pack": "deep_brain"
   },
   "corona_radiata": {
    "name": "Corona radiata",
@@ -2471,7 +2564,13 @@
    "name": "Ventral amygdalofugal pathway",
    "kind": "tract",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "ventral_amygdalofugal_pathway__L",
+    "ventral_amygdalofugal_pathway__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "medial_forebrain_bundle": {
    "name": "Medial forebrain bundle",
@@ -2565,17 +2664,24 @@
     "thalamus_reticular",
     "lateral_geniculate_nucleus",
     "medial_geniculate_nucleus",
+    "interthalamic_adhesion",
     "hypothalamus_preoptic_area",
+    "hypothalamus_anterior",
+    "hypothalamus_suprachiasmatic",
     "hypothalamus_supraoptic",
     "hypothalamus_paraventricular",
     "hypothalamus_ventromedial",
+    "hypothalamus_dorsomedial",
     "hypothalamus_arcuate",
     "hypothalamus_lateral",
     "hypothalamus_posterior",
     "mammillary_body",
     "tuber_cinereum",
     "infundibulum",
+    "median_eminence",
+    "ovlt",
     "mammillothalamic_tract",
+    "hypothalamohypophyseal_tract",
     "anterior_pituitary",
     "posterior_pituitary",
     "pineal_gland",
@@ -2585,6 +2691,7 @@
     "zona_incerta",
     "ansa_lenticularis",
     "lenticular_fasciculus",
+    "thalamic_fasciculus",
     "lamina_terminalis"
    ]
   },
@@ -2607,7 +2714,8 @@
     "thalamus_midline",
     "thalamus_reticular",
     "lateral_geniculate_nucleus",
-    "medial_geniculate_nucleus"
+    "medial_geniculate_nucleus",
+    "interthalamic_adhesion"
    ]
   },
   "thalamus_anterior_nuclei": {
@@ -2794,7 +2902,12 @@
    "name": "Interthalamic adhesion",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "interthalamic_adhesion"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "hypothalamus": {
    "name": "Hypothalamus",
@@ -2803,15 +2916,20 @@
    "status": "highlight_group",
    "show": [
     "hypothalamus_preoptic_area",
+    "hypothalamus_anterior",
+    "hypothalamus_suprachiasmatic",
     "hypothalamus_supraoptic",
     "hypothalamus_paraventricular",
     "hypothalamus_ventromedial",
+    "hypothalamus_dorsomedial",
     "hypothalamus_arcuate",
     "hypothalamus_lateral",
     "hypothalamus_posterior",
     "mammillary_body",
     "tuber_cinereum",
-    "infundibulum"
+    "infundibulum",
+    "median_eminence",
+    "ovlt"
    ]
   },
   "hypothalamus_preoptic_area": {
@@ -2830,13 +2948,25 @@
    "name": "Anterior nucleus of hypothalamus",
    "kind": "solid",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "hypothalamus_anterior__L",
+    "hypothalamus_anterior__R"
+   ],
+   "quality": "approx",
+   "pack": "deep_brain"
   },
   "hypothalamus_suprachiasmatic": {
    "name": "Suprachiasmatic nucleus",
    "kind": "solid",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "hypothalamus_suprachiasmatic__L",
+    "hypothalamus_suprachiasmatic__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "hypothalamus_supraoptic": {
    "name": "Supraoptic nucleus",
@@ -2878,7 +3008,13 @@
    "name": "Dorsomedial nucleus of hypothalamus",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "hypothalamus_dorsomedial__L",
+    "hypothalamus_dorsomedial__R"
+   ],
+   "quality": "approx",
+   "pack": "deep_brain"
   },
   "hypothalamus_arcuate": {
    "name": "Arcuate nucleus",
@@ -2954,13 +3090,23 @@
    "name": "Median eminence",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "median_eminence"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "ovlt": {
    "name": "Vascular organ of the lamina terminalis",
    "kind": "solid",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "ovlt"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "mammillothalamic_tract": {
    "name": "Mammillothalamic tract",
@@ -2978,7 +3124,12 @@
    "name": "Hypothalamohypophyseal tract",
    "kind": "tract",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "hypothalamohypophyseal_tract"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "pituitary_gland": {
    "name": "Pituitary gland",
@@ -3067,7 +3218,8 @@
     "subthalamic_nucleus",
     "zona_incerta",
     "ansa_lenticularis",
-    "lenticular_fasciculus"
+    "lenticular_fasciculus",
+    "thalamic_fasciculus"
    ]
   },
   "subthalamic_nucleus": {
@@ -3122,7 +3274,13 @@
    "name": "Thalamic fasciculus",
    "kind": "tract",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "thalamic_fasciculus__L",
+    "thalamic_fasciculus__R"
+   ],
+   "quality": "approx",
+   "pack": "deep_brain"
   },
   "lamina_terminalis": {
    "name": "Lamina terminalis",
@@ -3365,7 +3523,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "midbrain",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Mesencephalic nucleus of trigeminal nerve has no model of its own. It is a part somewhere inside or on the highlighted Midbrain."
   },
   "rimlf": {
    "name": "Rostral interstitial nucleus of the MLF",
@@ -3373,7 +3531,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "midbrain",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Rostral interstitial nucleus of the MLF has no model of its own. It is a part somewhere inside or on the highlighted Midbrain."
   },
   "interstitial_nucleus_of_cajal": {
    "name": "Interstitial nucleus of Cajal",
@@ -3381,7 +3539,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "midbrain",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Interstitial nucleus of Cajal has no model of its own. It is a part somewhere inside or on the highlighted Midbrain."
   },
   "interpeduncular_fossa": {
    "name": "Interpeduncular fossa",
@@ -3389,7 +3547,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "midbrain",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Interpeduncular fossa has no model of its own. It is a part somewhere inside or on the highlighted Midbrain."
   },
   "superior_cerebellar_decussation": {
    "name": "Decussation of superior cerebellar peduncles",
@@ -3397,7 +3555,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "midbrain",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Decussation of superior cerebellar peduncles has no model of its own. It is a part somewhere inside or on the highlighted Midbrain."
   },
   "dorsal_tegmental_decussation": {
    "name": "Dorsal tegmental decussation",
@@ -3405,7 +3563,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "midbrain",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Dorsal tegmental decussation has no model of its own. It is a part somewhere inside or on the highlighted Midbrain."
   },
   "ventral_tegmental_decussation": {
    "name": "Ventral tegmental decussation",
@@ -3413,7 +3571,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "midbrain",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Ventral tegmental decussation has no model of its own. It is a part somewhere inside or on the highlighted Midbrain."
   },
   "pedunculopontine_nucleus": {
    "name": "Pedunculopontine nucleus",
@@ -3502,7 +3660,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "pons",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Motor nucleus of trigeminal nerve has no model of its own. It is a part somewhere inside or on the highlighted Pons."
   },
   "trigeminal_principal_nucleus": {
    "name": "Principal sensory nucleus of trigeminal nerve",
@@ -3510,7 +3668,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "pons",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Principal sensory nucleus of trigeminal nerve has no model of its own. It is a part somewhere inside or on the highlighted Pons."
   },
   "superior_salivatory_nucleus": {
    "name": "Superior salivatory nucleus",
@@ -3530,7 +3688,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "pons",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Lacrimal nucleus has no model of its own. It is a part somewhere inside or on the highlighted Pons."
   },
   "superior_vestibular_nucleus": {
    "name": "Superior vestibular nucleus",
@@ -3538,7 +3696,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "extra_vestibular_nuclei",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Superior vestibular nucleus has no model of its own. It is a part somewhere inside or on the highlighted structure."
   },
   "lateral_vestibular_nucleus": {
    "name": "Lateral vestibular nucleus",
@@ -3546,7 +3704,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "extra_vestibular_nuclei",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Lateral vestibular nucleus has no model of its own. It is a part somewhere inside or on the highlighted structure."
   },
   "superior_olivary_nucleus": {
    "name": "Superior olivary nucleus",
@@ -3554,7 +3712,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "pons",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Superior olivary nucleus has no model of its own. It is a part somewhere inside or on the highlighted Pons."
   },
   "trapezoid_body": {
    "name": "Trapezoid body",
@@ -3562,7 +3720,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "pons",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Trapezoid body has no model of its own. It is a part somewhere inside or on the highlighted Pons."
   },
   "lateral_lemniscus_nucleus": {
    "name": "Nucleus of the lateral lemniscus",
@@ -3570,7 +3728,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "pons",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Nucleus of the lateral lemniscus has no model of its own. It is a part somewhere inside or on the highlighted Pons."
   },
   "pprf": {
    "name": "Paramedian pontine reticular formation",
@@ -3578,7 +3736,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "pons",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Paramedian pontine reticular formation has no model of its own. It is a part somewhere inside or on the highlighted Pons."
   },
   "locus_coeruleus": {
    "name": "Locus coeruleus",
@@ -3610,13 +3768,20 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "pons",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Facial colliculus has no model of its own. It is a part somewhere inside or on the highlighted Pons."
   },
   "cerebellopontine_angle": {
    "name": "Cerebellopontine angle",
    "kind": "landmark",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "cerebellopontine_angle__L",
+    "cerebellopontine_angle__R"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "medulla": {
    "name": "Medulla oblongata",
@@ -3647,7 +3812,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Pyramidal decussation has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "olive": {
    "name": "Olive",
@@ -3667,7 +3832,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "olive",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Inferior olivary nucleus has no model of its own. It is a part somewhere inside or on the highlighted Olive."
   },
   "gracile_nucleus": {
    "name": "Gracile nucleus",
@@ -3675,7 +3840,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Gracile nucleus has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "cuneate_nucleus": {
    "name": "Cuneate nucleus",
@@ -3683,7 +3848,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Cuneate nucleus has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "accessory_cuneate_nucleus": {
    "name": "Accessory cuneate nucleus",
@@ -3691,7 +3856,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Accessory cuneate nucleus has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "gracile_tubercle": {
    "name": "Gracile tubercle",
@@ -3699,7 +3864,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Gracile tubercle has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "cuneate_tubercle": {
    "name": "Cuneate tubercle",
@@ -3707,7 +3872,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Cuneate tubercle has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "internal_arcuate_fibers": {
    "name": "Internal arcuate fibers",
@@ -3715,7 +3880,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Internal arcuate fibers has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "hypoglossal_nucleus": {
    "name": "Hypoglossal nucleus",
@@ -3771,7 +3936,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Solitary tract has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "inferior_salivatory_nucleus": {
    "name": "Inferior salivatory nucleus",
@@ -3791,7 +3956,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Spinal trigeminal nucleus has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "spinal_trigeminal_tract": {
    "name": "Spinal trigeminal tract",
@@ -3799,7 +3964,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Spinal trigeminal tract has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "vestibular_nuclei": {
    "name": "Vestibular nuclei",
@@ -3816,7 +3981,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "extra_vestibular_nuclei",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Medial vestibular nucleus has no model of its own. It is a part somewhere inside or on the highlighted structure."
   },
   "inferior_vestibular_nucleus": {
    "name": "Inferior vestibular nucleus",
@@ -3824,7 +3989,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "extra_vestibular_nuclei",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Inferior vestibular nucleus has no model of its own. It is a part somewhere inside or on the highlighted structure."
   },
   "cochlear_nuclei": {
    "name": "Cochlear nuclei",
@@ -3866,7 +4031,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Area postrema has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "hypoglossal_trigone": {
    "name": "Hypoglossal trigone",
@@ -3874,7 +4039,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Hypoglossal trigone has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "vagal_trigone": {
    "name": "Vagal trigone",
@@ -3882,7 +4047,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Vagal trigone has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "obex": {
    "name": "Obex",
@@ -3890,7 +4055,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Obex has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "reticular_formation": {
    "name": "Reticular formation",
@@ -3933,7 +4098,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Nucleus raphe magnus has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "gigantocellular_nucleus": {
    "name": "Gigantocellular reticular nucleus",
@@ -3941,7 +4106,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "medulla",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Gigantocellular reticular nucleus has no model of its own. It is a part somewhere inside or on the highlighted Medulla oblongata."
   },
   "pontine_reticular_nuclei": {
    "name": "Pontine reticular nuclei",
@@ -4007,7 +4172,13 @@
    "name": "Dorsal longitudinal fasciculus",
    "kind": "tract",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "dorsal_longitudinal_fasciculus__L",
+    "dorsal_longitudinal_fasciculus__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "median_raphe_nucleus": {
    "name": "Median raphe nucleus",
@@ -4087,7 +4258,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "cerebellar_hemisphere",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Intermediate zone of cerebellum has no model of its own. It is a part somewhere inside or on the highlighted Cerebellar hemisphere."
   },
   "cerebellar_lateral_zone": {
    "name": "Lateral zone of cerebellum",
@@ -4095,7 +4266,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "cerebellar_hemisphere",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Lateral zone of cerebellum has no model of its own. It is a part somewhere inside or on the highlighted Cerebellar hemisphere."
   },
   "cerebellar_anterior_lobe": {
    "name": "Anterior lobe of cerebellum",
@@ -4171,7 +4342,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "cerebellar_hemisphere",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Primary fissure of cerebellum has no model of its own. It is a part somewhere inside or on the highlighted Cerebellar hemisphere."
   },
   "cerebellar_cortex": {
    "name": "Cerebellar cortex",
@@ -4314,7 +4485,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "lateral_ventricle",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Frontal horn of lateral ventricle has no model of its own. It is a part somewhere inside or on the highlighted Lateral ventricle."
   },
   "lateral_ventricle_body": {
    "name": "Body of lateral ventricle",
@@ -4322,7 +4493,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "lateral_ventricle",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Body of lateral ventricle has no model of its own. It is a part somewhere inside or on the highlighted Lateral ventricle."
   },
   "lateral_ventricle_atrium": {
    "name": "Atrium of lateral ventricle",
@@ -4330,7 +4501,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "lateral_ventricle",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Atrium of lateral ventricle has no model of its own. It is a part somewhere inside or on the highlighted Lateral ventricle."
   },
   "lateral_ventricle_occipital_horn": {
    "name": "Occipital horn of lateral ventricle",
@@ -4338,7 +4509,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "lateral_ventricle",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Occipital horn of lateral ventricle has no model of its own. It is a part somewhere inside or on the highlighted Lateral ventricle."
   },
   "lateral_ventricle_temporal_horn": {
    "name": "Temporal horn of lateral ventricle",
@@ -4346,7 +4517,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "lateral_ventricle",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Temporal horn of lateral ventricle has no model of its own. It is a part somewhere inside or on the highlighted Lateral ventricle."
   },
   "interventricular_foramen": {
    "name": "Interventricular foramen",
@@ -4399,7 +4570,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "fourth_ventricle",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Lateral aperture has no model of its own. It is a part somewhere inside or on the highlighted Fourth ventricle."
   },
   "median_aperture": {
    "name": "Median aperture",
@@ -4407,21 +4578,29 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "fourth_ventricle",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Median aperture has no model of its own. It is a part somewhere inside or on the highlighted Fourth ventricle."
   },
   "superior_medullary_velum": {
    "name": "Superior medullary velum",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "superior_medullary_velum"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "central_canal": {
    "name": "Central canal of spinal cord",
    "kind": "cavity_or_space",
    "priority": "step1_core",
-   "status": "inside_bigger_model",
-   "show": "spinal_cord",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "status": "own_model",
+   "meshes": [
+    "central_canal"
+   ],
+   "quality": "approx",
+   "pack": "nerves_vessels_brainstem"
   },
   "choroid_plexus": {
    "name": "Choroid plexus",
@@ -4438,7 +4617,12 @@
    "name": "Arachnoid granulations",
    "kind": "solid",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "arachnoid_granulations"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "meninges": {
    "name": "Meninges",
@@ -4446,9 +4630,17 @@
    "priority": "step1_core",
    "status": "highlight_group",
    "show": [
+    "arachnoid_granulations",
     "falx_cerebri",
     "tentorium_cerebelli",
-    "spinal_dura"
+    "falx_cerebelli",
+    "diaphragma_sellae",
+    "spinal_dura",
+    "arachnoid_mater",
+    "pia_mater",
+    "epidural_space",
+    "subdural_space",
+    "subarachnoid_space"
    ]
   },
   "dura_mater": {
@@ -4459,6 +4651,8 @@
    "show": [
     "falx_cerebri",
     "tentorium_cerebelli",
+    "falx_cerebelli",
+    "diaphragma_sellae",
     "spinal_dura"
    ],
    "message": "Approximate: highlights the pieces that overlap this area."
@@ -4472,7 +4666,7 @@
     "falx_cerebri"
    ],
    "quality": "approx",
-   "pack": "nerves_vessels_brainstem"
+   "pack": "added_shapes"
   },
   "tentorium_cerebelli": {
    "name": "Tentorium cerebelli",
@@ -4483,115 +4677,223 @@
     "tentorium_cerebelli"
    ],
    "quality": "approx",
-   "pack": "nerves_vessels_brainstem"
+   "pack": "added_shapes"
   },
   "tentorial_notch": {
    "name": "Tentorial notch",
    "kind": "landmark",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "tentorial_notch"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "falx_cerebelli": {
    "name": "Falx cerebelli",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "falx_cerebelli"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "diaphragma_sellae": {
    "name": "Diaphragma sellae",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "diaphragma_sellae"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "arachnoid_mater": {
    "name": "Arachnoid mater",
    "kind": "solid",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "arachnoid_mater"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "pia_mater": {
    "name": "Pia mater",
    "kind": "solid",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "pia_mater"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "epidural_space": {
    "name": "Epidural space",
    "kind": "cavity_or_space",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "epidural_space"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "subdural_space": {
    "name": "Subdural space",
    "kind": "cavity_or_space",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "subdural_space"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "subarachnoid_space": {
    "name": "Subarachnoid space",
    "kind": "cavity_or_space",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "subarachnoid_space"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "subarachnoid_cisterns": {
    "name": "Subarachnoid cisterns",
    "kind": "group",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "highlight_group",
+   "show": [
+    "cisterna_magna",
+    "prepontine_cistern",
+    "interpeduncular_cistern",
+    "quadrigeminal_cistern",
+    "ambient_cistern",
+    "suprasellar_cistern",
+    "lumbar_cistern"
+   ]
   },
   "cisterna_magna": {
    "name": "Cisterna magna",
    "kind": "cavity_or_space",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "cisterna_magna"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "prepontine_cistern": {
    "name": "Prepontine cistern",
    "kind": "cavity_or_space",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "prepontine_cistern"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "interpeduncular_cistern": {
    "name": "Interpeduncular cistern",
    "kind": "cavity_or_space",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "interpeduncular_cistern"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "quadrigeminal_cistern": {
    "name": "Quadrigeminal cistern",
    "kind": "cavity_or_space",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "quadrigeminal_cistern"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "ambient_cistern": {
    "name": "Ambient cistern",
    "kind": "cavity_or_space",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "ambient_cistern__L",
+    "ambient_cistern__R"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "suprasellar_cistern": {
    "name": "Suprasellar cistern",
    "kind": "cavity_or_space",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "suprasellar_cistern"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "lumbar_cistern": {
    "name": "Lumbar cistern",
    "kind": "cavity_or_space",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "lumbar_cistern"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "denticulate_ligament": {
    "name": "Denticulate ligament",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "denticulate_ligament__L",
+    "denticulate_ligament__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "filum_terminale": {
    "name": "Filum terminale",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "filum_terminale"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "spinal_dura": {
    "name": "Spinal dura mater",
@@ -4599,7 +4901,8 @@
    "priority": "step1_core",
    "status": "own_model",
    "meshes": [
-    "spinal_dura"
+    "spinal_dura",
+    "spinal_dura_lower"
    ],
    "quality": "approx",
    "pack": "nerves_vessels_brainstem"
@@ -4612,14 +4915,16 @@
    "show": [
     "internal_carotid_artery",
     "middle_meningeal_artery",
-    "anterior_communicating_artery",
-    "posterior_communicating_artery",
+    "circle_of_willis",
     "anterior_cerebral_artery",
     "middle_cerebral_artery",
     "posterior_cerebral_artery",
     "vertebral_artery",
     "basilar_artery",
     "anterior_spinal_artery",
+    "posterior_spinal_arteries",
+    "artery_of_adamkiewicz",
+    "watershed_zone",
     "external_carotid_artery"
    ]
   },
@@ -4651,7 +4956,13 @@
    "name": "Central retinal artery",
    "kind": "vessel",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "central_retinal_artery__L",
+    "central_retinal_artery__R"
+   ],
+   "quality": "approx",
+   "pack": "nerves_vessels_brainstem"
   },
   "middle_meningeal_artery": {
    "name": "Middle meningeal artery",
@@ -4681,11 +4992,13 @@
    "name": "Circle of Willis",
    "kind": "group",
    "priority": "step1_core",
-   "status": "highlight_group",
-   "show": [
-    "anterior_communicating_artery",
-    "posterior_communicating_artery"
-   ]
+   "status": "own_model",
+   "meshes": [
+    "circle_of_willis"
+   ],
+   "quality": "approx",
+   "pack": "nerves_vessels_brainstem",
+   "hide_by_default": true
   },
   "anterior_cerebral_artery": {
    "name": "Anterior cerebral artery",
@@ -4762,7 +5075,13 @@
    "name": "Recurrent artery of Heubner",
    "kind": "vessel",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "recurrent_artery_of_heubner__L",
+    "recurrent_artery_of_heubner__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "posterior_communicating_artery": {
    "name": "Posterior communicating artery",
@@ -4797,8 +5116,8 @@
     "thalamoperforating_arteries__L",
     "thalamoperforating_arteries__R"
    ],
-   "quality": "approx",
-   "pack": "bodyparts3d_extras"
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "thalamogeniculate_arteries": {
    "name": "Thalamogeniculate arteries",
@@ -4875,7 +5194,13 @@
    "name": "Labyrinthine artery",
    "kind": "vessel",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "labyrinthine_artery__L",
+    "labyrinthine_artery__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "pontine_arteries": {
    "name": "Pontine arteries",
@@ -4907,7 +5232,8 @@
    "priority": "step1_core",
    "status": "own_model",
    "meshes": [
-    "anterior_spinal_artery"
+    "anterior_spinal_artery",
+    "anterior_spinal_artery_lower"
    ],
    "quality": "approx",
    "pack": "bodyparts3d_extras"
@@ -4916,19 +5242,37 @@
    "name": "Posterior spinal arteries",
    "kind": "vessel",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "posterior_spinal_arteries__L",
+    "posterior_spinal_arteries__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "artery_of_adamkiewicz": {
    "name": "Artery of Adamkiewicz",
    "kind": "vessel",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "artery_of_adamkiewicz"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "watershed_zone": {
    "name": "Watershed zones",
    "kind": "surface_region",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "watershed_zone__L",
+    "watershed_zone__R"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes",
+   "hide_by_default": true
   },
   "external_carotid_artery": {
    "name": "External carotid artery",
@@ -4951,12 +5295,20 @@
     "superior_sagittal_sinus",
     "inferior_sagittal_sinus",
     "straight_sinus",
+    "confluence_of_sinuses",
     "transverse_sinus",
     "sigmoid_sinus",
     "cavernous_sinus",
     "superior_petrosal_sinus",
     "inferior_petrosal_sinus",
     "occipital_sinus",
+    "great_cerebral_vein",
+    "internal_cerebral_vein",
+    "basal_vein",
+    "bridging_veins",
+    "superficial_middle_cerebral_vein",
+    "vein_of_trolard",
+    "vein_of_labbe",
     "internal_jugular_vein"
    ]
   },
@@ -4980,7 +5332,7 @@
     "inferior_sagittal_sinus"
    ],
    "quality": "approx",
-   "pack": "nerves_vessels_brainstem"
+   "pack": "added_shapes"
   },
   "straight_sinus": {
    "name": "Straight sinus",
@@ -4991,13 +5343,18 @@
     "straight_sinus"
    ],
    "quality": "approx",
-   "pack": "nerves_vessels_brainstem"
+   "pack": "added_shapes"
   },
   "confluence_of_sinuses": {
    "name": "Confluence of sinuses",
    "kind": "vessel",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "confluence_of_sinuses"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "transverse_sinus": {
    "name": "Transverse sinus",
@@ -5067,50 +5424,91 @@
    "meshes": [
     "occipital_sinus"
    ],
-   "quality": "approx",
-   "pack": "nerves_vessels_brainstem"
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "great_cerebral_vein": {
    "name": "Great cerebral vein",
    "kind": "vessel",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "great_cerebral_vein"
+   ],
+   "quality": "approx",
+   "pack": "added_shapes"
   },
   "internal_cerebral_vein": {
    "name": "Internal cerebral vein",
    "kind": "vessel",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "internal_cerebral_vein__L",
+    "internal_cerebral_vein__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "basal_vein": {
    "name": "Basal vein",
    "kind": "vessel",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "basal_vein__L",
+    "basal_vein__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "bridging_veins": {
    "name": "Bridging veins",
    "kind": "vessel",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "bridging_veins__L",
+    "bridging_veins__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "superficial_middle_cerebral_vein": {
    "name": "Superficial middle cerebral vein",
    "kind": "vessel",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "superficial_middle_cerebral_vein__L",
+    "superficial_middle_cerebral_vein__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "vein_of_trolard": {
    "name": "Superior anastomotic vein",
    "kind": "vessel",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "vein_of_trolard__L",
+    "vein_of_trolard__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "vein_of_labbe": {
    "name": "Inferior anastomotic vein",
    "kind": "vessel",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "vein_of_labbe__L",
+    "vein_of_labbe__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "internal_jugular_vein": {
    "name": "Internal jugular vein",
@@ -5162,7 +5560,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cn1_olfactory",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Olfactory bulb has no model of its own. It is a part somewhere inside or on the highlighted Olfactory nerve."
   },
   "olfactory_tract": {
    "name": "Olfactory tract",
@@ -5170,19 +5568,31 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cn1_olfactory",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Olfactory tract has no model of its own. It is a part somewhere inside or on the highlighted Olfactory nerve."
   },
   "lateral_olfactory_stria": {
    "name": "Lateral olfactory stria",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "lateral_olfactory_stria__L",
+    "lateral_olfactory_stria__R"
+   ],
+   "quality": "approx",
+   "pack": "deep_brain"
   },
   "medial_olfactory_stria": {
    "name": "Medial olfactory stria",
    "kind": "solid",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "medial_olfactory_stria__L",
+    "medial_olfactory_stria__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "cn2_optic": {
    "name": "Optic nerve",
@@ -5229,15 +5639,23 @@
     "optic_radiation__R"
    ],
    "quality": "good",
-   "pack": "white_matter_tracts"
+   "pack": "white_matter_tracts",
+   "also_show": [
+    "meyer_loop"
+   ],
+   "also_show_note": "The front loop, which the MRI tractography misses, drawn as a schematic shape."
   },
   "meyer_loop": {
    "name": "Meyer loop",
    "kind": "tract",
    "priority": "step1_core",
-   "status": "inside_bigger_model",
-   "show": "optic_radiation",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "status": "own_model",
+   "meshes": [
+    "meyer_loop__L",
+    "meyer_loop__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "parietal_optic_radiation": {
    "name": "Parietal optic radiation",
@@ -5245,7 +5663,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "optic_radiation",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Parietal optic radiation has no model of its own. It is a part somewhere inside or on the highlighted Optic radiation."
   },
   "cn3_oculomotor": {
    "name": "Oculomotor nerve",
@@ -5289,7 +5707,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cn5_trigeminal",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Trigeminal ganglion has no model of its own. It is a part somewhere inside or on the highlighted Trigeminal nerve."
   },
   "cn5_v1_ophthalmic": {
    "name": "Ophthalmic nerve",
@@ -5357,7 +5775,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "cn7_facial",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Nervus intermedius has no model of its own. It is a part somewhere inside or on the highlighted Facial nerve."
   },
   "geniculate_ganglion": {
    "name": "Geniculate ganglion",
@@ -5365,7 +5783,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cn7_facial",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Geniculate ganglion has no model of its own. It is a part somewhere inside or on the highlighted Facial nerve."
   },
   "chorda_tympani": {
    "name": "Chorda tympani",
@@ -5385,7 +5803,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "cn7_facial",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Greater petrosal nerve has no model of its own. It is a part somewhere inside or on the highlighted Facial nerve."
   },
   "nerve_to_stapedius": {
    "name": "Nerve to stapedius",
@@ -5393,7 +5811,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cn7_facial",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Nerve to stapedius has no model of its own. It is a part somewhere inside or on the highlighted Facial nerve."
   },
   "cn8_vestibulocochlear": {
    "name": "Vestibulocochlear nerve",
@@ -5437,7 +5855,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cochlea",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Spiral ganglion has no model of its own. It is a part somewhere inside or on the highlighted Cochlea."
   },
   "vestibular_ganglion": {
    "name": "Vestibular ganglion",
@@ -5445,7 +5863,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cn8_vestibular_nerve",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Vestibular ganglion has no model of its own. It is a part somewhere inside or on the highlighted Vestibular nerve."
   },
   "cn9_glossopharyngeal": {
    "name": "Glossopharyngeal nerve",
@@ -5465,7 +5883,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "cn9_glossopharyngeal",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Glossopharyngeal ganglia has no model of its own. It is a part somewhere inside or on the highlighted Glossopharyngeal nerve."
   },
   "cn10_vagus": {
    "name": "Vagus nerve",
@@ -5485,7 +5903,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "cn10_vagus",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Vagal ganglia has no model of its own. It is a part somewhere inside or on the highlighted Vagus nerve."
   },
   "superior_laryngeal_nerve": {
    "name": "Superior laryngeal nerve",
@@ -5493,7 +5911,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cn10_vagus",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Superior laryngeal nerve has no model of its own. It is a part somewhere inside or on the highlighted Vagus nerve."
   },
   "recurrent_laryngeal_nerve": {
    "name": "Recurrent laryngeal nerve",
@@ -5501,7 +5919,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cn10_vagus",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Recurrent laryngeal nerve has no model of its own. It is a part somewhere inside or on the highlighted Vagus nerve."
   },
   "cn11_accessory": {
    "name": "Accessory nerve",
@@ -5534,6 +5952,9 @@
    "status": "highlight_group",
    "show": [
     "ciliary_ganglion",
+    "pterygopalatine_ganglion",
+    "submandibular_ganglion",
+    "otic_ganglion",
     "sympathetic_trunk"
    ]
   },
@@ -5553,19 +5974,37 @@
    "name": "Pterygopalatine ganglion",
    "kind": "solid",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "pterygopalatine_ganglion__L",
+    "pterygopalatine_ganglion__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "submandibular_ganglion": {
    "name": "Submandibular ganglion",
    "kind": "solid",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "submandibular_ganglion__L",
+    "submandibular_ganglion__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "otic_ganglion": {
    "name": "Otic ganglion",
    "kind": "solid",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "otic_ganglion__L",
+    "otic_ganglion__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "sympathetic_trunk": {
    "name": "Sympathetic trunk",
@@ -5585,7 +6024,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "sympathetic_trunk",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Superior cervical ganglion has no model of its own. It is a part somewhere inside or on the highlighted Sympathetic trunk."
   },
   "stellate_ganglion": {
    "name": "Stellate ganglion",
@@ -5593,7 +6032,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "sympathetic_trunk",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Stellate ganglion has no model of its own. It is a part somewhere inside or on the highlighted Sympathetic trunk."
   },
   "sense_organs": {
    "name": "Sense organs linked to CNS pathways",
@@ -5602,6 +6041,7 @@
    "status": "highlight_group",
    "show": [
     "eyeball",
+    "olfactory_epithelium",
     "cochlea",
     "semicircular_canals",
     "malleus",
@@ -5639,7 +6079,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "eyeball",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Fovea centralis has no model of its own. It is a part somewhere inside or on the highlighted Eyeball."
   },
   "optic_disc": {
    "name": "Optic disc",
@@ -5647,13 +6087,19 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "eyeball",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Optic disc has no model of its own. It is a part somewhere inside or on the highlighted Eyeball."
   },
   "olfactory_epithelium": {
    "name": "Olfactory epithelium",
    "kind": "surface_region",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "own_model",
+   "meshes": [
+    "olfactory_epithelium__L",
+    "olfactory_epithelium__R"
+   ],
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "cochlea": {
    "name": "Cochlea",
@@ -5673,7 +6119,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "cochlea",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Organ of Corti has no model of its own. It is a part somewhere inside or on the highlighted Cochlea."
   },
   "semicircular_canals": {
    "name": "Semicircular canals",
@@ -5693,7 +6139,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "semicircular_canals",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Utricle has no model of its own. It is a part somewhere inside or on the highlighted Semicircular canals."
   },
   "saccule": {
    "name": "Saccule",
@@ -5701,7 +6147,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "semicircular_canals",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Saccule has no model of its own. It is a part somewhere inside or on the highlighted Semicircular canals."
   },
   "malleus": {
    "name": "Malleus",
@@ -5842,7 +6288,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "spinal_cord",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Anterior median fissure has no model of its own. It is a part somewhere inside or on the highlighted Spinal cord."
   },
   "posterior_median_sulcus": {
    "name": "Posterior median sulcus",
@@ -5850,7 +6296,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "spinal_cord",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Posterior median sulcus has no model of its own. It is a part somewhere inside or on the highlighted Spinal cord."
   },
   "spinal_gray_matter": {
    "name": "Spinal cord gray matter",
@@ -5859,10 +6305,8 @@
    "status": "highlight_group",
    "show": [
     "dorsal_horn",
-    "spinal_cord_thoracic",
-    "spinal_cord_sacral",
-    "ventral_horn",
-    "spinal_intermediate_zone"
+    "spinal_intermediate_zone",
+    "ventral_horn"
    ]
   },
   "dorsal_horn": {
@@ -5883,7 +6327,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "dorsal_horn",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Substantia gelatinosa has no model of its own. It is a part somewhere inside or on the highlighted Dorsal horn."
   },
   "nucleus_proprius": {
    "name": "Nucleus proprius",
@@ -5891,7 +6335,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "dorsal_horn",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Nucleus proprius has no model of its own. It is a part somewhere inside or on the highlighted Dorsal horn."
   },
   "clarke_nucleus": {
    "name": "Clarke nucleus",
@@ -5899,7 +6343,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "spinal_intermediate_zone",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Clarke nucleus has no model of its own. It is a part somewhere inside or on the highlighted Intermediate gray zone of spinal cord."
   },
   "lateral_horn": {
    "name": "Lateral horn",
@@ -5907,7 +6351,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "spinal_intermediate_zone",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Lateral horn has no model of its own. It is a part somewhere inside or on the highlighted Intermediate gray zone of spinal cord."
   },
   "intermediolateral_nucleus": {
    "name": "Intermediolateral cell column",
@@ -5915,7 +6359,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "spinal_intermediate_zone",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Intermediolateral cell column has no model of its own. It is a part somewhere inside or on the highlighted Intermediate gray zone of spinal cord."
   },
   "ciliospinal_center": {
    "name": "Ciliospinal center of Budge",
@@ -5955,7 +6399,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "ventral_horn",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Phrenic nucleus has no model of its own. It is a part somewhere inside or on the highlighted Ventral horn."
   },
   "spinal_accessory_nucleus": {
    "name": "Spinal accessory nucleus",
@@ -5966,8 +6410,8 @@
     "spinal_accessory_nucleus__L",
     "spinal_accessory_nucleus__R"
    ],
-   "quality": "approx",
-   "pack": "nerves_vessels_brainstem"
+   "quality": "schematic",
+   "pack": "added_shapes"
   },
   "onuf_nucleus": {
    "name": "Onuf nucleus",
@@ -5975,7 +6419,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "ventral_horn",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Onuf nucleus has no model of its own. It is a part somewhere inside or on the highlighted Ventral horn."
   },
   "spinal_border_cells": {
    "name": "Spinal border cells",
@@ -5983,7 +6427,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "spinal_cord",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Spinal border cells has no model of its own. It is a part somewhere inside or on the highlighted Spinal cord."
   },
   "spinal_white_matter": {
    "name": "Spinal cord white matter",
@@ -6072,7 +6516,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "spinal_cord",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Anterior white commissure has no model of its own. It is a part somewhere inside or on the highlighted Spinal cord."
   },
   "lissauer_tract": {
    "name": "Lissauer tract",
@@ -6080,7 +6524,7 @@
    "priority": "step1_core",
    "status": "inside_bigger_model",
    "show": "spinal_cord",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Lissauer tract has no model of its own. It is a part somewhere inside or on the highlighted Spinal cord."
   },
   "fasciculi_proprii": {
    "name": "Fasciculi proprii",
@@ -6088,7 +6532,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "spinal_cord",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Fasciculi proprii has no model of its own. It is a part somewhere inside or on the highlighted Spinal cord."
   },
   "dorsal_root": {
    "name": "Dorsal root",
@@ -6206,7 +6650,8 @@
     "fasciculus_cuneatus",
     "medial_lemniscus",
     "thalamus_vpl",
-    "postcentral_gyrus"
+    "postcentral_gyrus",
+    "paracentral_lobule"
    ],
    "message": "Highlights the related pieces that exist; steps or borders without a model are not shown."
   },
@@ -6248,7 +6693,13 @@
    "name": "Spinomesencephalic tract",
    "kind": "pathway",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "highlight_group",
+   "show": [
+    "spinothalamic_bundle_cord",
+    "periaqueductal_gray",
+    "superior_colliculus"
+   ],
+   "message": "Highlights the related pieces that exist; steps or borders without a model are not shown."
   },
   "dorsal_spinocerebellar_tract": {
    "name": "Dorsal spinocerebellar tract",
@@ -6286,7 +6737,14 @@
    "name": "Rostral spinocerebellar tract",
    "kind": "pathway",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "highlight_group",
+   "show": [
+    "spinal_cord_cervical",
+    "inferior_cerebellar_peduncle",
+    "superior_cerebellar_peduncle",
+    "cerebellar_anterior_lobe"
+   ],
+   "message": "Highlights the related pieces that exist; steps or borders without a model are not shown."
   },
   "lateral_corticospinal_tract": {
    "name": "Lateral corticospinal tract",
@@ -6366,7 +6824,7 @@
    "priority": "course_detail",
    "status": "inside_bigger_model",
    "show": "mlf_spinal",
-   "message": "Not modelled on its own. It lies inside or on the highlighted structure."
+   "message": "Medial vestibulospinal tract has no model of its own. It is a part somewhere inside or on the highlighted Medial longitudinal fasciculus, spinal cord part."
   },
   "pontine_reticulospinal_tract": {
    "name": "Pontine reticulospinal tract",
@@ -6380,8 +6838,7 @@
    "quality": "good",
    "pack": "spinal_cord",
    "also_show": [
-    "extra_ventral_reticulospinal_tract",
-    "extra_ventrolateral_reticulospinal_tract"
+    "extra_ventral_reticulospinal_tract"
    ],
    "also_show_note": "Related piece from the same atlas; how it matches this entry is approximate."
   },
@@ -6392,12 +6849,13 @@
    "status": "own_model",
    "meshes": [
     "medullary_reticulospinal_tract__L",
-    "medullary_reticulospinal_tract__R"
+    "medullary_reticulospinal_tract__R",
+    "medullary_reticulospinal_tract_lower__L",
+    "medullary_reticulospinal_tract_lower__R"
    ],
    "quality": "good",
    "pack": "spinal_cord",
    "also_show": [
-    "extra_ventral_reticulospinal_tract",
     "extra_ventrolateral_reticulospinal_tract"
    ],
    "also_show_note": "Related piece from the same atlas; how it matches this entry is approximate."
@@ -6406,7 +6864,13 @@
    "name": "Hypothalamospinal tract",
    "kind": "pathway",
    "priority": "step1_core",
-   "status": "missing"
+   "status": "highlight_group",
+   "show": [
+    "hypothalamus_paraventricular",
+    "hypothalamus_posterior",
+    "spinal_cord_thoracic"
+   ],
+   "message": "Highlights the related pieces that exist; steps or borders without a model are not shown."
   },
   "descending_pain_control": {
    "name": "Descending pain control pathway",
@@ -6433,7 +6897,11 @@
    "name": "Dorsal trigeminothalamic tract",
    "kind": "pathway",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "highlight_group",
+   "show": [
+    "thalamus_vpm"
+   ],
+   "message": "Highlights the related pieces that exist; steps or borders without a model are not shown."
   },
   "visual_pathway": {
    "name": "Visual pathway",
@@ -6447,7 +6915,8 @@
     "optic_tract",
     "lateral_geniculate_nucleus",
     "optic_radiation",
-    "calcarine_sulcus"
+    "calcarine_sulcus",
+    "meyer_loop"
    ],
    "message": "Highlights the related pieces that exist; steps or borders without a model are not shown."
   },
@@ -6551,19 +7020,40 @@
    "name": "Interposed nuclei to red nucleus pathway",
    "kind": "pathway",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "highlight_group",
+   "show": [
+    "globose_nucleus",
+    "emboliform_nucleus",
+    "superior_cerebellar_peduncle",
+    "red_nucleus"
+   ],
+   "message": "Highlights the related pieces that exist; steps or borders without a model are not shown."
   },
   "fastigial_projection": {
    "name": "Fastigial projection",
    "kind": "pathway",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "highlight_group",
+   "show": [
+    "fastigial_nucleus",
+    "inferior_cerebellar_peduncle",
+    "extra_vestibular_nuclei"
+   ],
+   "message": "Highlights the related pieces that exist; steps or borders without a model are not shown."
   },
   "vestibulocerebellar_tract": {
    "name": "Vestibulocerebellar tract",
    "kind": "pathway",
    "priority": "course_detail",
-   "status": "missing"
+   "status": "highlight_group",
+   "show": [
+    "cn8_vestibular_nerve",
+    "extra_vestibular_nuclei",
+    "inferior_cerebellar_peduncle",
+    "flocculus",
+    "nodulus"
+   ],
+   "message": "Highlights the related pieces that exist; steps or borders without a model are not shown."
   },
   "direct_pathway": {
    "name": "Basal ganglia direct pathway",
@@ -8322,7 +8812,7 @@
    "pack": "deep_brain",
    "source": "planum_nextbrain",
    "quality": "good",
-   "note": ""
+   "note": "Left and right differ in size in the source atlas."
   },
   "fastigial_nucleus__R": {
    "id": "fastigial_nucleus",
@@ -8330,7 +8820,7 @@
    "pack": "deep_brain",
    "source": "planum_nextbrain",
    "quality": "good",
-   "note": ""
+   "note": "Left and right differ in size in the source atlas."
   },
   "superior_cerebellar_peduncle__L": {
    "id": "superior_cerebellar_peduncle",
@@ -8572,22 +9062,6 @@
    "quality": "approx",
    "note": ""
   },
-  "falx_cerebri": {
-   "id": "falx_cerebri",
-   "side": "midline",
-   "pack": "nerves_vessels_brainstem",
-   "source": "zanatomy",
-   "quality": "approx",
-   "note": ""
-  },
-  "tentorium_cerebelli": {
-   "id": "tentorium_cerebelli",
-   "side": "midline",
-   "pack": "nerves_vessels_brainstem",
-   "source": "zanatomy",
-   "quality": "approx",
-   "note": ""
-  },
   "internal_carotid_artery__L": {
    "id": "internal_carotid_artery",
    "side": "left",
@@ -8626,7 +9100,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy",
    "quality": "approx",
-   "note": ""
+   "note": "Only the first part of the artery; the branches over the skull are not in the source."
   },
   "middle_meningeal_artery__R": {
    "id": "middle_meningeal_artery",
@@ -8634,7 +9108,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy",
    "quality": "approx",
-   "note": ""
+   "note": "Only the first part of the artery; the branches over the skull are not in the source."
   },
   "anterior_cerebral_artery__L": {
    "id": "anterior_cerebral_artery",
@@ -8682,7 +9156,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy",
    "quality": "approx",
-   "note": ""
+   "note": "Only the first few millimeters; the source stops where the branches enter the brain."
   },
   "lenticulostriate_arteries__R": {
    "id": "lenticulostriate_arteries",
@@ -8690,7 +9164,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy",
    "quality": "approx",
-   "note": ""
+   "note": "Only the first few millimeters; the source stops where the branches enter the brain."
   },
   "posterior_communicating_artery__L": {
    "id": "posterior_communicating_artery",
@@ -8820,22 +9294,6 @@
    "quality": "approx",
    "note": ""
   },
-  "inferior_sagittal_sinus": {
-   "id": "inferior_sagittal_sinus",
-   "side": "midline",
-   "pack": "nerves_vessels_brainstem",
-   "source": "zanatomy",
-   "quality": "approx",
-   "note": ""
-  },
-  "straight_sinus": {
-   "id": "straight_sinus",
-   "side": "midline",
-   "pack": "nerves_vessels_brainstem",
-   "source": "zanatomy",
-   "quality": "approx",
-   "note": ""
-  },
   "transverse_sinus__L": {
    "id": "transverse_sinus",
    "side": "left",
@@ -8911,14 +9369,6 @@
   "inferior_petrosal_sinus__R": {
    "id": "inferior_petrosal_sinus",
    "side": "right",
-   "pack": "nerves_vessels_brainstem",
-   "source": "zanatomy",
-   "quality": "approx",
-   "note": ""
-  },
-  "occipital_sinus": {
-   "id": "occipital_sinus",
-   "side": "midline",
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy",
    "quality": "approx",
@@ -9010,7 +9460,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy",
    "quality": "approx",
-   "note": ""
+   "note": "The nerve from the side of the pons to its three divisions."
   },
   "cn5_trigeminal__R": {
    "id": "cn5_trigeminal",
@@ -9018,7 +9468,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy",
    "quality": "approx",
-   "note": ""
+   "note": "The nerve from the side of the pons to its three divisions."
   },
   "cn5_v1_ophthalmic__L": {
    "id": "cn5_v1_ophthalmic",
@@ -9186,7 +9636,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy",
    "quality": "approx",
-   "note": ""
+   "note": "Shown down to the upper chest on both sides."
   },
   "cn10_vagus__R": {
    "id": "cn10_vagus",
@@ -9194,7 +9644,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy",
    "quality": "approx",
-   "note": ""
+   "note": "Shown down to the upper chest on both sides."
   },
   "cn11_accessory__L": {
    "id": "cn11_accessory",
@@ -9354,7 +9804,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy_fitted",
    "quality": "approx",
-   "note": ""
+   "note": "Moved a few millimeters to fit the MRI template."
   },
   "superior_colliculus__R": {
    "id": "superior_colliculus",
@@ -9362,7 +9812,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy_fitted",
    "quality": "approx",
-   "note": ""
+   "note": "Moved a few millimeters to fit the MRI template."
   },
   "inferior_colliculus__L": {
    "id": "inferior_colliculus",
@@ -9370,7 +9820,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy_fitted",
    "quality": "approx",
-   "note": ""
+   "note": "Moved a few millimeters to fit the MRI template."
   },
   "inferior_colliculus__R": {
    "id": "inferior_colliculus",
@@ -9378,7 +9828,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy_fitted",
    "quality": "approx",
-   "note": ""
+   "note": "Moved a few millimeters to fit the MRI template."
   },
   "crus_cerebri__L": {
    "id": "crus_cerebri",
@@ -9522,7 +9972,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy_fitted",
    "quality": "approx",
-   "note": "Simple shape showing position, not true outline."
+   "note": "Simple shape showing position, not true outline. Moved a few millimeters to fit the MRI template."
   },
   "superior_salivatory_nucleus__R": {
    "id": "superior_salivatory_nucleus",
@@ -9530,7 +9980,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy_fitted",
    "quality": "approx",
-   "note": "Simple shape showing position, not true outline."
+   "note": "Simple shape showing position, not true outline. Moved a few millimeters to fit the MRI template."
   },
   "hypoglossal_nucleus__L": {
    "id": "hypoglossal_nucleus",
@@ -9602,7 +10052,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy_fitted",
    "quality": "approx",
-   "note": "Simple shape showing position, not true outline."
+   "note": "Simple shape showing position, not true outline. Moved a few millimeters to fit the MRI template."
   },
   "inferior_salivatory_nucleus__R": {
    "id": "inferior_salivatory_nucleus",
@@ -9610,7 +10060,7 @@
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy_fitted",
    "quality": "approx",
-   "note": "Simple shape showing position, not true outline."
+   "note": "Simple shape showing position, not true outline. Moved a few millimeters to fit the MRI template."
   },
   "dorsal_cochlear_nucleus__L": {
    "id": "dorsal_cochlear_nucleus",
@@ -9638,22 +10088,6 @@
   },
   "ventral_cochlear_nucleus__R": {
    "id": "ventral_cochlear_nucleus",
-   "side": "right",
-   "pack": "nerves_vessels_brainstem",
-   "source": "zanatomy_fitted",
-   "quality": "approx",
-   "note": "Simple shape showing position, not true outline."
-  },
-  "spinal_accessory_nucleus__L": {
-   "id": "spinal_accessory_nucleus",
-   "side": "left",
-   "pack": "nerves_vessels_brainstem",
-   "source": "zanatomy_fitted",
-   "quality": "approx",
-   "note": "Simple shape showing position, not true outline."
-  },
-  "spinal_accessory_nucleus__R": {
-   "id": "spinal_accessory_nucleus",
    "side": "right",
    "pack": "nerves_vessels_brainstem",
    "source": "zanatomy_fitted",
@@ -9876,29 +10310,13 @@
    "quality": "good",
    "note": "From MRI tractography (average of 1,065 people); core of the bundle."
   },
-  "extreme_capsule__L": {
-   "id": "extreme_capsule",
-   "side": "left",
-   "pack": "white_matter_tracts",
-   "source": "hcp1065",
-   "quality": "good",
-   "note": "From MRI tractography (average of 1,065 people); core of the bundle."
-  },
-  "extreme_capsule__R": {
-   "id": "extreme_capsule",
-   "side": "right",
-   "pack": "white_matter_tracts",
-   "source": "hcp1065",
-   "quality": "good",
-   "note": "From MRI tractography (average of 1,065 people); core of the bundle."
-  },
   "optic_radiation__L": {
    "id": "optic_radiation",
    "side": "left",
    "pack": "white_matter_tracts",
    "source": "hcp1065",
    "quality": "good",
-   "note": "From MRI tractography (average of 1,065 people); core of the bundle."
+   "note": "From MRI tractography (average of 1,065 people); core of the bundle. Meyer loop is missing in the source and is added as a separate schematic shape."
   },
   "optic_radiation__R": {
    "id": "optic_radiation",
@@ -9906,7 +10324,7 @@
    "pack": "white_matter_tracts",
    "source": "hcp1065",
    "quality": "good",
-   "note": "From MRI tractography (average of 1,065 people); core of the bundle."
+   "note": "From MRI tractography (average of 1,065 people); core of the bundle. Meyer loop is missing in the source and is added as a separate schematic shape."
   },
   "medial_lemniscus__L": {
    "id": "medial_lemniscus",
@@ -9914,7 +10332,7 @@
    "pack": "white_matter_tracts",
    "source": "hcp1065",
    "quality": "good",
-   "note": "From MRI tractography (average of 1,065 people); core of the bundle."
+   "note": "From MRI tractography; cut at the thalamus, where the lemniscus ends."
   },
   "medial_lemniscus__R": {
    "id": "medial_lemniscus",
@@ -9922,7 +10340,7 @@
    "pack": "white_matter_tracts",
    "source": "hcp1065",
    "quality": "good",
-   "note": "From MRI tractography (average of 1,065 people); core of the bundle."
+   "note": "From MRI tractography; cut at the thalamus, where the lemniscus ends."
   },
   "middle_cerebellar_peduncle__L": {
    "id": "middle_cerebellar_peduncle",
@@ -9978,7 +10396,7 @@
    "pack": "white_matter_tracts",
    "source": "hcp1065",
    "quality": "good",
-   "note": "Named by the side of the source atlas; crosses the midline."
+   "note": "Named by its thalamic side. It crosses the midline, so its cerebellar end is on the opposite side."
   },
   "dentatorubrothalamic_tract__R": {
    "id": "dentatorubrothalamic_tract",
@@ -9986,7 +10404,7 @@
    "pack": "white_matter_tracts",
    "source": "hcp1065",
    "quality": "good",
-   "note": "Named by the side of the source atlas; crosses the midline."
+   "note": "Named by its thalamic side. It crosses the midline, so its cerebellar end is on the opposite side."
   },
   "ansa_lenticularis__L": {
    "id": "ansa_lenticularis",
@@ -10010,7 +10428,7 @@
    "pack": "white_matter_tracts",
    "source": "hcp1065",
    "quality": "approx",
-   "note": "From MRI tractography; only 14 streamlines per side."
+   "note": "From MRI tractography; only 14 streamlines per side, and the front end stops short of the septal area."
   },
   "medial_forebrain_bundle__R": {
    "id": "medial_forebrain_bundle",
@@ -10018,7 +10436,7 @@
    "pack": "white_matter_tracts",
    "source": "hcp1065",
    "quality": "approx",
-   "note": "From MRI tractography; only 14 streamlines per side."
+   "note": "From MRI tractography; only 14 streamlines per side, and the front end stops short of the septal area."
   },
   "lenticular_fasciculus__L": {
    "id": "lenticular_fasciculus",
@@ -10058,7 +10476,7 @@
    "pack": "spinal_cord",
    "source": "pam50",
    "quality": "good",
-   "note": ""
+   "note": "Cut at the sixth thoracic level; the source atlas runs it down the whole cord."
   },
   "fasciculus_cuneatus__R": {
    "id": "fasciculus_cuneatus",
@@ -10066,7 +10484,7 @@
    "pack": "spinal_cord",
    "source": "pam50",
    "quality": "good",
-   "note": ""
+   "note": "Cut at the sixth thoracic level; the source atlas runs it down the whole cord."
   },
   "lateral_corticospinal_tract__L": {
    "id": "lateral_corticospinal_tract",
@@ -10154,7 +10572,7 @@
    "pack": "spinal_cord",
    "source": "pam50",
    "quality": "good",
-   "note": ""
+   "note": "Cut at the sixth thoracic level; the source atlas runs it down the whole cord."
   },
   "tectospinal_tract__R": {
    "id": "tectospinal_tract",
@@ -10162,7 +10580,7 @@
    "pack": "spinal_cord",
    "source": "pam50",
    "quality": "good",
-   "note": ""
+   "note": "Cut at the sixth thoracic level; the source atlas runs it down the whole cord."
   },
   "pontine_reticulospinal_tract__L": {
    "id": "pontine_reticulospinal_tract",
@@ -10186,7 +10604,7 @@
    "pack": "spinal_cord",
    "source": "pam50",
    "quality": "good",
-   "note": "Source name: lateral reticulospinal tract; stops in the upper thoracic cord."
+   "note": "Source name: lateral reticulospinal tract; the part below the upper thoracic cord is a schematic continuation."
   },
   "medullary_reticulospinal_tract__R": {
    "id": "medullary_reticulospinal_tract",
@@ -10194,7 +10612,7 @@
    "pack": "spinal_cord",
    "source": "pam50",
    "quality": "good",
-   "note": "Source name: lateral reticulospinal tract; stops in the upper thoracic cord."
+   "note": "Source name: lateral reticulospinal tract; the part below the upper thoracic cord is a schematic continuation."
   },
   "ventral_horn__L": {
    "id": "ventral_horn",
@@ -10300,22 +10718,6 @@
    "quality": "approx",
    "note": ""
   },
-  "thalamoperforating_arteries__L": {
-   "id": "thalamoperforating_arteries",
-   "side": "left",
-   "pack": "bodyparts3d_extras",
-   "source": "bodyparts3d",
-   "quality": "approx",
-   "note": ""
-  },
-  "thalamoperforating_arteries__R": {
-   "id": "thalamoperforating_arteries",
-   "side": "right",
-   "pack": "bodyparts3d_extras",
-   "source": "bodyparts3d",
-   "quality": "approx",
-   "note": ""
-  },
   "thalamogeniculate_arteries__L": {
    "id": "thalamogeniculate_arteries",
    "side": "left",
@@ -10338,7 +10740,7 @@
    "pack": "bodyparts3d_extras",
    "source": "bodyparts3d",
    "quality": "approx",
-   "note": ""
+   "note": "The source artery stops in the upper neck; the part below is a schematic continuation."
   },
   "superior_colliculus_brachium__L": {
    "id": "superior_colliculus_brachium",
@@ -10532,22 +10934,6 @@
    "quality": "good",
    "note": "Whole nucleus; compacta and reticulata are not separated."
   },
-  "extra_vestibular_nuclei__L": {
-   "id": "extra_vestibular_nuclei",
-   "side": "left",
-   "pack": "nerves_vessels_brainstem",
-   "source": "zanatomy_fitted",
-   "quality": "approx",
-   "note": "Simple shape showing position, not true outline."
-  },
-  "extra_vestibular_nuclei__R": {
-   "id": "extra_vestibular_nuclei",
-   "side": "right",
-   "pack": "nerves_vessels_brainstem",
-   "source": "zanatomy_fitted",
-   "quality": "approx",
-   "note": "Simple shape showing position, not true outline."
-  },
   "spinothalamic_bundle_cord__L": {
    "id": "spinothalamic_bundle_cord",
    "side": "left",
@@ -10618,7 +11004,7 @@
    "pack": "spinal_cord",
    "source": "pam50",
    "quality": "good",
-   "note": "Medial longitudinal fasciculus in the cord."
+   "note": "Medial longitudinal fasciculus in the cord, cut at the sixth thoracic level."
   },
   "mlf_spinal__R": {
    "id": "mlf_spinal",
@@ -10626,7 +11012,7 @@
    "pack": "spinal_cord",
    "source": "pam50",
    "quality": "good",
-   "note": "Medial longitudinal fasciculus in the cord."
+   "note": "Medial longitudinal fasciculus in the cord, cut at the sixth thoracic level."
   },
   "spino_olivary_tract__L": {
    "id": "spino_olivary_tract",
@@ -11363,6 +11749,1195 @@
    "source": "planum_cortex",
    "quality": "good",
    "note": "Rest of the cortical surface, named as in the Destrieux atlas."
+  },
+  "hypothalamus_anterior__L": {
+   "id": "hypothalamus_anterior",
+   "side": "left",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "Atlas label.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "hypothalamus_anterior__R": {
+   "id": "hypothalamus_anterior",
+   "side": "right",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "Atlas label.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "hypothalamus_dorsomedial__L": {
+   "id": "hypothalamus_dorsomedial",
+   "side": "left",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "Atlas label.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "hypothalamus_dorsomedial__R": {
+   "id": "hypothalamus_dorsomedial",
+   "side": "right",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "Atlas label.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "thalamic_fasciculus__L": {
+   "id": "thalamic_fasciculus",
+   "side": "left",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "Atlas label.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "thalamic_fasciculus__R": {
+   "id": "thalamic_fasciculus",
+   "side": "right",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "Atlas label.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "lateral_olfactory_stria__L": {
+   "id": "lateral_olfactory_stria",
+   "side": "left",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "Atlas label.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "lateral_olfactory_stria__R": {
+   "id": "lateral_olfactory_stria",
+   "side": "right",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "Atlas label.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "external_capsule__L": {
+   "id": "external_capsule",
+   "side": "left",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "White matter between the putamen and claustrum labels.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain",
+    "https://en.wikipedia.org/wiki/External_capsule"
+   ]
+  },
+  "external_capsule__R": {
+   "id": "external_capsule",
+   "side": "right",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "White matter between the putamen and claustrum labels.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain",
+    "https://en.wikipedia.org/wiki/External_capsule"
+   ]
+  },
+  "suprasellar_cistern": {
+   "id": "suprasellar_cistern",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "The fluid bright on the MRI template, cut off at the borders with its neighbours.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Subarachnoid_cisterns"
+   ]
+  },
+  "interpeduncular_cistern": {
+   "id": "interpeduncular_cistern",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "The fluid bright on the MRI template, cut off at the borders with its neighbours.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Subarachnoid_cisterns"
+   ]
+  },
+  "prepontine_cistern": {
+   "id": "prepontine_cistern",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "The fluid bright on the MRI template, cut off at the borders with its neighbours.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Subarachnoid_cisterns"
+   ]
+  },
+  "cisterna_magna": {
+   "id": "cisterna_magna",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "The fluid bright on the MRI template, cut off at the borders with its neighbours.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Subarachnoid_cisterns"
+   ]
+  },
+  "quadrigeminal_cistern": {
+   "id": "quadrigeminal_cistern",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "The fluid bright on the MRI template, cut off at the borders with its neighbours.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Subarachnoid_cisterns"
+   ]
+  },
+  "ambient_cistern__L": {
+   "id": "ambient_cistern",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "The fluid beside the midbrain on the MRI template.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Subarachnoid_cisterns"
+   ]
+  },
+  "cerebellopontine_angle__L": {
+   "id": "cerebellopontine_angle",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "The fluid in the angle between pons and cerebellum on the MRI template.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Cerebellopontine_angle"
+   ]
+  },
+  "ambient_cistern__R": {
+   "id": "ambient_cistern",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "The fluid beside the midbrain on the MRI template.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Subarachnoid_cisterns"
+   ]
+  },
+  "cerebellopontine_angle__R": {
+   "id": "cerebellopontine_angle",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "The fluid in the angle between pons and cerebellum on the MRI template.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Cerebellopontine_angle"
+   ]
+  },
+  "subarachnoid_space": {
+   "id": "subarachnoid_space",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "All the bright fluid outside the ventricles on the MRI template (brain part only).",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/"
+   ]
+  },
+  "pia_mater": {
+   "id": "pia_mater",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "Outline of the brain on the MRI template plus the cord surface; the real membrane hugs every fold.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/",
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself"
+   ]
+  },
+  "lumbar_cistern": {
+   "id": "lumbar_cistern",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Tapered sac from the tip of the cord to the second sacral level, along the cauda equina model.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Subarachnoid_cisterns",
+    "https://en.wikipedia.org/wiki/Filum_terminale"
+   ]
+  },
+  "filum_terminale": {
+   "id": "filum_terminale",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Thread from the tip of the cord to the coccyx.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Filum_terminale"
+   ]
+  },
+  "arachnoid_mater": {
+   "id": "arachnoid_mater",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Smooth envelope of the brain and its fluid on the MRI template, plus a sleeve around the cord down to the second sacral level.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/",
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself"
+   ]
+  },
+  "epidural_space": {
+   "id": "epidural_space",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Sleeve outside the spinal dura. In the skull this is only a potential space, so nothing is drawn there.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/"
+   ]
+  },
+  "subdural_space": {
+   "id": "subdural_space",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Thin layer just outside the arachnoid over the top of the brain. It is only a potential space and is drawn thicker than life.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/"
+   ]
+  },
+  "denticulate_ligament__L": {
+   "id": "denticulate_ligament",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Strip along the side of the cord with 19 points reaching the dura between the nerve roots.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denticulate_ligaments"
+   ]
+  },
+  "denticulate_ligament__R": {
+   "id": "denticulate_ligament",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Strip along the side of the cord with 19 points reaching the dura between the nerve roots.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denticulate_ligaments"
+   ]
+  },
+  "great_cerebral_vein": {
+   "id": "great_cerebral_vein",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "Drawn along the dark vein on the MRI template, under and behind the splenium.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Great_cerebral_vein"
+   ]
+  },
+  "straight_sinus": {
+   "id": "straight_sinus",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "Drawn along the dark sinus on the MRI template.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://www.ncbi.nlm.nih.gov/books/NBK482257/"
+   ]
+  },
+  "internal_cerebral_vein__L": {
+   "id": "internal_cerebral_vein",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Back half follows the dark vein on the MRI template; front half set by hand in the roof of the third ventricle.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Internal_cerebral_veins"
+   ]
+  },
+  "basal_vein__L": {
+   "id": "basal_vein",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the anterior perforated substance around the midbrain to the great cerebral vein, kept in the fluid spaces.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basal_vein"
+   ]
+  },
+  "superficial_middle_cerebral_vein__L": {
+   "id": "superficial_middle_cerebral_vein",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Along the lateral sulcus to the cavernous sinus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superficial_middle_cerebral_vein"
+   ]
+  },
+  "vein_of_trolard__L": {
+   "id": "vein_of_trolard",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the lateral sulcus over the parietal lobe to the superior sagittal sinus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_anastomotic_vein"
+   ]
+  },
+  "vein_of_labbe__L": {
+   "id": "vein_of_labbe",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Across the side of the temporal lobe to the transverse sinus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inferior_anastomotic_vein"
+   ]
+  },
+  "bridging_veins__L": {
+   "id": "bridging_veins",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Six example veins from the surface of the brain to the superior sagittal sinus; number and spacing vary.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK482257/"
+   ]
+  },
+  "internal_cerebral_vein__R": {
+   "id": "internal_cerebral_vein",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Back half follows the dark vein on the MRI template; front half set by hand in the roof of the third ventricle.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Internal_cerebral_veins"
+   ]
+  },
+  "basal_vein__R": {
+   "id": "basal_vein",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the anterior perforated substance around the midbrain to the great cerebral vein, kept in the fluid spaces.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basal_vein"
+   ]
+  },
+  "superficial_middle_cerebral_vein__R": {
+   "id": "superficial_middle_cerebral_vein",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Along the lateral sulcus to the cavernous sinus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superficial_middle_cerebral_vein"
+   ]
+  },
+  "vein_of_trolard__R": {
+   "id": "vein_of_trolard",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the lateral sulcus over the parietal lobe to the superior sagittal sinus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_anastomotic_vein"
+   ]
+  },
+  "vein_of_labbe__R": {
+   "id": "vein_of_labbe",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Across the side of the temporal lobe to the transverse sinus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inferior_anastomotic_vein"
+   ]
+  },
+  "bridging_veins__R": {
+   "id": "bridging_veins",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Six example veins from the surface of the brain to the superior sagittal sinus; number and spacing vary.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK482257/"
+   ]
+  },
+  "confluence_of_sinuses": {
+   "id": "confluence_of_sinuses",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Placed where the superior sagittal, straight and transverse sinuses meet.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Confluence_of_sinuses"
+   ]
+  },
+  "arachnoid_granulations": {
+   "id": "arachnoid_granulations",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Twenty small buds beside the superior sagittal sinus; number and size vary between people.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/",
+    "https://en.wikipedia.org/wiki/Arachnoid_granulation"
+   ]
+  },
+  "falx_cerebri": {
+   "id": "falx_cerebri",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "Midline sheet with its free edge just above the corpus callosum of this brain.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/"
+   ]
+  },
+  "inferior_sagittal_sinus": {
+   "id": "inferior_sagittal_sinus",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "Along the free edge of the falx, joining the straight sinus.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK482257/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/"
+   ]
+  },
+  "longitudinal_fissure": {
+   "id": "longitudinal_fissure",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Midline slab filling the gap between the hemispheres down to the corpus callosum.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Longitudinal_fissure"
+   ]
+  },
+  "falx_cerebelli": {
+   "id": "falx_cerebelli",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Small midline sheet along the inside of the occipital bone, below the tentorium.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Falx_cerebelli",
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/"
+   ]
+  },
+  "occipital_sinus": {
+   "id": "occipital_sinus",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Along the attached edge of the falx cerebelli, up to the confluence.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK482257/",
+    "https://en.wikipedia.org/wiki/Occipital_sinus"
+   ]
+  },
+  "tentorium_cerebelli": {
+   "id": "tentorium_cerebelli",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "mni_template",
+   "quality": "approx",
+   "note": "Sheet fitted between the cerebrum and cerebellum of the MRI template.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/"
+   ]
+  },
+  "tentorial_notch": {
+   "id": "tentorial_notch",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Line drawn along the free front edge of the tentorium.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tentorial_incisure"
+   ]
+  },
+  "diaphragma_sellae": {
+   "id": "diaphragma_sellae",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Small roof over the pituitary fossa with an opening for the pituitary stalk.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diaphragma_sellae",
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/"
+   ]
+  },
+  "interthalamic_adhesion": {
+   "id": "interthalamic_adhesion",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Oval bridge across the third ventricle where the MRI template shows the thalami touching. It is absent in some people.",
+   "sources": [
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself",
+    "https://en.wikipedia.org/wiki/Interthalamic_adhesion"
+   ]
+  },
+  "ovlt": {
+   "id": "ovlt",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Placed in the lower part of the lamina terminalis; drawn larger than life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vascular_organ_of_lamina_terminalis"
+   ]
+  },
+  "median_eminence": {
+   "id": "median_eminence",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Placed on the tuber cinereum just behind the top of the pituitary stalk.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Median_eminence"
+   ]
+  },
+  "hypothalamus_suprachiasmatic__L": {
+   "id": "hypothalamus_suprachiasmatic",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Marker just above the optic chiasm beside the third ventricle; drawn larger than life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Suprachiasmatic_nucleus",
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "dorsal_longitudinal_fasciculus__L": {
+   "id": "dorsal_longitudinal_fasciculus",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the medial hypothalamus through the periaqueductal gray and the floor of the fourth ventricle to the dorsal vagal nucleus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dorsal_longitudinal_fasciculus"
+   ]
+  },
+  "ventral_amygdalofugal_pathway__L": {
+   "id": "ventral_amygdalofugal_pathway",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the amygdala under the lentiform nucleus to the hypothalamus and septal area, with a branch to the mediodorsal thalamus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ventral_amygdalofugal_pathway"
+   ]
+  },
+  "medial_olfactory_stria__L": {
+   "id": "medial_olfactory_stria",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Short band from the olfactory trigone toward the septal area. Whether it exists as a separate tract in humans is debated.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medial_olfactory_stria"
+   ]
+  },
+  "anterior_perforated_substance__L": {
+   "id": "anterior_perforated_substance",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Patch of the under-surface in front of the optic tract and behind the olfactory trigone.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anterior_perforated_substance",
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself"
+   ]
+  },
+  "hypothalamus_suprachiasmatic__R": {
+   "id": "hypothalamus_suprachiasmatic",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Marker just above the optic chiasm beside the third ventricle; drawn larger than life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Suprachiasmatic_nucleus",
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "dorsal_longitudinal_fasciculus__R": {
+   "id": "dorsal_longitudinal_fasciculus",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the medial hypothalamus through the periaqueductal gray and the floor of the fourth ventricle to the dorsal vagal nucleus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dorsal_longitudinal_fasciculus"
+   ]
+  },
+  "ventral_amygdalofugal_pathway__R": {
+   "id": "ventral_amygdalofugal_pathway",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the amygdala under the lentiform nucleus to the hypothalamus and septal area, with a branch to the mediodorsal thalamus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ventral_amygdalofugal_pathway"
+   ]
+  },
+  "medial_olfactory_stria__R": {
+   "id": "medial_olfactory_stria",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Short band from the olfactory trigone toward the septal area. Whether it exists as a separate tract in humans is debated.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medial_olfactory_stria"
+   ]
+  },
+  "anterior_perforated_substance__R": {
+   "id": "anterior_perforated_substance",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Patch of the under-surface in front of the optic tract and behind the olfactory trigone.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anterior_perforated_substance",
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself"
+   ]
+  },
+  "hypothalamohypophyseal_tract": {
+   "id": "hypothalamohypophyseal_tract",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the supraoptic and paraventricular nuclei down the pituitary stalk to the posterior pituitary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hypothalamohypophyseal_tract"
+   ]
+  },
+  "superior_medullary_velum": {
+   "id": "superior_medullary_velum",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Thin sheet stretched between the two superior cerebellar peduncles, roofing the upper fourth ventricle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Superior_medullary_velum"
+   ]
+  },
+  "posterior_spinal_arteries__L": {
+   "id": "posterior_spinal_arteries",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the posterior inferior cerebellar artery down the back of the cord beside the dorsal roots.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Posterior_spinal_artery"
+   ]
+  },
+  "recurrent_artery_of_heubner__L": {
+   "id": "recurrent_artery_of_heubner",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the anterior cerebral artery beside the anterior communicating artery, turning back toward the anterior perforated substance.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Recurrent_artery_of_Heubner"
+   ]
+  },
+  "labyrinthine_artery__L": {
+   "id": "labyrinthine_artery",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the anterior inferior cerebellar artery beside the eighth nerve to the inner ear.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Labyrinthine_artery"
+   ]
+  },
+  "central_retinal_artery__L": {
+   "id": "central_retinal_artery",
+   "side": "left",
+   "pack": "nerves_vessels_brainstem",
+   "source": "zanatomy",
+   "quality": "approx",
+   "note": "Source model.",
+   "sources": [
+    "Z-Anatomy"
+   ]
+  },
+  "pterygopalatine_ganglion__L": {
+   "id": "pterygopalatine_ganglion",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Placed in the pterygopalatine fossa just below the maxillary nerve; drawn slightly larger than life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pterygopalatine_ganglion"
+   ]
+  },
+  "otic_ganglion__L": {
+   "id": "otic_ganglion",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Placed just below the foramen ovale on the inner side of the mandibular nerve; drawn slightly larger than life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Otic_ganglion"
+   ]
+  },
+  "submandibular_ganglion__L": {
+   "id": "submandibular_ganglion",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Placed below the lingual nerve and above the submandibular gland; drawn slightly larger than life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Submandibular_ganglion"
+   ]
+  },
+  "posterior_spinal_arteries__R": {
+   "id": "posterior_spinal_arteries",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the posterior inferior cerebellar artery down the back of the cord beside the dorsal roots.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Posterior_spinal_artery"
+   ]
+  },
+  "recurrent_artery_of_heubner__R": {
+   "id": "recurrent_artery_of_heubner",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the anterior cerebral artery beside the anterior communicating artery, turning back toward the anterior perforated substance.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Recurrent_artery_of_Heubner"
+   ]
+  },
+  "labyrinthine_artery__R": {
+   "id": "labyrinthine_artery",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. From the anterior inferior cerebellar artery beside the eighth nerve to the inner ear.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Labyrinthine_artery"
+   ]
+  },
+  "central_retinal_artery__R": {
+   "id": "central_retinal_artery",
+   "side": "right",
+   "pack": "nerves_vessels_brainstem",
+   "source": "zanatomy",
+   "quality": "approx",
+   "note": "Source model.",
+   "sources": [
+    "Z-Anatomy"
+   ]
+  },
+  "pterygopalatine_ganglion__R": {
+   "id": "pterygopalatine_ganglion",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Placed in the pterygopalatine fossa just below the maxillary nerve; drawn slightly larger than life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pterygopalatine_ganglion"
+   ]
+  },
+  "otic_ganglion__R": {
+   "id": "otic_ganglion",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Placed just below the foramen ovale on the inner side of the mandibular nerve; drawn slightly larger than life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Otic_ganglion"
+   ]
+  },
+  "submandibular_ganglion__R": {
+   "id": "submandibular_ganglion",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Placed below the lingual nerve and above the submandibular gland; drawn slightly larger than life.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Submandibular_ganglion"
+   ]
+  },
+  "artery_of_adamkiewicz": {
+   "id": "artery_of_adamkiewicz",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Enters on the left at the ninth thoracic level, climbs the cord and makes its hairpin turn into the anterior spinal artery. Side and level vary.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Artery_of_Adamkiewicz"
+   ]
+  },
+  "anterior_spinal_artery_lower": {
+   "id": "anterior_spinal_artery",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Continues the source artery, which stops in the upper neck, down the front of the cord.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anterior_spinal_artery"
+   ]
+  },
+  "central_canal": {
+   "id": "central_canal",
+   "side": "midline",
+   "pack": "nerves_vessels_brainstem",
+   "source": "zanatomy",
+   "quality": "approx",
+   "note": "Source model, straightened with the cord.",
+   "sources": [
+    "Z-Anatomy"
+   ]
+  },
+  "olfactory_epithelium__L": {
+   "id": "olfactory_epithelium",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. The top 2.5 square centimetres of the nasal lining in the source model, under the cribriform plate.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olfactory_epithelium",
+    "Z-Anatomy"
+   ]
+  },
+  "olfactory_epithelium__R": {
+   "id": "olfactory_epithelium",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. The top 2.5 square centimetres of the nasal lining in the source model, under the cribriform plate.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olfactory_epithelium",
+    "Z-Anatomy"
+   ]
+  },
+  "watershed_zone__L": {
+   "id": "watershed_zone",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "arterial_atlas",
+   "quality": "approx",
+   "note": "Strip of cortex along the borders between the anterior, middle and posterior cerebral artery territories of an atlas made from stroke scans.",
+   "sources": [
+    "Liu et al. 2023, Scientific Data (Arterial Atlas)",
+    "https://en.wikipedia.org/wiki/Watershed_area_(medical)"
+   ]
+  },
+  "secondary_somatosensory_cortex__L": {
+   "id": "secondary_somatosensory_cortex",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Patch of the roof of the lateral sulcus next to the lower end of the postcentral gyrus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Secondary_somatosensory_cortex"
+   ]
+  },
+  "watershed_zone__R": {
+   "id": "watershed_zone",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "arterial_atlas",
+   "quality": "approx",
+   "note": "Strip of cortex along the borders between the anterior, middle and posterior cerebral artery territories of an atlas made from stroke scans.",
+   "sources": [
+    "Liu et al. 2023, Scientific Data (Arterial Atlas)",
+    "https://en.wikipedia.org/wiki/Watershed_area_(medical)"
+   ]
+  },
+  "secondary_somatosensory_cortex__R": {
+   "id": "secondary_somatosensory_cortex",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Patch of the roof of the lateral sulcus next to the lower end of the postcentral gyrus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Secondary_somatosensory_cortex"
+   ]
+  },
+  "extreme_capsule__L": {
+   "id": "extreme_capsule",
+   "side": "left",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "White matter just outside the claustrum label, under the insula.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "extra_vestibular_nuclei__L": {
+   "id": "extra_vestibular_nuclei",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Four ovals under the side of the floor of the fourth ventricle: superior (pons), lateral, medial and inferior (medulla).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vestibular_nuclei",
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself"
+   ]
+  },
+  "spinal_accessory_nucleus__L": {
+   "id": "spinal_accessory_nucleus",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Column in the outer part of the ventral horn from C1 to C5.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spinal_accessory_nucleus"
+   ]
+  },
+  "medullary_reticulospinal_tract_lower__L": {
+   "id": "medullary_reticulospinal_tract",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Continues the atlas tract, which stops in the upper thoracic cord, at the same place in the lateral funiculus.",
+   "sources": [
+    "PAM50 atlas (upper part)",
+    "https://en.wikipedia.org/wiki/Reticulospinal_tract"
+   ]
+  },
+  "thalamoperforating_arteries__L": {
+   "id": "thalamoperforating_arteries",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Two example branches from the first part of the posterior cerebral artery up to the inner thalamus.",
+   "sources": [
+    "https://radiopaedia.org/articles/5936"
+   ]
+  },
+  "meyer_loop__L": {
+   "id": "meyer_loop",
+   "side": "left",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Fan from the lateral geniculate nucleus, forward over the temporal horn to about 27 mm behind the temporal pole, then back to the lower bank of the calcarine sulcus.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7965487",
+    "https://en.wikipedia.org/wiki/Optic_radiation"
+   ]
+  },
+  "extreme_capsule__R": {
+   "id": "extreme_capsule",
+   "side": "right",
+   "pack": "deep_brain",
+   "source": "planum_nextbrain",
+   "quality": "approx",
+   "note": "White matter just outside the claustrum label, under the insula.",
+   "sources": [
+    "NextBrain atlas label (Casamitjana et al. 2025) fitted to the MNI152 brain"
+   ]
+  },
+  "extra_vestibular_nuclei__R": {
+   "id": "extra_vestibular_nuclei",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Four ovals under the side of the floor of the fourth ventricle: superior (pons), lateral, medial and inferior (medulla).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vestibular_nuclei",
+    "MNI152 T2 template (Fonov et al. 2011): the bright fluid itself"
+   ]
+  },
+  "spinal_accessory_nucleus__R": {
+   "id": "spinal_accessory_nucleus",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Column in the outer part of the ventral horn from C1 to C5.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spinal_accessory_nucleus"
+   ]
+  },
+  "medullary_reticulospinal_tract_lower__R": {
+   "id": "medullary_reticulospinal_tract",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Continues the atlas tract, which stops in the upper thoracic cord, at the same place in the lateral funiculus.",
+   "sources": [
+    "PAM50 atlas (upper part)",
+    "https://en.wikipedia.org/wiki/Reticulospinal_tract"
+   ]
+  },
+  "thalamoperforating_arteries__R": {
+   "id": "thalamoperforating_arteries",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Two example branches from the first part of the posterior cerebral artery up to the inner thalamus.",
+   "sources": [
+    "https://radiopaedia.org/articles/5936"
+   ]
+  },
+  "meyer_loop__R": {
+   "id": "meyer_loop",
+   "side": "right",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Fan from the lateral geniculate nucleus, forward over the temporal horn to about 27 mm behind the temporal pole, then back to the lower bank of the calcarine sulcus.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7965487",
+    "https://en.wikipedia.org/wiki/Optic_radiation"
+   ]
+  },
+  "circle_of_willis": {
+   "id": "circle_of_willis",
+   "side": "midline",
+   "pack": "nerves_vessels_brainstem",
+   "source": "zanatomy",
+   "quality": "approx",
+   "note": "Copies of the ring segments only, cut from the full artery models.",
+   "sources": [
+    "Z-Anatomy"
+   ]
+  },
+  "spinal_dura_lower": {
+   "id": "spinal_dura",
+   "side": "midline",
+   "pack": "added_shapes",
+   "source": "schematic",
+   "quality": "schematic",
+   "note": "Schematic shape. Carries the dural sac on to the second sacral level around the cauda equina.",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK539882/",
+    "https://en.wikipedia.org/wiki/Subarachnoid_cisterns"
+   ]
   }
  }
 }

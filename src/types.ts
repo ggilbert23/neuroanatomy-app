@@ -73,6 +73,8 @@ export interface ModelEntry {
   message?: string;
   also_show?: string[];
   also_show_note?: string;
+  /** Big layers and overlapping copies: shown only when picked, and see-through. */
+  hide_by_default?: boolean;
 }
 
 export interface MeshInfo {
@@ -80,8 +82,11 @@ export interface MeshInfo {
   side: Side;
   pack: string;
   source: string;
-  quality: 'good' | 'approx';
+  /** schematic = a simple shape drawn from a description. */
+  quality: 'good' | 'approx' | 'schematic';
   note: string;
+  /** Web addresses the shape was drawn from. */
+  sources?: string[];
 }
 
 export interface ModelFile {
