@@ -38,12 +38,18 @@ export function App({ atlas }: { atlas: Atlas }) {
   const [webglFailed, setWebglFailed] = useState(false);
   const stage = useRef<HTMLDivElement>(null);
   const viewer = useRef<Viewer | null>(null);
+  const dissecting = useRef(false);
+  dissecting.current = state.dissecting;
 
   useEffect(() => {
     let created: Viewer;
     try {
       created = new Viewer(stage.current!, atlas, {
         onClick(mesh) {
+          if (dissecting.current) {
+            if (mesh) dispatch({ type: 'remove-mesh', mesh });
+            return;
+          }
           const structure = mesh && structureForMesh(atlas, mesh);
           dispatch(structure ? { type: 'click-mesh', mesh, id: structure.id } : { type: 'clear' });
         },
@@ -102,7 +108,8 @@ export function App({ atlas }: { atlas: Atlas }) {
         event.preventDefault();
         setListOpen(true);
         document.getElementById('structure-search')?.focus();
-      } else if (event.key === 'Escape') dispatch({ type: 'clear' });
+      } else if (event.key === 'Escape') dispatch({ type: dissecting.current ? 'toggle-dissect' : 'clear' });
+      else if (event.key === 'd') dispatch({ type: 'toggle-dissect' });
       else if (event.key === 'h') dispatch({ type: 'hide' });
       else if (event.key === 'i') dispatch({ type: 'isolate' });
       else if (event.key === 't') dispatch({ type: 'fade' });
@@ -128,7 +135,7 @@ export function App({ atlas }: { atlas: Atlas }) {
         onCredits={() => setCreditsOpen(true)}
       />
 
-      <main className="stage">
+      <main className={`stage${state.dissecting ? ' dissecting' : ''}`}>
         <div className="canvas" ref={stage} />
 
         <div className="stage-top">
@@ -156,6 +163,7 @@ export function App({ atlas }: { atlas: Atlas }) {
 
         {hover && hovered && (
           <div className="tooltip" style={{ left: hover.x, top: hover.y }}>
+            {state.dissecting && 'Remove '}
             {hovered.name}
             {hoverSide !== 'midline' && <span> ({hoverSide})</span>}
           </div>
@@ -180,6 +188,20 @@ export function App({ atlas }: { atlas: Atlas }) {
         )}
 
         <div className="stage-bottom">
+          {(state.dissecting || state.hidden.size > 0) && (
+            <div className="dissect-bar" role="status">
+              <span>
+                {state.dissecting && 'Click a structure to remove it. '}
+                {state.hidden.size > 0 && `${state.hidden.size} removed.`}
+              </span>
+              {state.hidden.size > 0 && (
+                <button onClick={() => dispatch({ type: 'restore-hidden' })}>Put all back</button>
+              )}
+              {state.dissecting && (
+                <button onClick={() => dispatch({ type: 'toggle-dissect' })}>Done</button>
+              )}
+            </div>
+          )}
           {state.slice && <SliceBar slice={state.slice} onChange={changeSlice} onLevel={goToLevel} />}
           <Toolbar
             state={state}

@@ -19,6 +19,7 @@ Next time, open Terminal, do the `cd` part of step 3, then step 4.
 
 - Drag to rotate, scroll or pinch to zoom, right-drag to move.
 - Click a structure to select it. Click the background to clear.
+- **Dissect** (D) lets you click structures away one by one to see what is underneath. **Undo** brings back the last one, and **Put all back** restores everything.
 - **Hide** (H), **Transparent** (T), **Isolate** (I) and **Undo** (U) act on the selected structure.
 - **Fade the rest** makes everything else see-through. It turns on by itself when you pick from the list.
 - **Slice** cuts the model in the axial, coronal or sagittal plane. Axial slices have shortcuts to spinal cord levels.

@@ -36,6 +36,8 @@ export interface Visibility {
 export interface ViewState extends Visibility {
   selection: Selection | null;
   ghostOthers: boolean;
+  /** While on, clicking a structure in the scene removes it. */
+  dissecting: boolean;
   slice: Slice | null;
   past: Visibility[];
 }
@@ -49,6 +51,9 @@ export type Action =
   | { type: 'toggle-ghost' }
   | { type: 'toggle-layer'; layer: LayerId }
   | { type: 'hide' }
+  | { type: 'toggle-dissect' }
+  | { type: 'remove-mesh'; mesh: string }
+  | { type: 'restore-hidden' }
   | { type: 'fade' }
   | { type: 'isolate' }
   | { type: 'undo' }
@@ -77,6 +82,7 @@ export const initialState: ViewState = {
   isolated: null,
   selection: null,
   ghostOthers: false,
+  dissecting: false,
   slice: null,
   past: [],
 };
@@ -149,6 +155,16 @@ export function createReducer(atlas: Atlas) {
           selection: null,
           ghostOthers: false,
         });
+      case 'toggle-dissect':
+        // Faded structures turn solid again, so there is something to peel away.
+        return { ...state, dissecting: !state.dissecting, ghostOthers: false };
+      case 'remove-mesh': {
+        const removed = remember(state, { hidden: new Set([...state.hidden, action.mesh]) });
+        // A highlighted target stays highlighted while the layers over it come off.
+        return picked.includes(action.mesh) ? { ...removed, selection: null, ghostOthers: false } : removed;
+      }
+      case 'restore-hidden':
+        return state.hidden.size ? remember(state, { hidden: new Set() }) : state;
       case 'fade': {
         if (!picked.length) return state;
         const faded = new Set(state.faded);
@@ -165,7 +181,7 @@ export function createReducer(atlas: Atlas) {
         return previous ? { ...state, ...previous, past: state.past.slice(0, -1) } : state;
       }
       case 'show-all':
-        return { ...remember(state, snapshot(initialState)), ghostOthers: false, slice: null };
+        return { ...remember(state, snapshot(initialState)), ghostOthers: false, dissecting: false, slice: null };
       case 'slice':
         return { ...state, slice: action.slice };
     }
@@ -186,10 +202,10 @@ export function appearance(atlas: Atlas, state: ViewState): Map<string, MeshAppe
   for (const name of Object.keys(atlas.meshes)) {
     const selected = picked.has(name);
     let look: MeshLook = 'solid';
-    if (state.isolated) {
-      if (!state.isolated.has(name)) look = 'none';
-    } else if (state.hidden.has(name)) {
+    if (state.hidden.has(name)) {
       look = 'none';
+    } else if (state.isolated) {
+      if (!state.isolated.has(name)) look = 'none';
     } else if (!selected && (isOverlapping(atlas, name) || !state.layers[layerOf(atlas, name)])) {
       look = 'none';
     }

@@ -13,6 +13,13 @@ interface Props {
 export function Toolbar({ state, hasPicked, allFaded, dispatch, onZoom, onSlice }: Props) {
   return (
     <div className="toolbar" role="toolbar" aria-label="Dissection tools">
+      <button
+        aria-pressed={state.dissecting}
+        onClick={() => dispatch({ type: 'toggle-dissect' })}
+        title="Click structures to remove them one by one. Shortcut: D"
+      >
+        Dissect
+      </button>
       <button disabled={!hasPicked} onClick={() => dispatch({ type: 'hide' })} title="Shortcut: H">
         Hide
       </button>

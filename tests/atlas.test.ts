@@ -107,6 +107,27 @@ describe('viewing tools', () => {
     expect(lookOf(next, 'putamen__L')).toBe('ghost');
   });
 
+  it('dissects one clicked piece at a time, with undo and put all back', () => {
+    const start = run({ type: 'pick', id: 'putamen' }, { type: 'toggle-dissect' });
+    expect(lookOf(start, 'insula__L')).toBe('solid');
+    const one = reduce(start, { type: 'remove-mesh', mesh: 'insula__L' });
+    const two = reduce(one, { type: 'remove-mesh', mesh: 'claustrum__L' });
+    expect([lookOf(two, 'insula__L'), lookOf(two, 'claustrum__L')]).toEqual(['none', 'none']);
+    expect(lookOf(two, 'insula__R')).toBe('solid');
+    expect(appearance(atlas, two).get('putamen__L')!.selected).toBe(true);
+    expect(lookOf(reduce(two, { type: 'undo' }), 'claustrum__L')).toBe('solid');
+    expect(lookOf(reduce(two, { type: 'restore-hidden' }), 'insula__L')).toBe('solid');
+  });
+
+  it('removes pieces while isolated', () => {
+    const state = run(
+      { type: 'pick', id: 'putamen' },
+      { type: 'isolate' },
+      { type: 'remove-mesh', mesh: 'putamen__L' },
+    );
+    expect([lookOf(state, 'putamen__L'), lookOf(state, 'putamen__R')]).toEqual(['none', 'solid']);
+  });
+
   it('turns transparency on and off', () => {
     const faded = run({ type: 'click-mesh', mesh: 'insula__L', id: 'insula' }, { type: 'fade' });
     expect(lookOf(faded, 'insula__L')).toBe('ghost');
