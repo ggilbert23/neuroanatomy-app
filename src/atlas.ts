@@ -215,6 +215,17 @@ export function isSeeThrough(atlas: Atlas, meshName: string): boolean {
   return modelEntry(atlas, id).hide_by_default === true && !OVERLAPPING_IDS.has(id);
 }
 
+/** See-through pieces that are structures in their own right, not a wrapping or a space around others. */
+const CLICKABLE_SEE_THROUGH = new Set([
+  'circle_of_willis',
+  'secondary_somatosensory_cortex',
+  'watershed_zone',
+]);
+
+/** A membrane around everything would catch every click meant for what lies inside. */
+export const catchesClicks = (atlas: Atlas, meshName: string): boolean =>
+  !isSeeThrough(atlas, meshName) || CLICKABLE_SEE_THROUGH.has(atlas.meshes[meshName].id);
+
 export const isSchematic = (atlas: Atlas, id: string): boolean =>
   (modelEntry(atlas, id).meshes ?? []).some((mesh) => atlas.meshes[mesh].quality === 'schematic');
 

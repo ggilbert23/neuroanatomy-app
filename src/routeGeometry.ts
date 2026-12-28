@@ -43,7 +43,7 @@ const SPOTS: Record<string, { across?: number; up?: number; back?: number; near?
   midbrain: { across: 0.55, up: 0.5, back: 0.55 },
   pons: { across: 0.4, up: 0.5, back: 0.75 },
   medulla: { across: 0.55, up: 0.4, back: 0.6 },
-  olfactory_bulb: { up: 0.93, back: 0.2 },
+  olfactory_bulb: { up: 0.53, back: 0.2 },
   gracile_nucleus: { across: 0.15, up: 0.35, back: 0.85 },
   accessory_cuneate_nucleus: { across: 0.5, up: 0.45, back: 0.8 },
   internal_arcuate_fibers: { across: 0, up: 0.35, back: 0.55 },

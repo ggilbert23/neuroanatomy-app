@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
   buildAtlas,
+  catchesClicks,
   highlightMeshes,
   layerOf,
   modelEntry,
@@ -38,6 +39,13 @@ describe('layers that wrap others', () => {
     expect(lookOf(initialState, 'arachnoid_mater')).toBe('none');
     const picked = run({ type: 'toggle-layer', layer: 'meninges' }, { type: 'pick', id: 'arachnoid_mater' });
     expect(appearance(atlas, picked).get('arachnoid_mater')).toEqual({ look: 'ghost', selected: true });
+  });
+
+  it('let clicks through, unless they are structures in their own right', () => {
+    for (const mesh of ['arachnoid_mater', 'subarachnoid_space', 'ambient_cistern__L'])
+      expect(catchesClicks(atlas, mesh)).toBe(false);
+    for (const mesh of ['circle_of_willis', 'watershed_zone__L', 'secondary_somatosensory_cortex__R', 'pons'])
+      expect(catchesClicks(atlas, mesh)).toBe(true);
   });
 });
 
