@@ -6,6 +6,8 @@ import { type Hemisphere, type Level, type Stop, type TraceStep, stopMeshes, sto
 export interface Surface {
   points: Vector3[];
   neighbors: number[][];
+  /** Which loose piece each point belongs to. Set by bridgeGaps. */
+  pieceOf?: Int32Array;
 }
 
 export interface RouteLine {
@@ -110,7 +112,8 @@ const mean = (points: Vector3[]) =>
   points.reduce((sum, p) => sum.add(p), new Vector3()).divideScalar(points.length);
 
 /** Some nerve models come in loose pieces. Joins each to its nearest neighbor, so a line can run on. */
-export function bridgeGaps({ points, neighbors }: Surface) {
+export function bridgeGaps(surface: Surface) {
+  const { points, neighbors } = surface;
   const groupOf = new Int32Array(points.length).fill(-1);
   const groups: number[][] = [];
   for (let seed = 0; seed < points.length; seed++) {
@@ -126,6 +129,7 @@ export function bridgeGaps({ points, neighbors }: Surface) {
     }
     groups.push(group);
   }
+  surface.pieceOf = groupOf;
   if (groups.length < 2) return;
   const sample = (group: number[]) => {
     const every = Math.ceil(group.length / 400);
@@ -152,9 +156,12 @@ export function bridgeGaps({ points, neighbors }: Surface) {
   }
 }
 
-/** Shortest way along the surface, so the line follows the bend of a tract. */
-function walk(surface: Surface, from: Vector3, to: Vector3 | null): Vector3[] {
-  const { points, neighbors } = surface;
+/**
+ * Shortest way along the surface, so the line follows the bend of a tract.
+ * Without a goal it runs to the far end, of only the piece it starts on if asked.
+ */
+function walk(surface: Surface, from: Vector3, to: Vector3 | null, withinPiece = false): Vector3[] {
+  const { points, neighbors, pieceOf } = surface;
   const start = nearestIndex(points, from);
   const cost = new Float64Array(points.length).fill(Infinity);
   const previous = new Int32Array(points.length).fill(-1);
@@ -182,6 +189,7 @@ function walk(surface: Surface, from: Vector3, to: Vector3 | null): Vector3[] {
     const [d, vertex] = pop();
     if (d > cost[vertex]) continue;
     for (const next of neighbors[vertex]) {
+      if (withinPiece && pieceOf && pieceOf[next] !== pieceOf[start]) continue;
       const total = d + points[vertex].distanceTo(points[next]);
       if (total >= cost[next]) continue;
       cost[next] = total;
@@ -357,7 +365,10 @@ export class RouteBuilder {
             const goal = this.headingFor(next, side, mean(surface.points)) ?? mean(surface.points);
             from = surface.points.reduce((a, b) => (b.distanceTo(goal) > a.distanceTo(goal) ? b : a));
           }
-          points = walk(surface, from, stop.mode === 'branch' ? null : this.headingFor(next, side, from));
+          const heading = stop.mode === 'branch' ? null : this.headingFor(next, side, from);
+          // After a stop at one cord level the line leaves through that level's root only.
+          const oneRoot = !heading && steps[index].stops.some((s) => s.level);
+          points = walk(surface, from, heading, oneRoot);
         } else if (stop.mode === 'touch' && sources[0]) {
           points = [surface.points[nearestIndex(surface.points, sources[0])].clone()];
         } else {

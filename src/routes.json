@@ -409,8 +409,13 @@
   ],
   "pupillary_light_reflex": [
     { "at": "1", "stops": ["S retina", "S cn2_optic path"] },
-    { "at": "x", "stops": ["M optic_chiasm show", "M posterior_commissure show", "B optic_tract path"] },
+    {
+      "at": "x",
+      "stops": ["M optic_chiasm show", "B optic_tract path"],
+      "title": "Crosses in the optic chiasm"
+    },
     { "at": "2", "stops": ["B pretectal_nucleus"] },
+    { "at": "x", "stops": ["M posterior_commissure"], "title": "Crosses in the posterior commissure" },
     { "at": "3", "stops": ["B edinger_westphal_nucleus", "B cn3_oculomotor path"] },
     { "at": "4", "stops": ["B ciliary_ganglion"] },
     { "at": "end", "stops": [] }
@@ -435,12 +440,12 @@
       "at": "3",
       "stops": [
         "O abducens_nucleus",
-        "B oculomotor_nucleus show",
-        "B trochlear_nucleus show",
-        "B medial_longitudinal_fasciculus show",
         "O cn6_abducens show",
-        "B cn3_oculomotor show"
-      ]
+        "S medial_longitudinal_fasciculus show",
+        "S oculomotor_nucleus show",
+        "S cn3_oculomotor show"
+      ],
+      "note": "The highlights show horizontal movement only"
     },
     { "at": "end", "stops": [] }
   ],

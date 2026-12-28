@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { buildAtlas, modelEntry } from '../src/atlas';
 import { RouteBuilder, weld } from '../src/routeGeometry';
 import routes from '../src/routes.json';
-import { isExact, stopMeshes, stopSides, traceLook, traceSteps, traceableIds } from '../src/trace';
+import { isExact, parseStop, stopMeshes, stopSides, traceLook, traceSteps, traceableIds } from '../src/trace';
 import type { ClinicalFile, ModelFile, StructureFile } from '../src/types';
 import { selectedMeshes, traceAppearance } from '../src/viewState';
 
@@ -118,5 +118,21 @@ describe('route line', () => {
     const { lines } = builder.build([step], 'left');
     const length = lines[0].points.reduce((sum, p, i, all) => (i ? sum + p.distanceTo(all[i - 1]) : 0), 0);
     expect(length).toBeGreaterThan(0.03);
+  });
+
+  it('leaves the cord through the root at its own level only', () => {
+    // Two loose roots, 5 cm apart. The model joins them into one mesh.
+    const root = (y: number) => [
+      new Vector3(0, y, 0),
+      new Vector3(0, y, 0.001),
+      new Vector3(0.01, y - 0.01, 0),
+      new Vector3(0.01, y - 0.01, 0.001),
+    ];
+    const roots = weld([...root(-0.48), ...root(-0.43)], [0, 1, 2, 1, 3, 2, 4, 5, 6, 5, 7, 6]);
+    const builder = new RouteBuilder(atlas, () => roots);
+    const stops = ['S ventral_horn @lumbar', 'S ventral_root path'].map(parseStop);
+    const { lines } = builder.build([{ kind: 'neuron', title: '', text: '', stops }], 'left');
+    const heights = lines.flatMap((line) => line.points.map((p) => p.y));
+    expect(Math.max(...heights) - Math.min(...heights)).toBeLessThan(0.02);
   });
 });

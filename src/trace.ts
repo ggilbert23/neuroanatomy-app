@@ -17,6 +17,8 @@ interface RawStep {
   at: string;
   stops: string[];
   title?: string;
+  /** What the drawing leaves out, added to the step's text. */
+  note?: string;
 }
 
 export type StopSide = 'S' | 'O' | 'B' | 'M';
@@ -67,7 +69,7 @@ const sentence = (...parts: (string | null | undefined)[]) =>
 export function traceSteps(tract: TractDetail): TraceStep[] {
   const raw = (routes as Record<string, RawStep[]>)[tract.id] ?? [];
   const { decussation, termination } = tract;
-  return raw.map(({ at, stops, title }): TraceStep => {
+  return raw.map(({ at, stops, title, note }): TraceStep => {
     const parsed = stops.map(parseStop);
     if (at === 'x') {
       const site = decussation.site === 'None' ? null : decussation.site;
@@ -86,7 +88,7 @@ export function traceSteps(tract: TractDetail): TraceStep[] {
     return {
       kind: 'neuron',
       title: `${number}: ${neuron.cell_body}`,
-      text: sentence(neuron.axon_course),
+      text: sentence(neuron.axon_course, note),
       stops: parsed,
     };
   });

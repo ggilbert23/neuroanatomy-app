@@ -1,437 +1,590 @@
 {
-  "reviewed": "2026-12-28",
-  "text_version": "1.2.2",
-  "note": "signs_safe means the signs and sides were confirmed against the listed source. Any syndrome not listed has not been confirmed: do not use it in lesion mode yet. lesion_side_or_both holds same-side signs, or signs marked \"both sides\". Crossing pathways must switch side at the decussation before lesion mode is built on them.",
-  "syndromes": [
-    {
-      "name": "Weber",
-      "text_entries": ["midbrain", "cerebral_peduncle"],
-      "lesion_side_or_both": "third nerve palsy",
-      "opposite_side": "weakness",
-      "sources": ["https://www.statpearls.com/point-of-care/18549"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Benedikt",
-      "text_entries": ["midbrain", "red_nucleus"],
-      "lesion_side_or_both": "third nerve palsy",
-      "opposite_side": "tremor, ataxia or involuntary movements",
-      "sources": ["https://www.statpearls.com/point-of-care/18549"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Claude",
-      "text_entries": ["midbrain_tegmentum", "red_nucleus"],
-      "lesion_side_or_both": "third nerve palsy",
-      "opposite_side": "ataxia",
-      "sources": ["https://www.statpearls.com/point-of-care/18549"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Parinaud (dorsal midbrain)",
-      "text_entries": ["posterior_commissure", "superior_colliculus"],
-      "lesion_side_or_both": "both eyes: upgaze loss, light-near dissociation, convergence-retraction, lid retraction",
-      "opposite_side": "",
-      "sources": ["Stanford neuro-ophthalmology, chapter 13, Diplopia 11"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Foville",
-      "text_entries": ["pons", "pontine_tegmentum"],
-      "lesion_side_or_both": "gaze palsy toward the lesion, facial palsy",
-      "opposite_side": "weakness and loss of position sense",
-      "sources": [
-        "https://www.statpearls.com/point-of-care/18549",
-        "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Cerebral_Ocular_Motor_Disorders/Acute_Cerebral_Hoizontal_Gaze_Deviation.html",
-        "https://litfl.com/the-brainstem-rules-of-four"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "PPRF is only shown as the whole pons"
-    },
-    {
-      "name": "Millard-Gubler",
-      "text_entries": ["pons"],
-      "lesion_side_or_both": "sixth and seventh nerve palsy",
-      "opposite_side": "weakness",
-      "sources": ["https://www.statpearls.com/point-of-care/18549"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Lateral pontine (AICA)",
-      "text_entries": ["pons", "aica"],
-      "lesion_side_or_both": "whole-side facial palsy, deafness, vertigo, ataxia, facial sensory loss, Horner",
-      "opposite_side": "body pain and temperature loss",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Lateral_pontine_syndrome",
-        "https://litfl.com/the-brainstem-rules-of-four"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "extra_vestibular_nuclei is misplaced"
-    },
-    {
-      "name": "Superior cerebellar artery",
-      "text_entries": ["superior_cerebellar_peduncle"],
-      "lesion_side_or_both": "ataxia, Horner",
-      "opposite_side": "body pain and temperature loss",
-      "sources": ["https://radiopaedia.org/articles/superior-cerebellar-artery-infarct"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Internuclear ophthalmoplegia",
-      "text_entries": ["medial_longitudinal_fasciculus"],
-      "lesion_side_or_both": "eye cannot turn inward",
-      "opposite_side": "nystagmus of the other eye",
-      "sources": ["EyeWiki, Internuclear Ophthalmoplegia", "https://litfl.com/the-brainstem-rules-of-four"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "One-and-a-half",
-      "text_entries": ["abducens_nucleus", "medial_longitudinal_fasciculus"],
-      "lesion_side_or_both": "gaze palsy toward the lesion plus that eye cannot turn inward",
-      "opposite_side": "other eye keeps only outward movement",
-      "sources": ["https://www.statpearls.com/point-of-care/18549"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Locked-in",
-      "text_entries": ["pons", "basilar_artery"],
-      "lesion_side_or_both": "both sides: limbs, face and speech; vertical gaze and blinking kept",
-      "opposite_side": "",
-      "sources": ["https://www.statpearls.com/point-of-care/18549"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Top of the basilar",
-      "text_entries": ["basilar_artery"],
-      "lesion_side_or_both": "both sides",
-      "opposite_side": "",
-      "sources": ["https://www.statpearls.com/point-of-care/18549"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Lateral medullary (Wallenberg)",
-      "text_entries": ["medulla"],
-      "lesion_side_or_both": "face pain and temperature loss, ataxia, Horner, palate weakness",
-      "opposite_side": "body pain and temperature loss",
-      "sources": [
-        "https://www.statpearls.com/point-of-care/18549",
-        "UMass strokeSTOP",
-        "https://litfl.com/the-brainstem-rules-of-four"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "extra_vestibular_nuclei is misplaced; spinal trigeminal nucleus is only shown as the whole medulla; the sympathetic pathway has no model"
-    },
-    {
-      "name": "Medial medullary (Dejerine)",
-      "text_entries": ["medulla", "pyramid"],
-      "lesion_side_or_both": "tongue deviates to this side",
-      "opposite_side": "arm and leg weakness, loss of position and vibration sense",
-      "sources": [
-        "https://www.statpearls.com/point-of-care/24830",
-        "https://en.wikipedia.org/wiki/Medial_medullary_syndrome",
-        "https://litfl.com/the-brainstem-rules-of-four"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Uncal herniation",
-      "text_entries": ["uncus"],
-      "lesion_side_or_both": "dilated pupil, third nerve palsy",
-      "opposite_side": "weakness usually",
-      "sources": ["https://www.statpearls.com/point-of-care/30513"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "uncus is only shown as the whole parahippocampal gyrus"
-    },
-    {
-      "name": "Kernohan notch",
-      "text_entries": ["uncus"],
-      "lesion_side_or_both": "weakness on the same side as the mass",
-      "opposite_side": "",
-      "sources": ["https://www.statpearls.com/point-of-care/30513"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "uncus is only shown as the whole parahippocampal gyrus"
-    },
-    {
-      "name": "Brown-Sequard",
-      "text_entries": ["spinal_cord"],
-      "lesion_side_or_both": "weakness, touch, position and vibration loss below; all sensation and limp weakness at the level",
-      "opposite_side": "pain and temperature loss from 1 to 2 levels below",
-      "sources": [
-        "https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes",
-        "https://msdmanuals.com/professional/multimedia/table/spinal-cord-syndromes",
-        "LITFL, Brown-Sequard"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Syringomyelia",
-      "text_entries": ["central_canal"],
-      "lesion_side_or_both": "both sides: cape loss of pain and temperature, touch kept, hand wasting",
-      "opposite_side": "",
-      "sources": ["MSD Manual, Syrinx"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "central canal and anterior white commissure are only shown as the whole cord"
-    },
-    {
-      "name": "Central cord",
-      "text_entries": ["spinal_cord_cervical"],
-      "lesion_side_or_both": "both sides: arms weaker than legs",
-      "opposite_side": "",
-      "sources": ["https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Anterior cord",
-      "text_entries": ["anterior_spinal_artery"],
-      "lesion_side_or_both": "both sides: weakness, pain and temperature loss; vibration and position kept",
-      "opposite_side": "",
-      "sources": [
-        "https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes",
-        "https://msdmanuals.com/professional/multimedia/table/spinal-cord-syndromes"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Posterior cord",
-      "text_entries": ["posterior_spinal_arteries"],
-      "lesion_side_or_both": "loss of vibration and position sense, usually both sides",
-      "opposite_side": "",
-      "sources": ["https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "fasciculus_cuneatus runs too far down the cord"
-    },
-    {
-      "name": "Subacute combined degeneration",
-      "text_entries": ["spinal_white_matter"],
-      "lesion_side_or_both": "both sides: dorsal columns plus lateral corticospinal tracts",
-      "opposite_side": "",
-      "sources": ["https://www.statpearls.com/point-of-care/29319"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "fasciculus_cuneatus runs too far down the cord"
-    },
-    {
-      "name": "Tabes dorsalis",
-      "text_entries": ["dorsal_columns"],
-      "lesion_side_or_both": "both sides: position loss, reduced reflexes, Argyll Robertson pupils",
-      "opposite_side": "",
-      "sources": ["https://www.statpearls.com/point-of-care/29851"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "fasciculus_cuneatus runs too far down the cord"
-    },
-    {
-      "name": "ALS",
-      "text_entries": ["ventral_horn"],
-      "lesion_side_or_both": "upper and lower motor neuron signs; sensation, eye movements and sphincters usually spared",
-      "opposite_side": "",
-      "sources": [
-        "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/amyotrophic-lateral-sclerosis-als-and-other-motor-neuron-diseases-mnds"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Conus medullaris",
-      "text_entries": ["spinal_cord_sacral"],
-      "lesion_side_or_both": "both sides, even: early bladder loss, saddle numbness",
-      "opposite_side": "",
-      "sources": [
-        "https://statpearls.com/point-of-care/30687",
-        "https://msdmanuals.com/professional/multimedia/table/spinal-cord-syndromes"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Cauda equina",
-      "text_entries": ["cauda_equina"],
-      "lesion_side_or_both": "uneven: severe root pain, lower motor neuron signs, later bladder loss",
-      "opposite_side": "",
-      "sources": ["https://statpearls.com/point-of-care/30687"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "MCA stroke",
-      "text_entries": ["middle_cerebral_artery"],
-      "lesion_side_or_both": "eyes look toward the lesion",
-      "opposite_side": "face and arm weakness and sensory loss, hemianopia; aphasia if dominant, neglect if nondominant",
-      "sources": [
-        "https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes",
-        "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Cerebral_Ocular_Motor_Disorders/Acute_Cerebral_Hoizontal_Gaze_Deviation.html"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "ACA stroke",
-      "text_entries": ["anterior_cerebral_artery"],
-      "lesion_side_or_both": "",
-      "opposite_side": "leg weakness; incontinence, loss of drive, grasp reflex",
-      "sources": ["https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "leg area (paracentral_lobule) is not in the motor cortex highlight"
-    },
-    {
-      "name": "PCA stroke",
-      "text_entries": ["posterior_cerebral_artery"],
-      "lesion_side_or_both": "third nerve palsy if the midbrain is involved",
-      "opposite_side": "homonymous hemianopia",
-      "sources": ["https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Anterior choroidal stroke",
-      "text_entries": ["anterior_choroidal_artery"],
-      "lesion_side_or_both": "",
-      "opposite_side": "weakness, sensory loss, hemianopia",
-      "sources": ["https://radiopaedia.org/articles/anterior-choroidal-artery-syndrome"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "internal capsule limbs highlight the whole capsule"
-    },
-    {
-      "name": "Pure motor lacunar stroke",
-      "text_entries": ["internal_capsule_posterior_limb"],
-      "lesion_side_or_both": "",
-      "opposite_side": "face, arm and leg weakness",
-      "sources": ["https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "internal capsule limbs highlight the whole capsule"
-    },
-    {
-      "name": "Pure sensory lacunar stroke",
-      "text_entries": ["thalamus_vpl", "thalamus_vpm"],
-      "lesion_side_or_both": "",
-      "opposite_side": "face, arm and leg numbness",
-      "sources": ["https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Thalamic pain (Dejerine-Roussy)",
-      "text_entries": ["thalamus"],
-      "lesion_side_or_both": "",
-      "opposite_side": "sensory loss, later burning pain",
-      "sources": ["https://radiopaedia.org/articles/dejerine-roussy-syndrome-1"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Hemiballismus",
-      "text_entries": ["subthalamus"],
-      "lesion_side_or_both": "",
-      "opposite_side": "flinging arm and leg",
-      "sources": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC3570045"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Frontal eye field stroke",
-      "text_entries": ["frontal_eye_field"],
-      "lesion_side_or_both": "eyes look toward the lesion",
-      "opposite_side": "weakness",
-      "sources": [
-        "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Cerebral_Ocular_Motor_Disorders/Acute_Cerebral_Hoizontal_Gaze_Deviation.html"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Bitemporal hemianopia",
-      "text_entries": ["optic_chiasm"],
-      "lesion_side_or_both": "both eyes: outer fields",
-      "opposite_side": "",
-      "sources": [
-        "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Visual_Fields/Localizing_The_Lesion.html"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Optic tract lesion",
-      "text_entries": ["optic_tract"],
-      "lesion_side_or_both": "",
-      "opposite_side": "uneven homonymous hemianopia",
-      "sources": [
-        "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Visual_Fields/Localizing_The_Lesion.html"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Superior quadrantanopia",
-      "text_entries": ["meyer_loop"],
-      "lesion_side_or_both": "",
-      "opposite_side": "upper quarter of vision",
-      "sources": [
-        "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Visual_Fields/Localizing_The_Lesion.html",
-        "https://en.wikipedia.org/wiki/Quadrantanopia"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "the optic radiation model has no Meyer loop"
-    },
-    {
-      "name": "Inferior quadrantanopia",
-      "text_entries": ["parietal_optic_radiation"],
-      "lesion_side_or_both": "",
-      "opposite_side": "lower quarter of vision",
-      "sources": ["https://en.wikipedia.org/wiki/Quadrantanopia"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "the whole optic radiation is highlighted"
-    },
-    {
-      "name": "Bell palsy (lower motor neuron)",
-      "text_entries": ["cn7_facial"],
-      "lesion_side_or_both": "whole side of face including forehead",
-      "opposite_side": "",
-      "sources": [
-        "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Upper motor neuron facial weakness",
-      "text_entries": ["cn7_facial"],
-      "lesion_side_or_both": "",
-      "opposite_side": "lower face only, forehead spared",
-      "sources": [
-        "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
-      ],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Cavernous sinus",
-      "text_entries": ["cavernous_sinus"],
-      "lesion_side_or_both": "eye movement nerves III, IV, VI; V1 and V2 numbness; Horner",
-      "opposite_side": "",
-      "sources": ["https://eyewiki.org/Cavernous_Sinus_Syndrome"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": null
-    },
-    {
-      "name": "Jugular foramen",
-      "text_entries": ["internal_jugular_vein"],
-      "lesion_side_or_both": "hoarseness, palate droop, lost gag, weak shoulder shrug",
-      "opposite_side": "",
-      "sources": ["https://www.statpearls.com/point-of-care/43000"],
-      "signs_safe": true,
-      "model_issue_to_fix_first": "cn10_vagus differs between sides"
-    }
-  ]
+ "reviewed": "2026-12-28",
+ "text_version": "1.2.2",
+ "note": "signs_safe means the signs and sides were confirmed against the listed source. Any syndrome not listed has not been confirmed: do not use it in lesion mode yet. lesion_side_or_both holds same-side signs, or signs marked \"both sides\". Crossing pathways must switch side at the decussation before lesion mode is built on them.",
+ "syndromes": [
+  {
+   "name": "Weber",
+   "text_entries": [
+    "midbrain",
+    "cerebral_peduncle"
+   ],
+   "lesion_side_or_both": "third nerve palsy",
+   "opposite_side": "weakness",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/18549"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Benedikt",
+   "text_entries": [
+    "midbrain",
+    "red_nucleus"
+   ],
+   "lesion_side_or_both": "third nerve palsy",
+   "opposite_side": "tremor, ataxia or involuntary movements",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/18549"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Claude",
+   "text_entries": [
+    "midbrain_tegmentum",
+    "red_nucleus"
+   ],
+   "lesion_side_or_both": "third nerve palsy",
+   "opposite_side": "ataxia",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/18549"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Parinaud (dorsal midbrain)",
+   "text_entries": [
+    "posterior_commissure",
+    "superior_colliculus"
+   ],
+   "lesion_side_or_both": "both eyes: upgaze loss, light-near dissociation, convergence-retraction, lid retraction",
+   "opposite_side": "",
+   "sources": [
+    "Stanford neuro-ophthalmology, chapter 13, Diplopia 11"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Foville",
+   "text_entries": [
+    "pons",
+    "pontine_tegmentum"
+   ],
+   "lesion_side_or_both": "gaze palsy toward the lesion, facial palsy",
+   "opposite_side": "weakness and loss of position sense",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/18549",
+    "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Cerebral_Ocular_Motor_Disorders/Acute_Cerebral_Hoizontal_Gaze_Deviation.html",
+    "https://litfl.com/the-brainstem-rules-of-four"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "PPRF is only shown as the whole pons"
+  },
+  {
+   "name": "Millard-Gubler",
+   "text_entries": [
+    "pons"
+   ],
+   "lesion_side_or_both": "sixth and seventh nerve palsy",
+   "opposite_side": "weakness",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/18549"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Lateral pontine (AICA)",
+   "text_entries": [
+    "pons",
+    "aica"
+   ],
+   "lesion_side_or_both": "whole-side facial palsy, deafness, vertigo, ataxia, facial sensory loss, Horner",
+   "opposite_side": "body pain and temperature loss",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lateral_pontine_syndrome",
+    "https://litfl.com/the-brainstem-rules-of-four"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "extra_vestibular_nuclei is misplaced"
+  },
+  {
+   "name": "Superior cerebellar artery",
+   "text_entries": [
+    "superior_cerebellar_peduncle"
+   ],
+   "lesion_side_or_both": "ataxia, Horner",
+   "opposite_side": "body pain and temperature loss",
+   "sources": [
+    "https://radiopaedia.org/articles/superior-cerebellar-artery-infarct"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Internuclear ophthalmoplegia",
+   "text_entries": [
+    "medial_longitudinal_fasciculus"
+   ],
+   "lesion_side_or_both": "eye cannot turn inward",
+   "opposite_side": "nystagmus of the other eye",
+   "sources": [
+    "EyeWiki, Internuclear Ophthalmoplegia",
+    "https://litfl.com/the-brainstem-rules-of-four"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "One-and-a-half",
+   "text_entries": [
+    "abducens_nucleus",
+    "medial_longitudinal_fasciculus"
+   ],
+   "lesion_side_or_both": "gaze palsy toward the lesion plus that eye cannot turn inward",
+   "opposite_side": "other eye keeps only outward movement",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/18549"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Locked-in",
+   "text_entries": [
+    "pons",
+    "basilar_artery"
+   ],
+   "lesion_side_or_both": "both sides: limbs, face and speech; vertical gaze and blinking kept",
+   "opposite_side": "",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/18549"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Top of the basilar",
+   "text_entries": [
+    "basilar_artery"
+   ],
+   "lesion_side_or_both": "both sides",
+   "opposite_side": "",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/18549"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Lateral medullary (Wallenberg)",
+   "text_entries": [
+    "medulla"
+   ],
+   "lesion_side_or_both": "face pain and temperature loss, ataxia, Horner, palate weakness",
+   "opposite_side": "body pain and temperature loss",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/18549",
+    "UMass strokeSTOP",
+    "https://litfl.com/the-brainstem-rules-of-four"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "extra_vestibular_nuclei is misplaced; spinal trigeminal nucleus is only shown as the whole medulla; the sympathetic pathway has no model"
+  },
+  {
+   "name": "Medial medullary (Dejerine)",
+   "text_entries": [
+    "medulla",
+    "pyramid"
+   ],
+   "lesion_side_or_both": "tongue deviates to this side",
+   "opposite_side": "arm and leg weakness, loss of position and vibration sense",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/24830",
+    "https://en.wikipedia.org/wiki/Medial_medullary_syndrome",
+    "https://litfl.com/the-brainstem-rules-of-four"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Uncal herniation",
+   "text_entries": [
+    "uncus"
+   ],
+   "lesion_side_or_both": "dilated pupil, third nerve palsy",
+   "opposite_side": "weakness usually",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/30513"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "uncus is only shown as the whole parahippocampal gyrus"
+  },
+  {
+   "name": "Kernohan notch",
+   "text_entries": [
+    "uncus"
+   ],
+   "lesion_side_or_both": "weakness on the same side as the mass",
+   "opposite_side": "",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/30513"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "uncus is only shown as the whole parahippocampal gyrus"
+  },
+  {
+   "name": "Brown-Sequard",
+   "text_entries": [
+    "spinal_cord"
+   ],
+   "lesion_side_or_both": "weakness, touch, position and vibration loss below; all sensation and limp weakness at the level",
+   "opposite_side": "pain and temperature loss from 1 to 2 levels below",
+   "sources": [
+    "https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes",
+    "https://msdmanuals.com/professional/multimedia/table/spinal-cord-syndromes",
+    "LITFL, Brown-Sequard"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Syringomyelia",
+   "text_entries": [
+    "central_canal"
+   ],
+   "lesion_side_or_both": "both sides: cape loss of pain and temperature, touch kept, hand wasting",
+   "opposite_side": "",
+   "sources": [
+    "MSD Manual, Syrinx"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "central canal and anterior white commissure are only shown as the whole cord"
+  },
+  {
+   "name": "Central cord",
+   "text_entries": [
+    "spinal_cord_cervical"
+   ],
+   "lesion_side_or_both": "both sides: arms weaker than legs",
+   "opposite_side": "",
+   "sources": [
+    "https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Anterior cord",
+   "text_entries": [
+    "anterior_spinal_artery"
+   ],
+   "lesion_side_or_both": "both sides: weakness, pain and temperature loss; vibration and position kept",
+   "opposite_side": "",
+   "sources": [
+    "https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes",
+    "https://msdmanuals.com/professional/multimedia/table/spinal-cord-syndromes"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Posterior cord",
+   "text_entries": [
+    "posterior_spinal_arteries"
+   ],
+   "lesion_side_or_both": "loss of vibration and position sense, usually both sides",
+   "opposite_side": "",
+   "sources": [
+    "https://amboss.com/us/knowledge/Incomplete_spinal_cord_syndromes"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "fasciculus_cuneatus runs too far down the cord"
+  },
+  {
+   "name": "Subacute combined degeneration",
+   "text_entries": [
+    "spinal_white_matter"
+   ],
+   "lesion_side_or_both": "both sides: dorsal columns plus lateral corticospinal tracts",
+   "opposite_side": "",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/29319"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "fasciculus_cuneatus runs too far down the cord"
+  },
+  {
+   "name": "Tabes dorsalis",
+   "text_entries": [
+    "dorsal_columns"
+   ],
+   "lesion_side_or_both": "both sides: position loss, reduced reflexes, Argyll Robertson pupils",
+   "opposite_side": "",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/29851"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "fasciculus_cuneatus runs too far down the cord"
+  },
+  {
+   "name": "ALS",
+   "text_entries": [
+    "ventral_horn"
+   ],
+   "lesion_side_or_both": "upper and lower motor neuron signs; sensation, eye movements and sphincters usually spared",
+   "opposite_side": "",
+   "sources": [
+    "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/amyotrophic-lateral-sclerosis-als-and-other-motor-neuron-diseases-mnds"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Conus medullaris",
+   "text_entries": [
+    "spinal_cord_sacral"
+   ],
+   "lesion_side_or_both": "both sides, even: early bladder loss, saddle numbness",
+   "opposite_side": "",
+   "sources": [
+    "https://statpearls.com/point-of-care/30687",
+    "https://msdmanuals.com/professional/multimedia/table/spinal-cord-syndromes"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Cauda equina",
+   "text_entries": [
+    "cauda_equina"
+   ],
+   "lesion_side_or_both": "uneven: severe root pain, lower motor neuron signs, later bladder loss",
+   "opposite_side": "",
+   "sources": [
+    "https://statpearls.com/point-of-care/30687"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "MCA stroke",
+   "text_entries": [
+    "middle_cerebral_artery"
+   ],
+   "lesion_side_or_both": "eyes look toward the lesion",
+   "opposite_side": "face and arm weakness and sensory loss, hemianopia; aphasia if dominant, neglect if nondominant",
+   "sources": [
+    "https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes",
+    "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Cerebral_Ocular_Motor_Disorders/Acute_Cerebral_Hoizontal_Gaze_Deviation.html"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "ACA stroke",
+   "text_entries": [
+    "anterior_cerebral_artery"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "leg weakness; incontinence, loss of drive, grasp reflex",
+   "sources": [
+    "https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "leg area (paracentral_lobule) is not in the motor cortex highlight"
+  },
+  {
+   "name": "PCA stroke",
+   "text_entries": [
+    "posterior_cerebral_artery"
+   ],
+   "lesion_side_or_both": "third nerve palsy if the midbrain is involved",
+   "opposite_side": "homonymous hemianopia",
+   "sources": [
+    "https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Anterior choroidal stroke",
+   "text_entries": [
+    "anterior_choroidal_artery"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "weakness, sensory loss, hemianopia",
+   "sources": [
+    "https://radiopaedia.org/articles/anterior-choroidal-artery-syndrome"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "internal capsule limbs highlight the whole capsule"
+  },
+  {
+   "name": "Pure motor lacunar stroke",
+   "text_entries": [
+    "internal_capsule_posterior_limb"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "face, arm and leg weakness",
+   "sources": [
+    "https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "internal capsule limbs highlight the whole capsule"
+  },
+  {
+   "name": "Pure sensory lacunar stroke",
+   "text_entries": [
+    "thalamus_vpl",
+    "thalamus_vpm"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "face, arm and leg numbness",
+   "sources": [
+    "https://www.msdmanuals.com/professional/multimedia/table/selected-stroke-syndromes"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Thalamic pain (Dejerine-Roussy)",
+   "text_entries": [
+    "thalamus"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "sensory loss, later burning pain",
+   "sources": [
+    "https://radiopaedia.org/articles/dejerine-roussy-syndrome-1"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Hemiballismus",
+   "text_entries": [
+    "subthalamus"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "flinging arm and leg",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570045"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Frontal eye field stroke",
+   "text_entries": [
+    "frontal_eye_field"
+   ],
+   "lesion_side_or_both": "eyes look toward the lesion",
+   "opposite_side": "weakness",
+   "sources": [
+    "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Cerebral_Ocular_Motor_Disorders/Acute_Cerebral_Hoizontal_Gaze_Deviation.html"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Bitemporal hemianopia",
+   "text_entries": [
+    "optic_chiasm"
+   ],
+   "lesion_side_or_both": "both eyes: outer fields",
+   "opposite_side": "",
+   "sources": [
+    "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Visual_Fields/Localizing_The_Lesion.html"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Optic tract lesion",
+   "text_entries": [
+    "optic_tract"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "uneven homonymous hemianopia",
+   "sources": [
+    "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Visual_Fields/Localizing_The_Lesion.html"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Superior quadrantanopia",
+   "text_entries": [
+    "meyer_loop"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "upper quarter of vision",
+   "sources": [
+    "https://novel.utah.edu/collection-materials/jonathan-trobe/fingertips/Visual_Fields/Localizing_The_Lesion.html",
+    "https://en.wikipedia.org/wiki/Quadrantanopia"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "the optic radiation model has no Meyer loop"
+  },
+  {
+   "name": "Inferior quadrantanopia",
+   "text_entries": [
+    "parietal_optic_radiation"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "lower quarter of vision",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quadrantanopia"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "the whole optic radiation is highlighted"
+  },
+  {
+   "name": "Bell palsy (lower motor neuron)",
+   "text_entries": [
+    "cn7_facial"
+   ],
+   "lesion_side_or_both": "whole side of face including forehead",
+   "opposite_side": "",
+   "sources": [
+    "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Upper motor neuron facial weakness",
+   "text_entries": [
+    "cn7_facial"
+   ],
+   "lesion_side_or_both": "",
+   "opposite_side": "lower face only, forehead spared",
+   "sources": [
+    "https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/facial-nerve-palsy"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Cavernous sinus",
+   "text_entries": [
+    "cavernous_sinus"
+   ],
+   "lesion_side_or_both": "eye movement nerves III, IV, VI; V1 and V2 numbness; Horner",
+   "opposite_side": "",
+   "sources": [
+    "https://eyewiki.org/Cavernous_Sinus_Syndrome"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": null
+  },
+  {
+   "name": "Jugular foramen",
+   "text_entries": [
+    "internal_jugular_vein"
+   ],
+   "lesion_side_or_both": "hoarseness, palate droop, lost gag, weak shoulder shrug",
+   "opposite_side": "",
+   "sources": [
+    "https://www.statpearls.com/point-of-care/43000"
+   ],
+   "signs_safe": true,
+   "model_issue_to_fix_first": "cn10_vagus differs between sides"
+  }
+ ]
 }
