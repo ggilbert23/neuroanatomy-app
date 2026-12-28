@@ -1,28 +1,37 @@
 import {
   Box3,
+  CanvasTexture,
   Color,
   DirectionalLight,
   DoubleSide,
   FrontSide,
   HemisphereLight,
   type Intersection,
+  Group,
   type Material,
   Mesh,
   MeshStandardMaterial,
   PerspectiveCamera,
   Plane,
   Raycaster,
+  SRGBColorSpace,
   Scene,
   Sphere,
+  Sprite,
+  SpriteMaterial,
   Vector2,
   Vector3,
   WebGLRenderer,
 } from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { Line2 } from 'three/addons/lines/Line2.js';
+import { LineGeometry } from 'three/addons/lines/LineGeometry.js';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 import { MeshBVH, acceleratedRaycast } from 'three-mesh-bvh';
 import { type Atlas, layerOf } from './atlas';
-import { SELECTED, structureColor } from './colors';
+import { AROUND, DAMAGED, SELECTED, structureColor } from './colors';
+import { type Route, type Surface, weld } from './routeGeometry';
 import type { Axis, MeshAppearance, Slice } from './viewState';
 
 export type ViewName = 'front' | 'back' | 'left' | 'right' | 'top' | 'bottom';
@@ -61,6 +70,9 @@ const SLICE_VIEWS: Record<Axis, [ViewName, ViewName]> = {
   sagittal: ['right', 'left'],
 };
 
+const LINE_COLOR = '#ffd23f';
+const LINE_DIM = '#b9a2c4';
+
 const START_DIRECTION = new Vector3(-0.85, 0.3, -0.75);
 const GHOST_OPACITY = 0.07;
 const CLICK_MOVE_LIMIT = 5;
@@ -96,6 +108,33 @@ async function download(url: string, onBytes: (count: number) => void): Promise<
   return new Blob(chunks);
 }
 
+/** A dark pill with the step's number or sign. */
+function markerTexture(label: string): CanvasTexture {
+  const canvas = document.createElement('canvas');
+  const context = canvas.getContext('2d')!;
+  const font = '700 40px system-ui, sans-serif';
+  const height = 64;
+  canvas.height = height;
+  // Resizing a canvas clears its font.
+  context.font = font;
+  canvas.width = Math.max(height, Math.ceil(context.measureText(label).width) + 32);
+  context.font = font;
+  context.fillStyle = '#1f1924';
+  context.strokeStyle = LINE_COLOR;
+  context.lineWidth = 5;
+  context.beginPath();
+  context.roundRect(3, 3, canvas.width - 6, height - 6, height / 2);
+  context.fill();
+  context.stroke();
+  context.fillStyle = '#ffffff';
+  context.textAlign = 'center';
+  context.textBaseline = 'middle';
+  context.fillText(label, canvas.width / 2, height / 2 + 2);
+  const texture = new CanvasTexture(canvas);
+  texture.colorSpace = SRGBColorSpace;
+  return texture;
+}
+
 export class Viewer {
   readonly meshes = new Map<string, Mesh<Mesh['geometry'], MeshStandardMaterial>>();
   readonly camera = new PerspectiveCamera(32, 1, 0.002, 6);
@@ -117,6 +156,11 @@ export class Viewer {
     toTarget: Vector3;
     start: number;
   } | null = null;
+  private route: {
+    lines: { step: number; line: Line2 }[];
+    markers: { steps: number[]; sprite: Sprite }[];
+  } | null = null;
+  private readonly routeGroup = new Group();
   private frame = 0;
   private pressed: { x: number; y: number } | null = null;
   private hoverAt: { x: number; y: number } | null = null;
@@ -133,7 +177,7 @@ export class Viewer {
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     container.append(this.renderer.domElement);
 
-    this.scene.add(new HemisphereLight('#ffffff', '#6d5f78', 1.7), this.camera);
+    this.scene.add(new HemisphereLight('#ffffff', '#6d5f78', 1.7), this.camera, this.routeGroup);
     const lamp = new DirectionalLight('#ffffff', 2.1);
     lamp.position.set(-0.4, 0.6, 1);
     this.camera.add(lamp);
@@ -230,7 +274,11 @@ export class Viewer {
 
   private applyLooks() {
     for (const [name, mesh] of this.meshes) {
-      const { look, selected } = this.looks.get(name) ?? { look: 'none', selected: false };
+      const { look, selected, lesion }: MeshAppearance = this.looks.get(name) ?? {
+        look: 'none',
+        selected: false,
+      };
+      const highlight = lesion === 'damaged' ? DAMAGED : lesion ? AROUND : SELECTED;
       const { material } = mesh;
       const ghost = look === 'ghost';
       mesh.visible = look !== 'none';
@@ -241,8 +289,8 @@ export class Viewer {
         material.needsUpdate = true;
       }
       material.opacity = ghost ? (selected ? 0.35 : GHOST_OPACITY) : 1;
-      material.color.copy(selected ? SELECTED : this.baseColors.get(name)!);
-      material.emissive.copy(SELECTED).multiplyScalar(selected ? 0.16 : 0);
+      material.color.copy(selected ? highlight : this.baseColors.get(name)!);
+      material.emissive.copy(highlight).multiplyScalar(selected ? 0.16 : 0);
       // Where two atlases overlap, the selected piece wins.
       material.polygonOffset = selected;
       material.polygonOffsetFactor = -2;
@@ -313,13 +361,91 @@ export class Viewer {
       if (mesh) box.expandByObject(mesh);
     }
     if (box.isEmpty()) return;
+    // Tiny nuclei keep some surroundings in view.
+    this.frameBox(box, this.camera.position.clone().sub(this.controls.target), 0.14);
+  }
+
+  private frameBox(box: Box3, direction: Vector3, closest: number) {
     const sphere = box.getBoundingSphere(new Sphere());
     const halfAngle = (this.camera.fov * Math.PI) / 360;
     const fit = (sphere.radius / Math.sin(halfAngle)) * Math.max(1, 1 / this.camera.aspect);
-    // Tiny nuclei keep some surroundings in view.
-    const distance = Math.min(Math.max(fit * 1.5, 0.14), 2.2);
-    const direction = this.camera.position.clone().sub(this.controls.target);
+    const distance = Math.min(Math.max(fit * 1.5, closest), 2.2);
     this.flyTo(sphere.center, direction, distance);
+  }
+
+  /** The outside of a piece as connected points, for laying a pathway along it. */
+  surfaceOf(name: string): Surface | null {
+    const mesh = this.meshes.get(name);
+    const index = mesh?.geometry.index;
+    if (!mesh || !index) return null;
+    const { position } = mesh.geometry.attributes;
+    const points = Array.from({ length: position.count }, (_, i) =>
+      new Vector3().fromBufferAttribute(position, i).applyMatrix4(mesh.matrixWorld),
+    );
+    return weld(points, index.array);
+  }
+
+  /** Draws a pathway over everything else, with one numbered marker per step. */
+  setRoute(route: Route | null, marks: string[] = []) {
+    this.clearRoute();
+    if (route) {
+      const lines = route.lines.map(({ step, points }) => {
+        const geometry = new LineGeometry().setPositions(points.flatMap((p) => p.toArray()));
+        const material = new LineMaterial({ transparent: true, depthTest: false });
+        const line = new Line2(geometry, material);
+        this.routeGroup.add(line);
+        return { step, line };
+      });
+      const markers = route.markers.map(({ steps, point }) => {
+        const map = markerTexture(steps.map((step) => marks[step]).join(' '));
+        const sprite = new Sprite(new SpriteMaterial({ map, depthTest: false, sizeAttenuation: false }));
+        sprite.position.copy(point);
+        this.routeGroup.add(sprite);
+        return { steps, sprite };
+      });
+      this.route = { lines, markers };
+    }
+    this.setRouteStep(-1);
+  }
+
+  /** Brightens one step of the pathway, or all of it for -1. */
+  setRouteStep(current: number) {
+    for (const { step, line } of this.route?.lines ?? []) {
+      const active = current === -1 || step === current;
+      line.material.color.set(active ? LINE_COLOR : LINE_DIM);
+      line.material.linewidth = active ? 5 : 2.5;
+      line.material.opacity = active ? 1 : 0.6;
+      line.renderOrder = active ? 11 : 10;
+    }
+    for (const { steps, sprite } of this.route?.markers ?? []) {
+      const active = current === -1 || steps.includes(current);
+      const image = sprite.material.map!.image as HTMLCanvasElement;
+      const height = active ? 0.022 : 0.015;
+      sprite.scale.set((height * image.width) / image.height, height, 1);
+      sprite.material.opacity = active ? 1 : 0.55;
+      sprite.renderOrder = active ? 13 : 12;
+    }
+    this.requestRender();
+  }
+
+  private clearRoute() {
+    for (const { line } of this.route?.lines ?? []) {
+      line.geometry.dispose();
+      line.material.dispose();
+    }
+    for (const { sprite } of this.route?.markers ?? []) {
+      sprite.material.map?.dispose();
+      sprite.material.dispose();
+    }
+    this.routeGroup.clear();
+    this.route = null;
+  }
+
+  /** Centres the camera on part of a pathway. A view turns the camera too. */
+  framePoints(points: Vector3[], view?: ViewName) {
+    if (!points.length) return;
+    const direction = view ? VIEW_DIRECTIONS[view] : this.camera.position.clone().sub(this.controls.target);
+    this.frameBox(new Box3().setFromPoints(points), direction, 0.09);
   }
 
   /** Pieces that wrap around the target and would block the view of it. */
@@ -503,6 +629,7 @@ export class Viewer {
     this.abort.abort();
     this.resizeObserver.disconnect();
     this.controls.dispose();
+    this.clearRoute();
     for (const mesh of this.meshes.values()) {
       mesh.geometry.dispose();
       (mesh.material as Material).dispose();

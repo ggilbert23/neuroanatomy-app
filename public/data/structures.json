@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Neuroanatomy master structure list",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "date": "2026-12-28",
   "scope": "USMLE Step 1 plus a typical first-semester medical neuroanatomy course. No personal syllabus used yet.",
   "id_rule": "IDs never change once published. New structures get new IDs; a removed one is marked retired, never reused.",
@@ -162,6 +162,26 @@
   "sp_for": {
    "title": "StatPearls: Anatomy, Head and Neck, Skull Foramen",
    "url": "https://www.statpearls.com/point-of-care/56569"
+  },
+  "ut_ret": {
+   "title": "UTHealth Neuroanatomy Online: Lab 6, Reticulospinal Tracts",
+   "url": "https://nba.uth.tmc.edu/neuroanatomy/L6/Lab06p20_index.html"
+  },
+  "kh_ret": {
+   "title": "Kenhub: Reticulospinal tract",
+   "url": "https://www.kenhub.com/en/library/anatomy/reticulospinal-tract"
+  },
+  "st_vert": {
+   "title": "Stanford Neuro-ophthalmology Illustrated, chapter 13, Diplopia 11: Vertical Eye Movements",
+   "url": "https://neuro-ophthalmology.stanford.edu/2020/02/neuro-ophthalmology-illustrated-chapter-13-diplopia-11-vertical-eye-movements/"
+  },
+  "pm_aka": {
+   "title": "Artery of Adamkiewicz: a meta-analysis of anatomical characteristics",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620248/"
+  },
+  "ut_pup": {
+   "title": "UTHealth Neuroscience Online: section 3, chapter 7",
+   "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter07.html"
   },
   "gt": {
    "title": "Georgetown University: Neuroanatomy syllabus",
@@ -12125,7 +12145,7 @@
     "crosses": "partial",
     "site": null,
     "site_ids": [],
-    "detail": "Described as supplying both sides"
+    "detail": "Mostly uncrossed, with some fibers that cross"
    },
    "termination": {
     "text": "Ventral horn",
@@ -12133,17 +12153,19 @@
      "ventral_horn"
     ]
    },
-   "side_relative_to_body": "Both sides",
+   "side_relative_to_body": "Mostly same side, with some crossed fibers",
    "passes_through": [],
    "spinal_extent": "All levels",
    "sources": [
-    "sp_eps",
-    "kh_desc"
+    "ut_ret",
+    "kh_ret",
+    "sp_eps"
    ],
    "uncertain": [
-    "Sources differ on which funiculus it runs in: UTHealth lists the anterior funiculus, while its other name places it laterally."
+    "Sources differ on the side: UTHealth says both sides but mainly uncrossed, Kenhub says primarily same side, and StatPearls says both sides.",
+    "Sources differ on which funiculus it runs in: Kenhub says anterolateral, UTHealth lists the anterior funiculus, and its other name places it laterally."
    ],
-   "source_check": "partly"
+   "source_check": "checked"
   },
   {
    "id": "descending_hypothalamic_tract",
@@ -12738,6 +12760,7 @@
    "passes_through": [
     "internal_capsule",
     "crus_cerebri",
+    "basilar_pons",
     "middle_cerebellar_peduncle"
    ],
    "spinal_extent": null,
@@ -12879,7 +12902,8 @@
    },
    "side_relative_to_body": "Same-side effect overall",
    "passes_through": [
-    "superior_cerebellar_peduncle"
+    "superior_cerebellar_peduncle",
+    "superior_cerebellar_decussation"
    ],
    "spinal_extent": null,
    "sources": [
@@ -13409,16 +13433,17 @@
    "side_relative_to_body": "Both sides",
    "passes_through": [
     "cn2_optic",
+    "optic_chiasm",
     "optic_tract",
+    "posterior_commissure",
     "cn3_oculomotor"
    ],
    "spinal_extent": null,
    "sources": [
-    "sp_plr"
+    "sp_plr",
+    "ut_pup"
    ],
-   "uncertain": [
-    "The posterior commissure as the second crossing site was not stated in the source I opened."
-   ],
+   "uncertain": [],
    "source_check": "checked"
   },
   {
@@ -13470,10 +13495,11 @@
    ],
    "spinal_extent": null,
    "sources": [
-    "ut_eye"
+    "ut_eye",
+    "ut_pup"
    ],
    "uncertain": [],
-   "source_check": "partly"
+   "source_check": "checked"
   },
   {
    "id": "vestibulo_ocular_reflex",
@@ -13651,12 +13677,11 @@
    ],
    "spinal_extent": null,
    "sources": [
-    "ut_eye"
+    "ut_eye",
+    "st_vert"
    ],
-   "uncertain": [
-    "The posterior commissure route was not stated in the source I opened."
-   ],
-   "source_check": "partly"
+   "uncertain": [],
+   "source_check": "checked"
   },
   {
    "id": "corneal_reflex",
@@ -13935,7 +13960,8 @@
    "function_types": "Motor: facial expression, stapedius. Parasympathetic: tears and saliva. Taste: front two-thirds of tongue",
    "motor_or_parasympathetic_nuclei": [
     "facial_motor_nucleus",
-    "superior_salivatory_nucleus"
+    "superior_salivatory_nucleus",
+    "lacrimal_nucleus"
    ],
    "sensory_nuclei": [
     "solitary_nucleus",
@@ -14093,7 +14119,12 @@
   {
    "id": "medullary_reticulospinal_tract",
    "name": "Medullary reticulospinal tract",
-   "issue": "Sources differ on which funiculus it runs in: UTHealth lists the anterior funiculus, while its other name places it laterally."
+   "issue": "Sources differ on the side: UTHealth says both sides but mainly uncrossed, Kenhub says primarily same side, and StatPearls says both sides."
+  },
+  {
+   "id": "medullary_reticulospinal_tract",
+   "name": "Medullary reticulospinal tract",
+   "issue": "Sources differ on which funiculus it runs in: Kenhub says anterolateral, UTHealth lists the anterior funiculus, and its other name places it laterally."
   },
   {
    "id": "descending_pain_control",
@@ -14146,11 +14177,6 @@
    "issue": "The source confirms hypothalamus to pituitary; the arcuate nucleus and median eminence are from general knowledge."
   },
   {
-   "id": "pupillary_light_reflex",
-   "name": "Pupillary light reflex",
-   "issue": "The posterior commissure as the second crossing site was not stated in the source I opened."
-  },
-  {
    "id": "vestibulo_ocular_reflex",
    "name": "Vestibulo-ocular reflex",
    "issue": "Crossing detail was not stated in the source I opened."
@@ -14159,11 +14185,6 @@
    "id": "horizontal_gaze_pathway",
    "name": "Horizontal gaze pathway",
    "issue": "UTHealth routes cortical fibers through the superior colliculus; many texts also show a direct route to the PPRF."
-  },
-  {
-   "id": "vertical_gaze_pathway",
-   "name": "Vertical gaze pathway",
-   "issue": "The posterior commissure route was not stated in the source I opened."
   },
   {
    "id": "gag_reflex",
@@ -14203,7 +14224,7 @@
   {
    "id": "artery_of_adamkiewicz",
    "name": "Artery of Adamkiewicz",
-   "issue": "Usually arises on the left between about T8 and L2, but this varies. The model should be labeled typical."
+   "issue": "Usually arises on the left (about 77%) between T8 and L1 (89%), per a 2019 meta-analysis (PMC6620248). The model should be labeled typical."
   },
   {
    "id": "diagonal_band",

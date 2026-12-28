@@ -6,12 +6,29 @@ interface Props {
   hasPicked: boolean;
   allFaded: boolean;
   quizzing: boolean;
+  /** A traced pathway or a lesion sets what is shown, so only slicing makes sense. */
+  guided: boolean;
   dispatch: Dispatch<Action>;
   onZoom(): void;
   onSlice(slice: Slice | null): void;
 }
 
-export function Toolbar({ state, hasPicked, allFaded, quizzing, dispatch, onZoom, onSlice }: Props) {
+export function Toolbar({ state, hasPicked, allFaded, quizzing, guided, dispatch, onZoom, onSlice }: Props) {
+  const slice = (
+    <button
+      aria-pressed={state.slice !== null}
+      onClick={() => onSlice(state.slice ? null : { axis: 'coronal', position: 0.015, flipped: false })}
+    >
+      Slice
+    </button>
+  );
+  if (guided) {
+    return (
+      <div className="toolbar" role="toolbar" aria-label="Viewing tools">
+        {slice}
+      </div>
+    );
+  }
   return (
     <div className="toolbar" role="toolbar" aria-label="Dissection tools">
       <button
@@ -52,12 +69,7 @@ export function Toolbar({ state, hasPicked, allFaded, quizzing, dispatch, onZoom
         Zoom to
       </button>
       <span className="divider" />
-      <button
-        aria-pressed={state.slice !== null}
-        onClick={() => onSlice(state.slice ? null : { axis: 'coronal', position: 0.015, flipped: false })}
-      >
-        Slice
-      </button>
+      {slice}
       <button disabled={!state.past.length} onClick={() => dispatch({ type: 'undo' })} title="Shortcut: U">
         Undo
       </button>

@@ -9,6 +9,10 @@ interface Props {
   /** Hides the names while a quiz is running. */
   quizzing: boolean;
   onQuiz(): void;
+  /** True while a pathway or a lesion is shown. */
+  guided: boolean;
+  onTrace(): void;
+  onLesion(): void;
   layers: Record<LayerId, boolean>;
   selectedId: string | null;
   onPick(id: string): void;
@@ -23,10 +27,10 @@ const STATUS_NOTE: Partial<Record<ModelStatus, string>> = {
 };
 
 export function Sidebar(props: Props) {
-  const { atlas, open, quizzing, layers, selectedId } = props;
-  const { onPick, onQuiz, onToggleLayer, onClose, onCredits } = props;
+  const { atlas, open, quizzing, guided, layers, selectedId } = props;
+  const { onPick, onQuiz, onTrace, onLesion, onToggleLayer, onClose, onCredits } = props;
   const [chosenTab, setTab] = useState<'structures' | 'layers'>('structures');
-  const tab = quizzing ? 'layers' : chosenTab;
+  const tab = quizzing ? 'layers' : guided ? 'structures' : chosenTab;
   const [query, setQuery] = useState('');
   const [coreOnly, setCoreOnly] = useState(false);
   const [lecture, setLecture] = useState('');
@@ -43,7 +47,7 @@ export function Sidebar(props: Props) {
   const results = useMemo(() => (query.trim() ? searchStructures(pool, query) : null), [pool, query]);
   const regions = useMemo(() => Map.groupBy(pool, (s) => s.region), [pool]);
 
-  const row = (structure: Structure) => {
+  const row = (structure: Structure, found = false) => {
     const note = STATUS_NOTE[modelEntry(atlas, structure.id).status];
     return (
       <li key={structure.id}>
@@ -52,7 +56,10 @@ export function Sidebar(props: Props) {
           aria-current={structure.id === selectedId || undefined}
           onClick={() => onPick(structure.id)}
         >
-          <span>{structure.name}</span>
+          <span>
+            {structure.name}
+            {found && <small className="where">{structure.region}</small>}
+          </span>
           {note && <small>{note}</small>}
         </button>
       </li>
@@ -68,17 +75,25 @@ export function Sidebar(props: Props) {
         </button>
       </header>
 
-      {!quizzing && (
-        <button className="primary" onClick={onQuiz}>
-          Quiz yourself
-        </button>
+      {!quizzing && !guided && (
+        <div className="activities">
+          <button className="primary" onClick={onQuiz}>
+            Quiz yourself
+          </button>
+          <button className="primary" onClick={onTrace}>
+            Trace a pathway
+          </button>
+          <button className="primary" onClick={onLesion}>
+            Explore a lesion
+          </button>
+        </div>
       )}
 
       <div className="segmented">
         <button disabled={quizzing} aria-pressed={tab === 'structures'} onClick={() => setTab('structures')}>
           Structures
         </button>
-        <button aria-pressed={tab === 'layers'} onClick={() => setTab('layers')}>
+        <button disabled={guided} aria-pressed={tab === 'layers'} onClick={() => setTab('layers')}>
           Layers
         </button>
       </div>
@@ -144,7 +159,7 @@ export function Sidebar(props: Props) {
           <div className="scroll-area">
             {results ? (
               results.length ? (
-                <ul>{results.map(row)}</ul>
+                <ul>{results.map((s) => row(s, true))}</ul>
               ) : (
                 <p className="hint">
                   Nothing matches “{query}”.
@@ -157,7 +172,7 @@ export function Sidebar(props: Props) {
                   <summary>
                     {region} <small>{structures.length}</small>
                   </summary>
-                  <ul>{structures.map(row)}</ul>
+                  <ul>{structures.map((s) => row(s))}</ul>
                 </details>
               ))
             )}

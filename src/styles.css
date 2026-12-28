@@ -450,7 +450,7 @@ h3 {
 h4 {
   font-size: 16px;
 }
-.detail section > ul:not(.links) {
+.detail section > ul:not(.links, .pathways) {
   display: grid;
   gap: 6px;
   padding-inline-start: 18px;
@@ -672,4 +672,97 @@ button.primary {
 
 button.wider {
   margin-block: 8px;
+}
+
+.activities {
+  display: grid;
+  gap: 8px;
+}
+.trace-top,
+.trace-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.trace-nav .primary {
+  flex: 1;
+}
+.pathways .structure-row {
+  margin-inline: -12px;
+  width: calc(100% + 24px);
+}
+.step {
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--raised);
+}
+.step.crossing {
+  background: light-dark(#fbe3ec, #4a1f33);
+}
+.detail section > ul.pieces {
+  gap: 10px;
+}
+.pieces small {
+  display: block;
+  color: var(--soft);
+  font-size: 14px;
+}
+.step-list {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 8px;
+  list-style: none;
+}
+.step-list button {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  width: 100%;
+  background: none;
+  text-align: start;
+}
+.step-list button:hover,
+.step-list [aria-current] {
+  background: var(--raised);
+}
+.step-list [aria-current] {
+  font-weight: 600;
+}
+.badge {
+  flex: none;
+  min-width: 28px;
+  padding: 1px 7px;
+  border-radius: 14px;
+  background: #1f1924;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+.structure-row .where {
+  display: block;
+}
+.segmented button {
+  text-transform: none;
+}
+.segmented button::first-letter {
+  text-transform: uppercase;
+}
+
+.activities {
+  grid-template-columns: 1fr 1fr;
+}
+.activities :first-child {
+  grid-column: 1 / -1;
+}
+.activities button {
+  padding-inline: 6px;
+}
+.signs {
+  display: grid;
+  gap: 8px;
+}
+.shown-lesions {
+  margin-top: 14px;
 }
